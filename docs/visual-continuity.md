@@ -39,3 +39,13 @@ Problèmes relevés à la relecture des 48 portraits, puis corrigés :
 - **Marque sur la joue de Sami lue comme une cicatrice :** retirée.
 - **Soren Vail :** il est aveugle, et ses yeux le montrent.
 - **Cous trop longs :** raccourcis, épaules remontées.
+
+## E49 — Rendu des portraits générés
+
+Éclairage venant de la gauche, appliqué à tous les portraits :
+- **Visage :** ombre sur la joue droite, reflet sur la pommette gauche, ombre portée des cheveux sur le front, cernes légers et ombre sous le menton.
+- **Yeux :** iris cerclés, reflet, cils pour les personnages aux cheveux longs ou attachés.
+- **Lèvres :** lèvre supérieure dessinée, reflet sur la lèvre inférieure.
+- **Cheveux :** mèches et reflets.
+- **Vêtements :** plis et ombres, limités à la surface du vêtement.
+- **Grain :** un léger grain de peinture sur toute l’image.

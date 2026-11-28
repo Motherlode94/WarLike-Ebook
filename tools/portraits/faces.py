@@ -150,6 +150,23 @@ def hair_front(style, c, f):
     return ''
 
 
+def hair_strands(style, c, f):
+    if style in ('bald', 'buzz', 'curly', 'curly_long', 'curly_big', 'locs', 'receding'):
+        return ''
+    L, R, t, cy = f.L, f.R, f.top, f.cy
+    dk, lt = darker(c, .62), ('#ffffff' if c == HAIR['white'] else darker(c, 1.45))
+    out = []
+    for i, x in enumerate(range(int(L + 14), int(R - 8), 13)):
+        d = (x - 200) / f.fw
+        out.append(f'<path d="M{200 + d * 14:.0f} {t - 8:.0f} Q{x:.0f} {t + 2:.0f} {x + d * 10:.0f} {t + 22:.0f}" stroke="{dk if i % 2 else lt}" stroke-opacity="{.35 if i % 2 else .18}" stroke-width="1.6" fill="none"/>')
+    if style in ('long', 'wavy', 'bob'):
+        for side in (-1, 1):
+            for k in range(3):
+                x = 200 + side * (f.fw + 4 + k * 6)
+                out.append(f'<path d="M{x:.0f} {cy - 30:.0f} Q{x + side * 6:.0f} {cy + 40:.0f} {x + side * 2:.0f} {cy + (60 if style == "bob" else 120):.0f}" stroke="{dk}" stroke-opacity=".3" stroke-width="1.6" fill="none"/>')
+    return ''.join(out)
+
+
 def clothes(kind, col, acc, child=False):
     sx = 'translate(200 -30) scale(.88 1) translate(-200 0)' if child else 'translate(0 -20)'
     base = f'<path d="M36 520 Q48 344 146 318 L176 300 H224 L254 318 Q352 344 364 520Z" fill="{col}"/>'
@@ -192,6 +209,13 @@ def build(p, tone, book_label):
     if not covered and not hooded:
         out.append(hair_back(hs, hc, f))
     out.append(clothes(p.get('clothes', 'tee'), p.get('col', '#3d5149'), p.get('acc', '#c9a76a'), child))
+    sh = -30 if child else -20
+    body = 'M36 520 Q48 344 146 318 L176 300 H224 L254 318 Q352 344 364 520Z'
+    out.append(f'<clipPath id="bodyclip"><path d="{body}" transform="translate(0 {sh})"/></clipPath>'
+               f'<g clip-path="url(#bodyclip)"><g transform="translate(0 {sh})" fill="none" stroke-linecap="round">'
+               f'<path d="M100 390 Q120 450 112 530 M300 390 Q282 460 292 530 M150 430 Q160 480 150 530" stroke="#000" stroke-opacity=".16" stroke-width="7" filter="url(#soft)"/>'
+               f'<path d="M56 470 Q76 360 150 326" stroke="#fff" stroke-opacity=".10" stroke-width="12" filter="url(#soft)"/>'
+               f'<path d="M262 330 Q340 360 356 470" stroke="#000" stroke-opacity=".25" stroke-width="22" filter="url(#soft)"/></g></g>')
 
     # Cou
     nw = 20 if child else (26 if p.get('jaw') == 'square' else 23)
@@ -205,6 +229,15 @@ def build(p, tone, book_label):
     # Visage
     out.append(f'<path d="{f.outline()}" fill="url(#sk)"/>')
     out.append(f'<path d="{f.outline()}" fill="url(#rim)"/>')
+    sd = darker(skin, .72)
+    out.append(f'<g clip-path="url(#faceclip)">'
+               f'<ellipse cx="{f.R - 4:.0f}" cy="{cy + 10:.0f}" rx="26" ry="{f.fh * .9:.0f}" fill="{sd}" opacity=".28" filter="url(#soft)"/>'
+               f'<ellipse cx="{cx - f.fw * .45:.0f}" cy="{f.eye_y + 30:.0f}" rx="20" ry="14" fill="#fff" opacity=".09" filter="url(#soft)"/>'
+               f'<ellipse cx="{cx}" cy="{f.top + 26:.0f}" rx="{f.fw * .8:.0f}" ry="18" fill="#000" opacity=".16" filter="url(#soft)"/>'
+               f'<ellipse cx="{cx - f.eye_dx:.0f}" cy="{f.eye_y + f.eye_h + 4:.0f}" rx="{f.eye_w + 2:.0f}" ry="5" fill="{sd}" opacity=".22" filter="url(#soft)"/>'
+               f'<ellipse cx="{cx + f.eye_dx:.0f}" cy="{f.eye_y + f.eye_h + 4:.0f}" rx="{f.eye_w + 2:.0f}" ry="5" fill="{sd}" opacity=".28" filter="url(#soft)"/>'
+               f'<ellipse cx="{cx}" cy="{f.chin - 6:.0f}" rx="{f.fw * .5:.0f}" ry="10" fill="{sd}" opacity=".25" filter="url(#soft)"/>'
+               f'</g>')
     blush = 0.04 if dark_skin else (0.06 if age in ('mature', 'elder') else 0.10)
     out.append(f'<ellipse cx="{cx - 34}" cy="{ey + 26:.0f}" rx="15" ry="8" fill="#c0504a" opacity="{blush}"/><ellipse cx="{cx + 34}" cy="{ey + 26:.0f}" rx="15" ry="8" fill="#c0504a" opacity="{blush}"/>')
     if p.get('earrings'):
@@ -235,8 +268,12 @@ def build(p, tone, book_label):
         if blind:
             out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{ir:.1f}" fill="#c9ced3" opacity=".9"/>')
         else:
-            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{ir:.1f}" fill="{ec}"/><circle cx="{x:.1f}" cy="{y:.1f}" r="{ir * .5:.1f}" fill="#0d0b0c"/><circle cx="{x + ir * .35:.1f}" cy="{y - ir * .35:.1f}" r="1.6" fill="#fff"/>')
+            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{ir:.1f}" fill="{ec}" stroke="{darker(ec, .55)}" stroke-width="1"/><circle cx="{x - ir * .25:.1f}" cy="{y + ir * .3:.1f}" r="{ir * .45:.1f}" fill="#fff" opacity=".12"/><circle cx="{x:.1f}" cy="{y:.1f}" r="{ir * .48:.1f}" fill="#0d0b0c"/><circle cx="{x + ir * .35:.1f}" cy="{y - ir * .35:.1f}" r="1.7" fill="#fff"/>')
+        out.append(f'<path d="M{x - w - 1:.1f} {y:.1f} Q{x:.1f} {y - h * 1.5:.1f} {x + w + 1:.1f} {y:.1f}" stroke="#000" stroke-opacity=".25" stroke-width="5" fill="none" filter="url(#soft)"/>')
         out.append(f'<path d="M{x - w - 1:.1f} {y + .5:.1f} Q{x:.1f} {y - h * 1.6:.1f} {x + w + 1:.1f} {y:.1f}" stroke="#1d1515" stroke-width="2.6" fill="none" stroke-linecap="round"/>')
+        if p.get('lashes', hs in ('long', 'wavy', 'bob', 'ponytail', 'braid', 'bun', 'curly_long') or bool(p.get('headscarf') or p.get('headwrap'))):
+            lx = x + side * w
+            out.append(f'<path d="M{lx:.1f} {y - .5:.1f} l{side * 4:.1f} -3" stroke="#1d1515" stroke-width="2.2" stroke-linecap="round"/>')
         out.append(f'<path d="M{x - w * .7:.1f} {y + h * .9:.1f} Q{x:.1f} {y + h * 1.35:.1f} {x + w * .7:.1f} {y + h * .9:.1f}" stroke="{darker(skin, .7)}" stroke-width="1.4" fill="none" opacity=".6"/>')
     # Sourcils
     bc = darker(hc, .8) if hc not in (HAIR['white'], HAIR['grey']) else hc
@@ -257,7 +294,9 @@ def build(p, tone, book_label):
     lipc = p.get('lip', darker(skin, .62))
     mouth = p.get('mouth', 'neutral')
     curve = {'smile': 9, 'stern': -1, 'neutral': 3}.get(mouth, 3)
-    out.append(f'<path d="M{cx - mw:.1f} {my:.1f} Q{cx} {my + curve:.1f} {cx + mw:.1f} {my:.1f}" stroke="{lipc}" stroke-width="3" fill="none" stroke-linecap="round"/>')
+    out.append(f'<path d="M{cx - mw * .85:.1f} {my - .5:.1f} Q{cx - mw * .4:.1f} {my - 5:.1f} {cx} {my - 2.5:.1f} Q{cx + mw * .4:.1f} {my - 5:.1f} {cx + mw * .85:.1f} {my - .5:.1f} Q{cx} {my + curve * .6:.1f} {cx - mw * .85:.1f} {my - .5:.1f}Z" fill="{lipc}" opacity=".55"/>')
+    out.append(f'<path d="M{cx - mw:.1f} {my:.1f} Q{cx} {my + curve:.1f} {cx + mw:.1f} {my:.1f}" stroke="{darker(lipc, .7)}" stroke-width="2.6" fill="none" stroke-linecap="round"/>')
+    out.append(f'<path d="M{cx - mw * .3:.1f} {my + 4 + max(curve, 0) * .55:.1f} Q{cx} {my + 6 + max(curve, 0) * .6:.1f} {cx + mw * .3:.1f} {my + 4 + max(curve, 0) * .55:.1f}" stroke="#fff" stroke-opacity=".18" stroke-width="2" fill="none" stroke-linecap="round"/>')
     out.append(f'<path d="M{cx - mw * .6:.1f} {my + 3 + max(curve, 0) * .45:.1f} Q{cx} {my + 3 + f.lip + max(curve, 0) * .6:.1f} {cx + mw * .6:.1f} {my + 3 + max(curve, 0) * .45:.1f}" stroke="{lipc}" stroke-width="{f.lip:.1f}" fill="none" stroke-linecap="round" opacity=".45"/>')
 
     # Barbe
@@ -295,6 +334,7 @@ def build(p, tone, book_label):
                    f'<g stroke="{darker(c, .7)}" stroke-width="3" fill="none"><path d="M{f.L + 4:.0f} {f.top - 10:.0f} Q200 {f.top - 50:.0f} {f.R - 4:.0f} {f.top - 26:.0f}"/><path d="M{f.L + 14:.0f} {f.top - 40:.0f} Q200 {f.top - 76:.0f} {f.R - 10:.0f} {f.top + 2:.0f}"/></g>')
     elif not hooded:
         out.append(hair_front(hs, hc, f))
+        out.append(hair_strands(hs, hc, f))
     else:
         out.append(hair_front('short' if hs not in ('bald',) else 'bald', hc, f))
     if hooded:
@@ -319,6 +359,7 @@ def build(p, tone, book_label):
     if p.get('camera'):
         out.append('<path d="M150 302 L170 392 M250 302 L230 392" stroke="#1a1a1a" stroke-width="5"/><rect x="164" y="384" width="72" height="46" rx="6" fill="#1e2126"/><circle cx="200" cy="407" r="15" fill="#3a4250" stroke="#9aa3ad" stroke-width="3"/>')
 
+    clip = f'<clipPath id="faceclip"><path d="{f.outline()}"/></clipPath>'
     figure = ''.join(out)
     scale = 1.30 if child else 1.34
     name = p['name']
@@ -329,11 +370,14 @@ def build(p, tone, book_label):
             f'<radialGradient id="vig" cx=".5" cy=".42" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient>'
             f'<linearGradient id="sk" x1="0" x2="1"><stop offset=".25" stop-color="{skin}"/><stop offset="1" stop-color="{shade}"/></linearGradient>'
             f'<linearGradient id="rim" x1="0" x2="1"><stop offset="0" stop-color="{tone[2]}" stop-opacity=".18"/><stop offset=".12" stop-color="{tone[2]}" stop-opacity="0"/></linearGradient>'
-            f'<filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter></defs>')
+            f'<filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter>'
+            f'<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>'
+            f'<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0"/></filter>'
+            f'{clip}</defs>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Portrait illustré de {esc(name)} — {esc(book_label)}">{defs}'
             f'<rect width="400" height="500" fill="url(#bg)"/><g filter="url(#blur)">{bokeh}</g><circle cx="{p.get("glow_x", 290)}" cy="140" r="190" fill="url(#gl)"/>'
             f'<g transform="translate(200 {262 if child else 258}) scale({scale}) translate(-200 -200)">{figure}</g>'
-            f'<rect width="400" height="500" fill="url(#vig)"/></svg>')
+            f'<rect width="400" height="500" fill="url(#vig)"/><rect width="400" height="500" filter="url(#grain)" opacity=".10" style="mix-blend-mode:overlay"/></svg>')
 
 
 if __name__ == '__main__':
