@@ -22,7 +22,7 @@ Chaque épisode contient cinq chapitres. Les anciens chapitres et les 24 scènes
 
 **Jusqu’à Toi** conserve ses 31 chapitres initiaux : les chapitres 21 à 31, auparavant absents du sommaire des saisons, sont intégrés avant 19 nouveaux chapitres. Le PDF initial de 160 pages reste inchangé.
 
-**SEVEN** conserve son prologue, ses huit chapitres initiaux, ses portraits et ses dialogues. L’ancien épilogue devient le chapitre 9. Les chapitres 10 à 50 développent l’après-concert, les origines de VOICE_08, l’enquête sur MIRROR, la création de l’album et un nouveau spectacle. Le tome se termine au chapitre 50. [EPUB enrichi](assets/books/warlike-seven-tome-1.epub).
+**SEVEN** conserve son prologue, ses huit chapitres initiaux, ses portraits et ses dialogues. L’ancien épilogue devient le chapitre 9. Les chapitres 10 à 50 développent l’après-concert, les origines de VOICE_08, l’enquête sur MIRROR, la création de l’album et un nouveau spectacle. Le tome se termine au chapitre 50. Édition du 28 novembre 2026 : les chapitres 10 à 50, auparavant des résumés d’environ 160 mots, sont développés en scènes de 430 à 550 mots (le tome passe d’environ 10 000 à 23 000 mots), sans changement de titres, d’événements ni de personnages. [EPUB enrichi](assets/books/warlike-seven-tome-1.epub).
 
 Les autres suites poursuivent la reconstruction de Sarne, la vie d’Adèle et Samuel, le pacte des noms de Veldrath, les retrouvailles familiales et le camp de l’est, les appareils de Valcombe, une nouvelle enquête autour du fonds de Bellac et les identités louées de Nacre-9. **270 chapitres inédits** sont ajoutés, en plus de la réintégration de onze chapitres existants et du déplacement de l’ancien épilogue de SEVEN.
 
