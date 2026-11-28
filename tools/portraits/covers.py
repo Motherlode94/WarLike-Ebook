@@ -1,5 +1,5 @@
 import os
-OUT='/home/claude/warlike-ebook/assets/covers/'
+OUT='assets/covers/'  # lancer depuis la racine du dépôt
 def frame(bg,body,title,sub,accent,title_size=50,title_y=690,lines=None):
     t=''.join(f'<text x="300" y="{title_y+i*title_size*1.05:.0f}" text-anchor="middle" font-family="Georgia,serif" font-size="{title_size}" fill="#fff8e8">{l}</text>' for i,l in enumerate(lines or [title]))
     sy=title_y+(len(lines or [title])-1)*title_size*1.05+52
