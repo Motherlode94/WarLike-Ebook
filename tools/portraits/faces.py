@@ -80,22 +80,23 @@ def build(p, tone, book_label):
     face_t = 'translate(200 200) scale(.9) translate(-200 -200) translate(0 24)' if child else ''
     eye_r = 6.5 if child else 5
     parts = []
-    parts.append(f'<rect width="400" height="520" fill="url(#bg)"/><circle cx="{p.get("glow_x",300)}" cy="150" r="170" fill="url(#gl)"/>')
+    parts.append('<g transform="translate(200 272) scale(1.36) translate(-200 -200)">')
     parts.append(f'<path d="M0 410 Q120 380 200 400 T400 390 V520 H0Z" fill="#000" opacity=".22"/>')
     if p.get('hood'):
         parts.append(f'<path d="M96 300 Q84 70 200 40 Q316 70 304 300 Q260 230 200 226 Q140 230 96 300Z" fill="{p["hood"]}"/>')
     parts.append(hair_back(hs, hc))
-    parts.append(clothes(p.get('clothes', 'tee'), p.get('col', '#3d5149'), p.get('acc', '#c9a76a')))
+    parts.append('<g transform="translate(0 -24)">' + clothes(p.get('clothes', 'tee'), p.get('col', '#3d5149'), p.get('acc', '#c9a76a')) + '</g>')
     g = []
-    g.append(f'<path d="M174 200 H226 V318 Q200 334 174 318Z" fill="{shade}"/>')
+    g.append(f'<path d="M176 200 H224 V296 Q200 310 176 296Z" fill="{shade}"/>')
     g.append(f'<ellipse cx="129" cy="168" rx="11" ry="18" fill="{shade}"/><ellipse cx="271" cy="168" rx="11" ry="18" fill="{shade}"/>')
     jaw = p.get('jaw', 'oval')
     if jaw == 'square':
-        g.append(f'<path d="M132 150 Q132 70 200 66 Q268 70 268 150 Q268 226 236 250 Q200 270 164 250 Q132 226 132 150Z" fill="{skin}"/>')
+        g.append(f'<path d="M132 150 Q132 70 200 66 Q268 70 268 150 Q268 226 236 250 Q200 270 164 250 Q132 226 132 150Z" fill="url(#sk)"/>')
     elif jaw == 'round':
-        g.append(f'<ellipse cx="200" cy="160" rx="72" ry="86" fill="{skin}"/>')
+        g.append(f'<ellipse cx="200" cy="160" rx="72" ry="86" fill="url(#sk)"/>')
     else:
-        g.append(f'<ellipse cx="200" cy="158" rx="68" ry="92" fill="{skin}"/>')
+        g.append(f'<ellipse cx="200" cy="158" rx="68" ry="92" fill="url(#sk)"/>')
+    g.append('<ellipse cx="188" cy="112" rx="34" ry="18" fill="#fff" opacity=".05"/><path d="M196 172 L194 190" stroke="#fff" stroke-opacity=".18" stroke-width="3" stroke-linecap="round"/>')
     g.append(f'<ellipse cx="168" cy="196" rx="14" ry="8" fill="#c0504a" opacity=".12"/><ellipse cx="232" cy="196" rx="14" ry="8" fill="#c0504a" opacity=".12"/>')
     if p.get('earrings'):
         g.append(f'<circle cx="129" cy="190" r="5" fill="{p["earrings"]}"/><circle cx="271" cy="190" r="5" fill="{p["earrings"]}"/>')
@@ -156,13 +157,20 @@ def build(p, tone, book_label):
         parts.append(''.join(f'<ellipse cx="{x}" cy="{y}" rx="9" ry="4" fill="{p["laurel"]}" transform="rotate({r} {x} {y})"/>' for x, y, r in [(140,112,-50),(152,96,-35),(168,84,-20),(232,84,20),(248,96,35),(260,112,50)]))
     parts.append('</g>')
     if p.get('necklace'):
-        parts.append(f'<path d="M168 318 Q200 350 232 318" stroke="{p["necklace"]}" stroke-width="2.5" fill="none"/><circle cx="200" cy="344" r="7" fill="{p["necklace"]}"/>')
+        parts.append(f'<path d="M168 294 Q200 326 232 294" stroke="{p["necklace"]}" stroke-width="2.5" fill="none"/><circle cx="200" cy="320" r="7" fill="{p["necklace"]}"/>')
     if p.get('camera'):
         parts.append('<path d="M150 330 L170 420 M250 330 L230 420" stroke="#1a1a1a" stroke-width="5"/><rect x="164" y="412" width="72" height="46" rx="6" fill="#1e2126"/><circle cx="200" cy="435" r="15" fill="#3a4250" stroke="#9aa3ad" stroke-width="3"/>')
-    name, role = p['name'], p['role']
-    parts.append(f'<rect x="0" y="440" width="400" height="80" fill="#0a0c12" opacity=".72"/><path d="M90 450 L310 450" stroke="{tone[2]}" stroke-opacity=".5"/><text x="200" y="478" font-family="Georgia,serif" font-size="27" fill="#fff5e5" text-anchor="middle">{esc(name)}</text><text x="200" y="500" font-family="Arial,sans-serif" font-size="11" letter-spacing="3" fill="{tone[2]}" text-anchor="middle">{esc(role.upper())}</text>')
-    defs = f'<defs><linearGradient id="bg" x2=".8" y2="1"><stop stop-color="{tone[0]}"/><stop offset="1" stop-color="{tone[1]}"/></linearGradient><radialGradient id="gl"><stop stop-color="{tone[2]}" stop-opacity=".22"/><stop offset="1" stop-color="{tone[2]}" stop-opacity="0"/></radialGradient></defs>'
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" role="img" aria-label="Portrait illustré de {esc(name)} — {esc(book_label)}">{defs}{"".join(parts)}</svg>'
+    parts.append('</g>')
+    name = p['name']
+    import hashlib, random
+    rnd = random.Random(int(hashlib.md5(name.encode()).hexdigest()[:8], 16))
+    bokeh = ''.join(f'<circle cx="{rnd.randint(0,400)}" cy="{rnd.randint(0,330)}" r="{rnd.randint(10,42)}" fill="{tone[2] if rnd.random()<.6 else "#ffffff"}" opacity="{rnd.uniform(.05,.2):.2f}"/>' for _ in range(16))
+    back = f'<rect width="400" height="500" fill="url(#bg)"/><g filter="url(#blur)">{bokeh}</g><circle cx="{p.get("glow_x",290)}" cy="140" r="190" fill="url(#gl)"/>'
+    front = '<rect width="400" height="500" fill="url(#vig)"/>'
+    parts.insert(0, back)
+    parts.append(front)
+    defs = f'<defs><linearGradient id="bg" x2=".8" y2="1"><stop stop-color="{tone[0]}"/><stop offset="1" stop-color="{tone[1]}"/></linearGradient><radialGradient id="gl"><stop stop-color="{tone[2]}" stop-opacity=".28"/><stop offset="1" stop-color="{tone[2]}" stop-opacity="0"/></radialGradient><radialGradient id="vig" cx=".5" cy=".42" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient><linearGradient id="sk" x1="0" x2="1"><stop offset=".3" stop-color="{skin}"/><stop offset="1" stop-color="{shade}"/></linearGradient><filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter></defs>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Portrait illustré de {esc(name)} — {esc(book_label)}">{defs}{"".join(parts)}</svg>'
 
 
 if __name__ == '__main__':
