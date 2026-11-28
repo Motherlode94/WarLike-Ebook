@@ -28,6 +28,10 @@ Les autres suites poursuivent la reconstruction de Sarne, la vie d’Adèle et S
 
 Ces textes restent des **chapitres courts**. Le nombre 50 ne signifie pas que chaque livre atteint plusieurs centaines de pages. Le PDF initial de *La Promesse des Ombres* demeure un extrait de 11 pages. Les PDF initiaux des autres œuvres ne contiennent pas les suites web.
 
+## Couvertures et visages
+
+Chaque œuvre du catalogue a sa couverture SVG (`assets/covers/`), y compris SEVEN, Brume, Valdorne et Arodan depuis le 28 novembre 2026. Chaque livre affiche aussi les visages de ses personnages principaux au-dessus du texte : 48 nouveaux portraits illustrés originaux, en plus des portraits déjà existants. L’apparence est une proposition d’illustration, à valider : voir `docs/visual-continuity.md`.
+
 ## Lecture à voix haute
 
 Disponible dans `seven-livre.html`, `saisons.html`, `reader.html` et `nouveaux-romans.html` :

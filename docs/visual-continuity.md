@@ -9,3 +9,12 @@ Les quatre sagas disposent ici de monogrammes temporaires et d’un lien vers le
 ## E25 — Extension de la galerie
 
 16 identités supplémentaires (34 au total), dont les sept personnages d’EXTINCTION 2091. Les identités sont rattachées à leur œuvre. Quatre briefs de scènes ancrés aux chapitres, visibles selon le filtre de la galerie. Les monogrammes restent provisoires : cette livraison prépare la production d’images, elle ne remplace pas les portraits par de faux visuels définitifs.
+
+
+## E46 — Couvertures et portraits illustrés (28 novembre 2026)
+
+- **Couvertures :** `assets/covers/seven.svg`, `brume.svg`, `valdorne.svg` et `arodan.svg` complètent la collection. Chaque œuvre du catalogue dispose maintenant d’une couverture SVG, utilisée dans `index.html` et `nouveaux-romans.html`.
+- **Portraits :** 48 portraits vectoriels originaux, nommés `assets/characters/<œuvre>-<personnage>.svg`. Ils couvrent Heures, Archives et Néon (qui utilisaient un visage générique), les sept personnages principaux de Valdorne, les neuf d’Arodan, les sept de l’Abîme, les sept d’EXTINCTION 2091 et les douze du Livre des personnages de Brume. Les portraits existants de Ligne, Jours, Toi, Dieu, Ombres et SEVEN sont conservés.
+- **Affichage :** `character-portraits.js` affiche les personnages au-dessus du texte dans `saisons.html`, `reader.html` et `nouveaux-romans.html`. `personnages-reference.html` et `personnages-brume.html` utilisent ces portraits à la place des monogrammes et des silhouettes.
+- **Statut :** les traits (teint, âge apparent, coiffure, tenue, accessoires) sont des propositions d’illustration cohérentes avec le rôle de chaque personnage. Ils ne sont pas canoniques tant qu’ils ne sont pas validés. Sont fixés par le texte : Mara a 14 ans (Brume), Tom 11 ans (Valdorne), Soren Vail est aveugle et Abel est un ancien instituteur âgé.
+- **Source :** les portraits proviennent de `tools/portraits/` (`faces.py` et `cast.json`). Pour modifier un personnage, changer ses paramètres dans `cast.json` puis relancer `python3 tools/portraits/faces.py tools/portraits/cast.json assets/characters`.

@@ -7,9 +7,14 @@ const casts={
  toi:[['Malik','malik.webp'],['Lina','lina.webp']],
  dieu:[['Kaïn','kain.webp'],['Mara','mara.webp']],
  ombres:[['La petite sœur','soeur.webp'],['Le grand frère','frere.webp']],
- heures:[['Iris Vernet',null,'#536680'],['Noé Vernet',null,'#75647b']],
- archives:[['Éva Sorel',null,'#6c6259'],['Jonas Bellanger',null,'#526b72']],
- neon:[['Naïa Voss',null,'#4b728b'],['Idris Kellan',null,'#75508d']]
+ heures:[["Iris Vernet", "heures-iris.svg"], ["Noé Vernet", "heures-noe.svg"]],
+ archives:[["Éva Sorel", "archives-eva.svg"], ["Jonas Bellanger", "archives-jonas.svg"]],
+ neon:[["Naïa Voss", "neon-naia.svg"], ["Idris Kellan", "neon-idris.svg"]],
+ brume:[["Éline Varo", "brume-eline.svg"], ["Nadir Sel", "brume-nadir.svg"], ["Ada Venn", "brume-ada.svg"], ["Jonas Reilhac", "brume-jonas.svg"], ["Mara", "brume-mara.svg"]],
+ valdorne:[["Inès", "valdorne-ines.svg"], ["Jade", "valdorne-jade.svg"], ["Sami", "valdorne-sami.svg"], ["Milo", "valdorne-milo.svg"], ["Nora", "valdorne-nora.svg"], ["Léo Delmas", "valdorne-leo.svg"], ["Tom", "valdorne-tom.svg"]],
+ arodan:[["Arodan", "arodan-arodan.svg"], ["Mira", "arodan-mira.svg"], ["Neria", "arodan-neria.svg"], ["Cassien", "arodan-cassien.svg"], ["Thalia", "arodan-thalia.svg"], ["Bren", "arodan-bren.svg"], ["Solen", "arodan-solen.svg"], ["Varis", "arodan-varis.svg"], ["Elian", "arodan-elian.svg"]],
+ abime:[["Kael", "abime-kael.svg"], ["Seyra", "abime-seyra.svg"], ["Azem", "abime-azem.svg"], ["Miren", "abime-miren.svg"], ["Naelys", "abime-naelys.svg"], ["Talen", "abime-talen.svg"], ["Orane", "abime-orane.svg"]],
+ extinction:[["Nalia", "extinction-nalia.svg"], ["Jonas", "extinction-jonas.svg"], ["Sanaa", "extinction-sanaa.svg"], ["Imani", "extinction-imani.svg"], ["Elio", "extinction-elio.svg"], ["Abel", "extinction-abel.svg"], ["Varen", "extinction-varen.svg"]]
 };
 function illustratedFace(name,color,index){
  // Portrait vectoriel provisoire, clairement identifié; aucune photographie attribuée à tort.

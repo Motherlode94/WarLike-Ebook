@@ -1,0 +1,743 @@
+{
+ "heures": {
+  "label": "Les Heures Creuses",
+  "tone": [
+   "#26324a",
+   "#11141f",
+   "#c9b48a"
+  ],
+  "people": [
+   {
+    "id": "iris",
+    "name": "Iris Vernet",
+    "role": "Celle qui écoute",
+    "skin": "l2",
+    "hair": "long",
+    "hair_color": "brown",
+    "clothes": "scarf",
+    "col": "#3a3f55",
+    "acc": "#8a4b4b",
+    "eye": "#3e5a4a",
+    "mouth": "neutral"
+   },
+   {
+    "id": "noe",
+    "name": "Noé Vernet",
+    "role": "La voix sur la bande",
+    "skin": "l1",
+    "hair": "messy",
+    "hair_color": "dark",
+    "clothes": "hoodie",
+    "col": "#2f3d4f",
+    "acc": "#56677e",
+    "age": "young",
+    "mouth": "smile"
+   }
+  ]
+ },
+ "archives": {
+  "label": "Les Archives du Silence",
+  "tone": [
+   "#3a332c",
+   "#14120f",
+   "#d6b77d"
+  ],
+  "people": [
+   {
+    "id": "eva",
+    "name": "Éva Sorel",
+    "role": "Enquêtrice",
+    "skin": "l2",
+    "hair": "bob",
+    "hair_color": "black",
+    "glasses": "#b48a4a",
+    "clothes": "jacket",
+    "col": "#2c3137",
+    "acc": "#8f7a55",
+    "mouth": "stern"
+   },
+   {
+    "id": "jonas",
+    "name": "Jonas Bellanger",
+    "role": "Archiviste",
+    "skin": "m1",
+    "hair": "receding",
+    "hair_color": "grey",
+    "beard": "full",
+    "beard_color": "grey",
+    "age": "mature",
+    "clothes": "shirt",
+    "col": "#4a4038",
+    "acc": "#c9a76a",
+    "jaw": "square"
+   }
+  ]
+ },
+ "neon": {
+  "label": "Les Fantômes de Néon",
+  "tone": [
+   "#1c1036",
+   "#060814",
+   "#4fd2e8"
+  ],
+  "people": [
+   {
+    "id": "naia",
+    "name": "Naïa Voss",
+    "role": "Livreuse de souvenirs",
+    "skin": "m2",
+    "hair": "undercut",
+    "hair_color": "blue",
+    "earrings": "#4fd2e8",
+    "clothes": "jacket",
+    "col": "#1b1f33",
+    "acc": "#e84fb8",
+    "eye": "#3b2a6a",
+    "mouth": "stern"
+   },
+   {
+    "id": "idris",
+    "name": "Idris Kellan",
+    "role": "Courtier d’identités",
+    "skin": "d2",
+    "hair": "locs",
+    "hair_color": "black",
+    "clothes": "jacket",
+    "col": "#251a3a",
+    "acc": "#4fd2e8",
+    "beard": "goatee",
+    "beard_color": "black",
+    "jaw": "square"
+   }
+  ]
+ },
+ "brume": {
+  "label": "Les Veilleurs de Brume",
+  "tone": [
+   "#2e4a5a",
+   "#0a121b",
+   "#f0d6a2"
+  ],
+  "people": [
+   {
+    "id": "eline",
+    "name": "Éline Varo",
+    "role": "Enquêtrice",
+    "skin": "l3",
+    "hair": "wavy",
+    "hair_color": "auburn",
+    "freckles": true,
+    "necklace": "#d9c08a",
+    "clothes": "jacket",
+    "col": "#2c3e4a",
+    "acc": "#8a9aa5",
+    "eye": "#3e5a4a"
+   },
+   {
+    "id": "nadir",
+    "name": "Nadir Sel",
+    "role": "Archives et raison",
+    "skin": "m1",
+    "hair": "short",
+    "hair_color": "black",
+    "glasses": "#222",
+    "beard": "stubble",
+    "beard_color": "black",
+    "clothes": "shirt",
+    "col": "#3a4a52",
+    "acc": "#c9a76a"
+   },
+   {
+    "id": "ada",
+    "name": "Ada Venn",
+    "role": "Gardienne des passages",
+    "skin": "l1",
+    "hair": "bun",
+    "hair_color": "white",
+    "age": "elder",
+    "clothes": "scarf",
+    "col": "#34404a",
+    "acc": "#6c7f6a",
+    "mouth": "smile"
+   },
+   {
+    "id": "jonas",
+    "name": "Jonas Reilhac",
+    "role": "Commissaire",
+    "skin": "l2",
+    "hair": "short",
+    "hair_color": "grey",
+    "age": "mature",
+    "clothes": "uniform",
+    "col": "#1e2a38",
+    "acc": "#c9a76a",
+    "jaw": "square",
+    "mouth": "stern"
+   },
+   {
+    "id": "mara",
+    "name": "Mara",
+    "role": "La disparue de quatorze ans",
+    "skin": "m3",
+    "hair": "braid",
+    "hair_color": "dark",
+    "age": "child",
+    "clothes": "hoodie",
+    "col": "#4a5a6a",
+    "acc": "#a9b6c2"
+   },
+   {
+    "id": "clara",
+    "name": "Clara Varo",
+    "role": "Ancienne Veilleuse",
+    "skin": "l3",
+    "hair": "wavy",
+    "hair_color": "grey",
+    "age": "mature",
+    "necklace": "#d9c08a",
+    "clothes": "cloak",
+    "col": "#24343e",
+    "acc": "#d9c08a",
+    "eye": "#3e5a4a",
+    "gallery": true
+   },
+   {
+    "id": "luc",
+    "name": "Luc Marcen",
+    "role": "Témoin du port",
+    "skin": "l1",
+    "hair": "short",
+    "hair_color": "grey",
+    "age": "elder",
+    "beard": "full",
+    "beard_color": "grey",
+    "cap": "#2a3a4a",
+    "clothes": "jacket",
+    "col": "#2a3a4a",
+    "acc": "#7a8a9a",
+    "gallery": true
+   },
+   {
+    "id": "soren",
+    "name": "Soren Vail",
+    "role": "Gardien du phare",
+    "skin": "l2",
+    "hair": "long",
+    "hair_color": "white",
+    "age": "elder",
+    "eye": "#c4c9ce",
+    "clothes": "cloak",
+    "col": "#1a242c",
+    "acc": "#c9b48a",
+    "mouth": "stern",
+    "jaw": "square",
+    "gallery": true
+   },
+   {
+    "id": "ors",
+    "name": "Sébastien Ors",
+    "role": "Maire de Brumecôte",
+    "skin": "l2",
+    "hair": "slick",
+    "hair_color": "brown",
+    "age": "mature",
+    "clothes": "shirt",
+    "col": "#1e2a3a",
+    "acc": "#c9a76a",
+    "jaw": "round",
+    "mouth": "smile",
+    "gallery": true
+   },
+   {
+    "id": "lena",
+    "name": "Lena Ors",
+    "role": "Disparue, fille du maire",
+    "skin": "l2",
+    "hair": "long",
+    "hair_color": "blond",
+    "clothes": "scarf",
+    "col": "#3a4450",
+    "acc": "#9aa8b4",
+    "age": "young",
+    "mouth": "stern",
+    "gallery": true
+   },
+   {
+    "id": "anouk",
+    "name": "Anouk",
+    "role": "Enfant disparue",
+    "skin": "m3",
+    "hair": "curly",
+    "hair_color": "dark",
+    "age": "child",
+    "clothes": "hoodie",
+    "col": "#4a3a4a",
+    "acc": "#c98a9a",
+    "mouth": "smile",
+    "gallery": true
+   },
+   {
+    "id": "andre",
+    "name": "André Tavel",
+    "role": "Marin disparu",
+    "skin": "l1",
+    "hair": "short",
+    "hair_color": "brown",
+    "beard": "stubble",
+    "beard_color": "brown",
+    "cap": "#1a2a3a",
+    "clothes": "jacket",
+    "col": "#2a3a48",
+    "acc": "#c9733a",
+    "age": "mature",
+    "gallery": true
+   }
+  ]
+ },
+ "valdorne": {
+  "label": "Les Héritiers de Valdorne",
+  "tone": [
+   "#3a1f3d",
+   "#0a0d16",
+   "#f2c1a8"
+  ],
+  "people": [
+   {
+    "id": "ines",
+    "name": "Inès",
+    "role": "Celle qui enquête",
+    "skin": "m2",
+    "hair": "ponytail",
+    "hair_color": "black",
+    "clothes": "jacket",
+    "col": "#3a2a3e",
+    "acc": "#c8384f",
+    "age": "young",
+    "mouth": "stern"
+   },
+   {
+    "id": "jade",
+    "name": "Jade",
+    "role": "Photographe",
+    "skin": "l2",
+    "hair": "bob",
+    "hair_color": "dark",
+    "camera": true,
+    "clothes": "tee",
+    "col": "#2a2e3a",
+    "acc": "#888",
+    "age": "young"
+   },
+   {
+    "id": "sami",
+    "name": "Sami",
+    "role": "Témoin du pont",
+    "skin": "m1",
+    "hair": "buzz",
+    "hair_color": "black",
+    "clothes": "overalls",
+    "col": "#3a3f45",
+    "acc": "#2f4f6f",
+    "age": "young",
+    "paint": "#222"
+   },
+   {
+    "id": "milo",
+    "name": "Milo",
+    "role": "Le disparu",
+    "skin": "l1",
+    "hair": "messy",
+    "hair_color": "brown",
+    "clothes": "jacket",
+    "col": "#27406a",
+    "acc": "#9fb2d4",
+    "age": "young",
+    "mouth": "smile"
+   },
+   {
+    "id": "nora",
+    "name": "Nora",
+    "role": "Sœur de Milo",
+    "skin": "l1",
+    "hair": "long",
+    "hair_color": "brown",
+    "clothes": "scarf",
+    "col": "#4a3a44",
+    "acc": "#6a4a5a",
+    "mouth": "stern"
+   },
+   {
+    "id": "leo",
+    "name": "Léo Delmas",
+    "role": "Fils du maire",
+    "skin": "l3",
+    "hair": "side",
+    "hair_color": "blond",
+    "clothes": "shirt",
+    "col": "#1d2c48",
+    "acc": "#c9a76a",
+    "age": "young"
+   },
+   {
+    "id": "tom",
+    "name": "Tom",
+    "role": "Petit frère de Léo",
+    "skin": "l3",
+    "hair": "messy",
+    "hair_color": "blond",
+    "clothes": "hoodie",
+    "col": "#3a5a3a",
+    "acc": "#6a8a6a",
+    "age": "child",
+    "freckles": true
+   }
+  ]
+ },
+ "arodan": {
+  "label": "Arodan — Le Sang des Libres",
+  "tone": [
+   "#5a3518",
+   "#100b08",
+   "#f5c885"
+  ],
+  "people": [
+   {
+    "id": "arodan",
+    "name": "Arodan",
+    "role": "Gladiateur captif",
+    "skin": "m2",
+    "hair": "short",
+    "hair_color": "black",
+    "scar": true,
+    "beard": "stubble",
+    "beard_color": "black",
+    "clothes": "armor",
+    "col": "#3a2a1c",
+    "acc": "#8a6a44",
+    "jaw": "square",
+    "mouth": "stern",
+    "thick_brow": true
+   },
+   {
+    "id": "mira",
+    "name": "Mira",
+    "role": "Sœur d’Arodan",
+    "skin": "m2",
+    "hair": "braid",
+    "hair_color": "black",
+    "clothes": "robe",
+    "col": "#5a3a2a",
+    "acc": "#b98a4a",
+    "age": "young"
+   },
+   {
+    "id": "neria",
+    "name": "Neria",
+    "role": "Gladiatrice affranchie",
+    "skin": "d2",
+    "hair": "undercut",
+    "hair_color": "black",
+    "clothes": "armor",
+    "col": "#2a201a",
+    "acc": "#a07a4a",
+    "earrings": "#d9a35b",
+    "mouth": "stern"
+   },
+   {
+    "id": "cassien",
+    "name": "Cassien",
+    "role": "Mentor vétéran",
+    "skin": "l1",
+    "hair": "receding",
+    "hair_color": "grey",
+    "beard": "full",
+    "beard_color": "grey",
+    "age": "elder",
+    "scar": true,
+    "clothes": "cloak",
+    "col": "#3a2e24",
+    "acc": "#c9a76a",
+    "jaw": "square"
+   },
+   {
+    "id": "thalia",
+    "name": "Thalia",
+    "role": "Soins et conseil",
+    "skin": "m3",
+    "hair": "long",
+    "hair_color": "brown",
+    "headscarf": "#6a7a4a",
+    "clothes": "robe",
+    "col": "#4a3a2a",
+    "acc": "#8a9a6a",
+    "mouth": "smile"
+   },
+   {
+    "id": "bren",
+    "name": "Bren",
+    "role": "Compagnon et artisan",
+    "skin": "l1",
+    "hair": "short",
+    "hair_color": "auburn",
+    "beard": "full",
+    "beard_color": "auburn",
+    "clothes": "vest",
+    "col": "#5a4a3a",
+    "acc": "#3a2a1a",
+    "jaw": "square",
+    "mouth": "smile"
+   },
+   {
+    "id": "solen",
+    "name": "Solen",
+    "role": "Éclaireur",
+    "skin": "l2",
+    "hair": "messy",
+    "hair_color": "brown",
+    "hood": "#3a3a2a",
+    "clothes": "cloak",
+    "col": "#3a3a2a",
+    "acc": "#8a7a4a",
+    "age": "young"
+   },
+   {
+    "id": "varis",
+    "name": "Varis",
+    "role": "Gouverneur",
+    "skin": "l2",
+    "hair": "slick",
+    "hair_color": "grey",
+    "age": "mature",
+    "clothes": "collar_gold",
+    "col": "#3a1a2a",
+    "acc": "#d9a35b",
+    "mouth": "stern",
+    "laurel": "#c9a24a"
+   },
+   {
+    "id": "elian",
+    "name": "Elian",
+    "role": "Tribun",
+    "skin": "m1",
+    "hair": "curly",
+    "hair_color": "dark",
+    "clothes": "robe",
+    "col": "#e0d6c0",
+    "acc": "#8a3a2a",
+    "beard": "stubble",
+    "beard_color": "dark"
+   }
+  ]
+ },
+ "abime": {
+  "label": "Les Jardins de l’Abîme",
+  "tone": [
+   "#3a1a2a",
+   "#0a0710",
+   "#e7b8c8"
+  ],
+  "people": [
+   {
+    "id": "kael",
+    "name": "Kael",
+    "role": "Condamné, ancien assassin",
+    "skin": "l1",
+    "hair": "short",
+    "hair_color": "black",
+    "hood": "#1a1420",
+    "scar": true,
+    "beard": "stubble",
+    "beard_color": "black",
+    "clothes": "cloak",
+    "col": "#1a1420",
+    "acc": "#8a7a8a",
+    "mouth": "stern",
+    "thick_brow": true
+   },
+   {
+    "id": "seyra",
+    "name": "Seyra",
+    "role": "Exécutrice royale",
+    "skin": "m2",
+    "hair": "ponytail",
+    "hair_color": "black",
+    "clothes": "armor",
+    "col": "#2a1a2a",
+    "acc": "#8a8a9a",
+    "mouth": "stern",
+    "earrings": "#c9c9d9"
+   },
+   {
+    "id": "azem",
+    "name": "Azem",
+    "role": "Moine déchu",
+    "skin": "d1",
+    "hair": "bald",
+    "hair_color": "black",
+    "beard": "goatee",
+    "beard_color": "black",
+    "clothes": "robe",
+    "col": "#4a2a1a",
+    "acc": "#b97a3a",
+    "jaw": "round"
+   },
+   {
+    "id": "miren",
+    "name": "Miren",
+    "role": "Faussaire",
+    "skin": "l2",
+    "hair": "curly",
+    "hair_color": "auburn",
+    "glasses": "#c9a76a",
+    "clothes": "vest",
+    "col": "#2a2a3a",
+    "acc": "#5a3a4a",
+    "freckles": true,
+    "mouth": "smile"
+   },
+   {
+    "id": "naelys",
+    "name": "Naelys",
+    "role": "Souveraine des jardins",
+    "skin": "l3",
+    "hair": "long",
+    "hair_color": "white",
+    "crown": "#a8d9cf",
+    "clothes": "collar_gold",
+    "col": "#1a2a2a",
+    "acc": "#a8d9cf",
+    "eye": "#4a8a8a"
+   },
+   {
+    "id": "talen",
+    "name": "Talen",
+    "role": "Enfant du sel",
+    "skin": "m3",
+    "hair": "messy",
+    "hair_color": "white",
+    "age": "child",
+    "clothes": "tee",
+    "col": "#5a5a6a",
+    "acc": "#b9b9c9"
+   },
+   {
+    "id": "orane",
+    "name": "Orane",
+    "role": "Gardienne du sang",
+    "skin": "d3",
+    "hair": "locs",
+    "hair_color": "black",
+    "clothes": "cloak",
+    "col": "#3a0f1a",
+    "acc": "#c9384f",
+    "mouth": "stern",
+    "earrings": "#c9384f"
+   }
+  ]
+ },
+ "extinction": {
+  "label": "EXTINCTION 2091",
+  "tone": [
+   "#263a26",
+   "#090d09",
+   "#c9e08a"
+  ],
+  "people": [
+   {
+    "id": "nalia",
+    "name": "Nalia",
+    "role": "Témoin scientifique",
+    "skin": "d2",
+    "hair": "curly_long",
+    "hair_color": "black",
+    "glasses": "#ddd",
+    "clothes": "labcoat",
+    "col": "#2a3a2a",
+    "acc": "#2a3a2a"
+   },
+   {
+    "id": "jonas",
+    "name": "Jonas",
+    "role": "Frère de Nalia",
+    "skin": "d1",
+    "hair": "buzz",
+    "hair_color": "black",
+    "beard": "stubble",
+    "beard_color": "black",
+    "clothes": "shirt",
+    "col": "#3a4a5a",
+    "acc": "#c9a76a",
+    "jaw": "square",
+    "mouth": "smile"
+   },
+   {
+    "id": "sanaa",
+    "name": "Sanaa",
+    "role": "Petite-fille de Jonas",
+    "skin": "d3",
+    "hair": "bun",
+    "hair_color": "black",
+    "headscarf": "#c9733a",
+    "clothes": "jacket",
+    "col": "#3a4a2a",
+    "acc": "#c9a76a",
+    "mouth": "stern"
+   },
+   {
+    "id": "imani",
+    "name": "Imani",
+    "role": "Électricien",
+    "skin": "d2",
+    "hair": "short",
+    "hair_color": "black",
+    "cap": "#c9a23a",
+    "clothes": "overalls",
+    "col": "#2a3a4a",
+    "acc": "#5a6a3a"
+   },
+   {
+    "id": "elio",
+    "name": "Elio",
+    "role": "Médecin",
+    "skin": "m1",
+    "hair": "curly",
+    "hair_color": "dark",
+    "clothes": "labcoat",
+    "col": "#3a4a4a",
+    "acc": "#3a4a4a",
+    "beard": "goatee",
+    "beard_color": "dark"
+   },
+   {
+    "id": "abel",
+    "name": "Abel",
+    "role": "Ancien instituteur",
+    "skin": "d2",
+    "hair": "receding",
+    "hair_color": "white",
+    "age": "elder",
+    "glasses": "#8a7a5a",
+    "beard": "full",
+    "beard_color": "white",
+    "clothes": "cloak",
+    "col": "#3a3a2a",
+    "acc": "#8a8a5a"
+   },
+   {
+    "id": "varen",
+    "name": "Varen",
+    "role": "Commandant du Nord",
+    "skin": "l1",
+    "hair": "buzz",
+    "hair_color": "grey",
+    "age": "mature",
+    "scar": true,
+    "clothes": "uniform",
+    "col": "#2a3020",
+    "acc": "#c9a76a",
+    "jaw": "square",
+    "mouth": "stern"
+   }
+  ]
+ }
+}
