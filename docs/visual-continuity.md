@@ -25,3 +25,17 @@ Les quatre sagas disposent ici de monogrammes temporaires et d’un lien vers le
 - **Portraits :** les portraits générés passent au format 4:5 des portraits peints, sans texte incrusté (le nom est affiché par la page), avec un cadrage épaules-visage, un arrière-plan flou, un modelé du visage et un vignettage. Dans les lecteurs, toutes les vignettes sont affichées en 4:5, recadrées de la même façon.
 - **Limite :** les portraits peints (Ligne, Jours, Toi, Dieu, Ombres, SEVEN) et les portraits vectoriels restent deux techniques différentes. Pour une harmonie complète, il faudra produire les 48 portraits vectoriels dans la technique peinte, ou l’inverse, à partir des fiches de `tools/portraits/cast.json`.
 - **Accueil :** l’accueil affiche les vraies couvertures d’Ombres et de Toi au lieu de maquettes CSS.
+
+## E48 — Correction des portraits générés
+
+Problèmes relevés à la relecture des 48 portraits, puis corrigés :
+
+- **Visages identiques :** chaque visage a désormais sa propre géométrie (largeur, longueur, mâchoire, yeux, nez, bouche, sourcils), tirée du nom du personnage.
+- **Âges peu lisibles :** les enfants ont un visage plus rond, de grands yeux et un petit nez ; les personnes âgées ont des rides et des sourcils gris.
+- **Tache claire sur le front :** supprimée. Le rose aux joues est atténué sur les peaux foncées et les visages âgés.
+- **Coupes courtes en forme de bonnet :** les coupes courtes couvrent maintenant les tempes et ont des pattes.
+- **Capuche de Kael lue comme de longs cheveux :** les capuches ont désormais un bord visible autour du visage.
+- **Foulard de Sanaa pris pour un casque audio :** remplacé par un turban noué.
+- **Marque sur la joue de Sami lue comme une cicatrice :** retirée.
+- **Soren Vail :** il est aveugle, et ses yeux le montrent.
+- **Cous trop longs :** raccourcis, épaules remontées.

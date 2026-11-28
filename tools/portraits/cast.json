@@ -225,13 +225,13 @@
     "hair": "long",
     "hair_color": "white",
     "age": "elder",
-    "eye": "#c4c9ce",
     "clothes": "cloak",
     "col": "#1a242c",
     "acc": "#c9b48a",
     "mouth": "stern",
     "jaw": "square",
-    "gallery": true
+    "gallery": true,
+    "blind": true
    },
    {
     "id": "ors",
@@ -338,8 +338,7 @@
     "clothes": "overalls",
     "col": "#3a3f45",
     "acc": "#2f4f6f",
-    "age": "young",
-    "paint": "#222"
+    "age": "young"
    },
    {
     "id": "milo",
@@ -677,11 +676,11 @@
     "skin": "d3",
     "hair": "bun",
     "hair_color": "black",
-    "headscarf": "#c9733a",
     "clothes": "jacket",
     "col": "#3a4a2a",
     "acc": "#c9a76a",
-    "mouth": "stern"
+    "mouth": "stern",
+    "headwrap": "#c9733a"
    },
    {
     "id": "imani",

@@ -1,184 +1,348 @@
-"""Générateur de portraits illustrés originaux (SVG) pour WarLike Ebook."""
-import json, os, sys
+"""Générateur de portraits illustrés originaux (SVG 4:5) pour WarLike Ebook.
 
-SKIN = {  # base, shadow
-    'd1': ('#4a2f24', '#3a241c'), 'd2': ('#5e3b2c', '#4a2d22'), 'd3': ('#704d38', '#5a3c2b'),
-    'm1': ('#8a5d42', '#734b34'), 'm2': ('#a5714f', '#8b5c40'), 'm3': ('#b98462', '#9e6d4f'),
-    'l1': ('#d1a080', '#b88768'), 'l2': ('#e2b898', '#c99d7e'), 'l3': ('#edc9ad', '#d4ad91'),
+Usage : python3 tools/portraits/faces.py tools/portraits/cast.json assets/characters
+
+Chaque visage a sa propre géométrie (largeur, longueur, mâchoire, yeux, nez, bouche,
+sourcils), dérivée du nom du personnage puis ajustée selon l'âge apparent.
+Les champs de cast.json peuvent forcer n'importe quelle valeur.
+"""
+import hashlib, json, os, random, sys
+
+SKIN = {  # base, ombre
+    'd1': ('#4a2f24', '#36211a'), 'd2': ('#5e3b2c', '#462c20'), 'd3': ('#704d38', '#573a29'),
+    'm1': ('#8a5d42', '#6f4a33'), 'm2': ('#a5714f', '#87593d'), 'm3': ('#b98462', '#9a6a4d'),
+    'l1': ('#d1a080', '#b2846a'), 'l2': ('#e2b898', '#c49b7d'), 'l3': ('#edc9ad', '#d0ab90'),
 }
 HAIR = {'black': '#17141a', 'dark': '#2a1f1c', 'brown': '#4b3022', 'auburn': '#7a3a22',
         'blond': '#c59a55', 'grey': '#8d8d93', 'white': '#d9d6d2', 'blue': '#2b4f8f', 'violet': '#5b2e7a'}
 
 
 def esc(s):
-    return s.replace('&', '&amp;').replace('<', '&lt;')
+    return s.replace('&', '&amp;').replace('<', '&lt;').replace('"', '&quot;')
 
 
-def hair_back(style, c):
-    return {
-        'long': f'<path d="M118 150 Q110 60 200 52 Q292 60 282 150 L296 330 Q250 350 200 345 Q150 350 104 330Z" fill="{c}"/>',
-        'wavy': f'<path d="M114 150 Q104 56 200 50 Q298 56 286 150 Q300 220 290 300 Q276 330 250 318 Q230 340 200 330 Q170 340 150 318 Q124 330 110 300 Q100 220 114 150Z" fill="{c}"/>',
-        'bob': f'<path d="M120 150 Q112 62 200 54 Q290 62 280 150 L284 245 Q262 262 240 250 L160 250 Q138 262 116 245Z" fill="{c}"/>',
-        'ponytail': f'<path d="M270 120 Q330 150 312 250 Q300 300 280 320 Q296 250 270 175Z" fill="{c}"/>',
-        'braid': f'<path d="M262 170 q30 40 22 80 q-4 20 8 40 q-14 18 -6 40 q-12 16 -4 34" stroke="{c}" stroke-width="26" fill="none" stroke-linecap="round"/>',
-        'curly_long': ''.join(f'<circle cx="{x}" cy="{y}" r="34" fill="{c}"/>' for x, y in [(118,120),(140,80),(180,62),(222,62),(262,80),(284,120),(292,165),(296,210),(290,255),(108,165),(104,210),(110,255),(135,290),(265,290)]),
-        'bun': f'<circle cx="200" cy="52" r="34" fill="{c}"/>',
-        'locs': ''.join(f'<path d="M{x} 110 q{(x-200)*0.12:.0f} 110 {(x-200)*0.18:.0f} 210" stroke="{c}" stroke-width="15" stroke-linecap="round" fill="none"/>' for x in range(124, 290, 18)),
-    }.get(style, '')
+def darker(hex_color, k=0.72):
+    h = hex_color.lstrip('#')
+    r, g, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
+    return '#%02x%02x%02x' % (int(r * k), int(g * k), int(b * k))
 
 
-def hair_front(style, c):
-    return {
-        'short': f'<path d="M128 142 Q120 62 196 56 Q276 52 274 140 Q250 112 230 104 Q186 128 128 142Z" fill="{c}"/>',
-        'buzz': f'<path d="M134 128 Q138 66 200 62 Q262 66 266 128 Q240 100 200 98 Q160 100 134 128Z" fill="{c}"/>',
-        'messy': f'<path d="M124 146 Q112 60 192 52 Q284 48 278 142 L264 118 L252 134 L238 106 L222 126 L206 100 L190 124 L172 104 L160 128 L142 112Z" fill="{c}"/>',
-        'side': f'<path d="M128 150 Q118 58 200 54 Q280 56 274 128 Q230 92 168 120 Q146 132 128 150Z" fill="{c}"/>',
-        'long': f'<path d="M126 170 Q118 64 200 56 Q282 64 274 170 Q262 112 228 96 Q196 130 146 128 Q132 140 126 170Z" fill="{c}"/>',
-        'wavy': f'<path d="M124 168 Q114 62 200 54 Q286 62 276 168 Q266 120 236 100 Q210 126 176 118 Q144 124 124 168Z" fill="{c}"/>',
-        'bob': f'<path d="M124 168 Q114 62 200 56 Q286 62 276 168 Q270 118 200 112 Q130 118 124 168Z" fill="{c}"/>',
-        'curly': ''.join(f'<circle cx="{x}" cy="{y}" r="22" fill="{c}"/>' for x, y in [(136,118),(150,86),(176,68),(204,62),(232,68),(256,86),(268,116),(128,146),(274,146)]),
-        'curly_long': ''.join(f'<circle cx="{x}" cy="{y}" r="22" fill="{c}"/>' for x, y in [(136,118),(150,86),(176,68),(204,62),(232,68),(256,86),(268,116),(128,146),(274,146)]),
-        'slick': f'<path d="M130 132 Q130 62 200 58 Q270 62 270 132 Q246 92 200 88 Q154 92 130 132Z" fill="{c}"/><path d="M150 100 Q200 80 252 104" stroke="#fff" stroke-opacity=".12" stroke-width="3" fill="none"/>',
-        'undercut': f'<path d="M140 120 Q150 56 214 54 Q282 58 276 150 Q256 98 214 92 Q176 96 140 120Z" fill="{c}"/><path d="M128 150 Q128 120 140 116" stroke="{c}" stroke-opacity=".5" stroke-width="10"/>',
-        'bald': '',
-        'receding': f'<path d="M128 150 Q126 120 138 104 M262 104 Q274 120 272 150" stroke="{c}" stroke-width="16" fill="none" stroke-linecap="round"/>',
-        'locs': f'<path d="M128 140 Q124 64 200 58 Q276 64 272 140 Q236 104 200 102 Q164 104 128 140Z" fill="{c}"/>',
-        'ponytail': f'<path d="M128 150 Q118 60 200 54 Q282 60 272 150 Q256 104 200 100 Q144 104 128 150Z" fill="{c}"/>',
-        'braid': f'<path d="M128 150 Q118 60 200 54 Q282 60 272 150 Q256 104 200 100 Q144 104 128 150Z" fill="{c}"/>',
-        'bun': f'<path d="M130 146 Q122 66 200 60 Q278 66 270 146 Q252 104 200 100 Q148 104 130 146Z" fill="{c}"/>',
-    }.get(style, '')
+class Face:
+    """Géométrie du visage, dérivée du nom puis de l'âge."""
+
+    def __init__(self, p):
+        rnd = random.Random(int(hashlib.md5(p['name'].encode()).hexdigest()[:8], 16))
+        age = p.get('age', 'adult')
+        self.age = age
+        self.cx, self.cy = 200, 168
+        self.fw = rnd.uniform(62, 70)            # demi-largeur
+        self.fh = rnd.uniform(84, 94)            # demi-hauteur
+        self.jaw = rnd.uniform(0.50, 0.70)       # largeur de mâchoire relative
+        self.eye_dx = rnd.uniform(25, 30)
+        self.eye_w = rnd.uniform(9.5, 12)
+        self.eye_h = rnd.uniform(5.2, 7)
+        self.eye_y = self.cy - rnd.uniform(4, 12)
+        self.brow_gap = rnd.uniform(11, 16)
+        self.brow_w = rnd.uniform(3.5, 5.5)
+        self.brow_tilt = rnd.uniform(-3, 4)
+        self.nose_len = rnd.uniform(26, 34)
+        self.nose_w = rnd.uniform(9, 15)
+        self.mouth_w = rnd.uniform(15, 22)
+        self.lip = rnd.uniform(3.2, 5)
+        if p.get('jaw') == 'square':
+            self.jaw = 0.78
+        elif p.get('jaw') == 'round':
+            self.jaw, self.fw = 0.72, self.fw + 3
+        if age == 'child':
+            self.fw, self.fh, self.jaw = 66, 76, 0.66
+            self.eye_w, self.eye_h, self.eye_dx = 12.5, 8.2, 25
+            self.eye_y = self.cy + 4
+            self.nose_len, self.nose_w = 18, 9
+            self.mouth_w, self.brow_w = 14, 3.2
+        elif age == 'young':
+            self.eye_h += 0.6
+            self.nose_len -= 2
+        elif age in ('mature', 'elder'):
+            self.eye_h -= 0.8
+            self.fh += 2
+        for k in ('fw', 'fh', 'eye_dx', 'eye_w', 'eye_h', 'nose_len', 'nose_w', 'mouth_w'):
+            if k in p:
+                setattr(self, k, p[k])
+        self.top = self.cy - self.fh
+        self.chin = self.cy + self.fh
+        self.L, self.R = self.cx - self.fw, self.cx + self.fw
+
+    def outline(self):
+        cx, cy, fw, fh, jw = self.cx, self.cy, self.fw, self.fh, self.fw * self.jaw
+        t, c = self.top, self.chin
+        return (f'M{cx} {t:.1f} C{cx + fw * .92:.1f} {t:.1f} {cx + fw:.1f} {cy - fh * .45:.1f} {cx + fw:.1f} {cy - 6:.1f} '
+                f'C{cx + fw:.1f} {cy + fh * .42:.1f} {cx + jw:.1f} {c - 10:.1f} {cx} {c:.1f} '
+                f'C{cx - jw:.1f} {c - 10:.1f} {cx - fw:.1f} {cy + fh * .42:.1f} {cx - fw:.1f} {cy - 6:.1f} '
+                f'C{cx - fw:.1f} {cy - fh * .45:.1f} {cx - fw * .92:.1f} {t:.1f} {cx} {t:.1f}Z')
 
 
-def clothes(kind, col, acc):
-    base = f'<path d="M40 520 Q52 350 146 326 L174 306 H226 L254 326 Q348 350 360 520Z" fill="{col}"/>'
+def hair_back(style, c, f):
+    L, R, t, cy = f.L, f.R, f.top, f.cy
+    if style == 'long':
+        return f'<path d="M{L - 14:.0f} {cy - 20:.0f} Q{L - 18:.0f} {t - 22:.0f} 200 {t - 26:.0f} Q{R + 18:.0f} {t - 22:.0f} {R + 14:.0f} {cy - 20:.0f} L{R + 30:.0f} {cy + 150:.0f} Q200 {cy + 168:.0f} {L - 30:.0f} {cy + 150:.0f}Z" fill="{c}"/>'
+    if style == 'wavy':
+        return (f'<path d="M{L - 16:.0f} {cy - 20:.0f} Q{L - 20:.0f} {t - 24:.0f} 200 {t - 28:.0f} Q{R + 20:.0f} {t - 24:.0f} {R + 16:.0f} {cy - 20:.0f} '
+                f'Q{R + 40:.0f} {cy + 30:.0f} {R + 24:.0f} {cy + 70:.0f} Q{R + 44:.0f} {cy + 110:.0f} {R + 22:.0f} {cy + 140:.0f} Q200 {cy + 160:.0f} {L - 22:.0f} {cy + 140:.0f} '
+                f'Q{L - 44:.0f} {cy + 110:.0f} {L - 24:.0f} {cy + 70:.0f} Q{L - 40:.0f} {cy + 30:.0f} {L - 16:.0f} {cy - 20:.0f}Z" fill="{c}"/>')
+    if style == 'bob':
+        return f'<path d="M{L - 14:.0f} {cy - 10:.0f} Q{L - 18:.0f} {t - 22:.0f} 200 {t - 26:.0f} Q{R + 18:.0f} {t - 22:.0f} {R + 14:.0f} {cy - 10:.0f} L{R + 18:.0f} {cy + 62:.0f} Q200 {cy + 70:.0f} {L - 18:.0f} {cy + 62:.0f}Z" fill="{c}"/>'
+    if style == 'ponytail':
+        return f'<path d="M{R - 6:.0f} {t + 30:.0f} Q{R + 58:.0f} {t + 50:.0f} {R + 40:.0f} {cy + 90:.0f} Q{R + 30:.0f} {cy + 140:.0f} {R + 12:.0f} {cy + 160:.0f} Q{R + 24:.0f} {cy + 80:.0f} {R:.0f} {t + 70:.0f}Z" fill="{c}"/>'
+    if style == 'braid':
+        segs = ''.join(f'<ellipse cx="{R + 14 - i * 2:.0f}" cy="{cy + 10 + i * 26:.0f}" rx="13" ry="15" fill="{c}"/><path d="M{R + 4 - i * 2:.0f} {cy + 4 + i * 26:.0f} q10 8 20 0" stroke="{darker(c, .6)}" stroke-width="2" fill="none"/>' for i in range(6))
+        return f'<path d="M{R - 8:.0f} {t + 40:.0f} Q{R + 30:.0f} {cy - 20:.0f} {R + 16:.0f} {cy + 4:.0f}" stroke="{c}" stroke-width="24" fill="none"/>' + segs
+    if style in ('curly_long', 'curly_big'):
+        pts = [(L - 6, t + 40), (L + 14, t + 6), (200 - 30, t - 14), (200 + 30, t - 14), (R - 14, t + 6), (R + 6, t + 40), (R + 20, cy), (R + 26, cy + 44), (R + 20, cy + 88), (L - 20, cy), (L - 26, cy + 44), (L - 20, cy + 88), (L, cy + 120), (R, cy + 120)]
+        return ''.join(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="36" fill="{c}"/>' for x, y in pts)
+    if style == 'bun':
+        return f'<circle cx="200" cy="{t - 22:.0f}" r="30" fill="{c}"/><path d="M178 {t - 4:.0f} Q200 {t + 6:.0f} 222 {t - 4:.0f}" stroke="{darker(c, .6)}" stroke-width="3" fill="none"/>'
+    if style == 'locs':
+        return ''.join(f'<path d="M{x:.0f} {t + 30:.0f} q{(x - 200) * 0.14:.0f} 110 {(x - 200) * 0.22:.0f} 220" stroke="{c}" stroke-width="15" stroke-linecap="round" fill="none"/>' for x in range(int(L - 4), int(R + 8), 16))
+    return ''
+
+
+def hair_front(style, c, f):
+    L, R, t, cy = f.L, f.R, f.top, f.cy
+    hl = darker(c, 1.25) if c not in (HAIR['white'],) else '#ffffff'
+    sheen = f'<path d="M{200 - f.fw * .5:.0f} {t + 8:.0f} Q200 {t - 4:.0f} {200 + f.fw * .5:.0f} {t + 8:.0f}" stroke="{hl}" stroke-opacity=".25" stroke-width="4" fill="none"/>'
+    # Calotte avec tempes et pattes jusqu'au niveau des oreilles
+    cap = (f'M{L - 3:.0f} {cy - 2:.0f} Q{L - 8:.0f} {t - 10:.0f} 200 {t - 14:.0f} Q{R + 8:.0f} {t - 10:.0f} {R + 3:.0f} {cy - 2:.0f} '
+           f'L{R - 4:.0f} {cy - 2:.0f} Q{R - 6:.0f} {t + 40:.0f} {R - 22:.0f} {t + 28:.0f} Q200 {t + 18:.0f} {L + 22:.0f} {t + 28:.0f} Q{L + 6:.0f} {t + 40:.0f} {L + 4:.0f} {cy - 2:.0f}Z')
+    if style == 'short':
+        return f'<path d="{cap}" fill="{c}"/>' + sheen
+    if style == 'buzz':
+        thin = (f'M{L - 1:.0f} {cy - 10:.0f} Q{L - 4:.0f} {t - 4:.0f} 200 {t - 7:.0f} Q{R + 4:.0f} {t - 4:.0f} {R + 1:.0f} {cy - 10:.0f} '
+                f'L{R - 4:.0f} {cy - 10:.0f} Q{R - 6:.0f} {t + 30:.0f} {R - 20:.0f} {t + 20:.0f} Q200 {t + 12:.0f} {L + 20:.0f} {t + 20:.0f} Q{L + 6:.0f} {t + 30:.0f} {L + 4:.0f} {cy - 10:.0f}Z')
+        return f'<path d="{thin}" fill="{c}" opacity=".9"/>'
+    if style == 'messy':
+        spikes = ''.join(f'<path d="M{x - 12:.0f} {t + 24:.0f} L{x + 2:.0f} {t + 44 + (i % 2) * 8:.0f} L{x + 12:.0f} {t + 22:.0f}Z" fill="{c}"/>' for i, x in enumerate(range(int(L + 22), int(R - 14), 20)))
+        return f'<path d="{cap}" fill="{c}"/>' + spikes + sheen
+    if style == 'side':
+        sweep = f'<path d="M{L + 4:.0f} {t + 40:.0f} Q{L + 30:.0f} {t + 4:.0f} {R - 6:.0f} {t + 34:.0f} Q{R - 30:.0f} {t + 20:.0f} {L + 4:.0f} {t + 54:.0f}Z" fill="{c}"/>'
+        return f'<path d="{cap}" fill="{c}"/>' + sweep + sheen
+    if style in ('long', 'wavy', 'bob'):
+        curtain = (f'<path d="M{L - 4:.0f} {cy + 30:.0f} Q{L - 10:.0f} {t - 12:.0f} 200 {t - 16:.0f} Q{R + 10:.0f} {t - 12:.0f} {R + 4:.0f} {cy + 30:.0f} '
+                   f'Q{R - 4:.0f} {t + 40:.0f} {200 + 18:.0f} {t + 22:.0f} Q200 {t + 34:.0f} {200 - 10:.0f} {t + 20:.0f} Q{L + 4:.0f} {t + 40:.0f} {L - 4:.0f} {cy + 30:.0f}Z" fill="{c}"/>')
+        return curtain + sheen
+    if style in ('ponytail', 'braid', 'bun', 'slick'):
+        slick = (f'M{L - 2:.0f} {cy - 8:.0f} Q{L - 6:.0f} {t - 8:.0f} 200 {t - 12:.0f} Q{R + 6:.0f} {t - 8:.0f} {R + 2:.0f} {cy - 8:.0f} '
+                 f'L{R - 4:.0f} {cy - 8:.0f} Q{R - 8:.0f} {t + 24:.0f} 200 {t + 16:.0f} Q{L + 8:.0f} {t + 24:.0f} {L + 4:.0f} {cy - 8:.0f}Z')
+        lines = ''.join(f'<path d="M{200 + d:.0f} {t + 14:.0f} Q{200 + d * 1.6:.0f} {t - 2:.0f} {200 + d * 2.4:.0f} {t + 10:.0f}" stroke="{darker(c, .7)}" stroke-width="2" fill="none" opacity=".6"/>' for d in (-24, -8, 8, 24))
+        return f'<path d="{slick}" fill="{c}"/>' + lines + sheen
+    if style in ('curly', 'curly_long', 'curly_big'):
+        pts = [(L + 6, t + 34), (L + 18, t + 6), (200 - 26, t - 8), (200, t - 12), (200 + 26, t - 8), (R - 18, t + 6), (R - 6, t + 34), (L - 2, cy - 14), (R + 2, cy - 14)]
+        return ''.join(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="22" fill="{c}"/>' for x, y in pts)
+    if style == 'undercut':
+        shaved = f'<path d="{cap}" fill="{c}" opacity=".3"/>'
+        top = (f'<path d="M{L + 14:.0f} {t + 40:.0f} Q{L + 2:.0f} {t - 26:.0f} {200 + 10:.0f} {t - 30:.0f} Q{R + 26:.0f} {t - 24:.0f} {R + 12:.0f} {t + 40:.0f} '
+               f'Q{R + 18:.0f} {cy + 10:.0f} {R + 2:.0f} {cy + 40:.0f} Q{R - 10:.0f} {cy - 10:.0f} {R - 14:.0f} {t + 40:.0f} Q{200 + 20:.0f} {t + 10:.0f} {200 - 20:.0f} {t + 30:.0f} Q{L + 26:.0f} {t + 30:.0f} {L + 14:.0f} {t + 40:.0f}Z" fill="{c}"/>')
+        return shaved + top + sheen
+    if style == 'receding':
+        return (f'<path d="M{L - 3:.0f} {cy - 2:.0f} Q{L - 6:.0f} {t + 30:.0f} {L + 16:.0f} {t + 22:.0f} L{L + 18:.0f} {t + 40:.0f} Q{L + 6:.0f} {t + 50:.0f} {L + 4:.0f} {cy - 2:.0f}Z" fill="{c}"/>'
+                f'<path d="M{R + 3:.0f} {cy - 2:.0f} Q{R + 6:.0f} {t + 30:.0f} {R - 16:.0f} {t + 22:.0f} L{R - 18:.0f} {t + 40:.0f} Q{R - 6:.0f} {t + 50:.0f} {R - 4:.0f} {cy - 2:.0f}Z" fill="{c}"/>')
+    if style == 'locs':
+        return f'<path d="{cap}" fill="{c}"/>' + ''.join(f'<path d="M{x:.0f} {t + 26:.0f} v26" stroke="{c}" stroke-width="12" stroke-linecap="round"/>' for x in range(int(L + 20), int(R - 10), 18))
+    return ''
+
+
+def clothes(kind, col, acc, child=False):
+    sx = 'translate(200 -30) scale(.88 1) translate(-200 0)' if child else 'translate(0 -20)'
+    base = f'<path d="M36 520 Q48 344 146 318 L176 300 H224 L254 318 Q352 344 364 520Z" fill="{col}"/>'
     extra = {
-        'tee': f'<path d="M170 308 Q200 336 230 308" fill="none" stroke="{acc}" stroke-width="4"/>',
-        'jacket': f'<path d="M174 306 L200 372 L226 306" fill="#0b0f18" opacity=".55"/><path d="M146 326 L188 420 M254 326 L212 420" stroke="{acc}" stroke-width="5" opacity=".7"/>',
-        'hoodie': f'<path d="M120 340 Q200 300 280 340 Q250 370 200 372 Q150 370 120 340Z" fill="{acc}" opacity=".85"/><path d="M186 372 v50 M214 372 v50" stroke="#e8e2d8" stroke-width="3"/>',
-        'shirt': f'<path d="M174 306 L200 352 L226 306 L218 330 L200 360 L182 330Z" fill="#ece6da"/>',
-        'scarf': f'<path d="M150 318 Q200 360 250 318 L262 346 Q200 392 138 346Z" fill="{acc}"/><path d="M228 360 l12 70 l-22 4z" fill="{acc}"/>',
-        'uniform': f'<path d="M174 306 L200 340 L226 306" fill="#0b0f18" opacity=".6"/><rect x="108" y="338" width="44" height="12" rx="3" fill="{acc}"/><rect x="248" y="338" width="44" height="12" rx="3" fill="{acc}"/><circle cx="200" cy="400" r="5" fill="{acc}"/><circle cx="200" cy="440" r="5" fill="{acc}"/>',
-        'armor': f'<path d="M70 420 Q90 340 160 330 L200 350 L240 330 Q310 340 330 420 Q300 400 270 404 L200 380 L130 404 Q100 400 70 420Z" fill="{acc}"/><path d="M130 404 L200 380 L270 404" stroke="#000" stroke-opacity=".35" stroke-width="3" fill="none"/>',
-        'cloak': f'<path d="M40 520 Q60 330 200 318 Q340 330 360 520Z" fill="{col}"/><path d="M150 330 Q200 360 250 330" stroke="{acc}" stroke-width="6" fill="none"/><circle cx="200" cy="352" r="9" fill="{acc}"/>',
-        'robe': f'<path d="M174 306 L200 520 L226 306" fill="{acc}" opacity=".55"/><path d="M146 326 Q200 400 254 326" stroke="{acc}" stroke-width="4" fill="none"/>',
-        'overalls': f'<path d="M150 380 H250 V520 H150Z" fill="{acc}"/><path d="M150 380 L136 330 M250 380 L264 330" stroke="{acc}" stroke-width="12"/><circle cx="160" cy="392" r="5" fill="#ccc"/><circle cx="240" cy="392" r="5" fill="#ccc"/>',
-        'labcoat': f'<path d="M146 326 L186 520 H40 Q52 350 146 326Z M254 326 L214 520 H360 Q348 350 254 326Z" fill="#e8ebee"/><path d="M174 306 L200 352 L226 306" fill="#2b3440"/>',
-        'collar_gold': f'<path d="M140 330 Q200 382 260 330 L268 350 Q200 404 132 350Z" fill="{acc}"/>',
-        'vest': f'<path d="M146 326 L186 520 H120 Q110 400 146 326Z M254 326 L214 520 H280 Q290 400 254 326Z" fill="{acc}"/>',
+        'tee': f'<path d="M172 300 Q200 326 228 300" fill="none" stroke="{acc}" stroke-width="4"/>',
+        'jacket': f'<path d="M176 300 L200 368 L224 300" fill="#0b0f18" opacity=".55"/><path d="M146 318 L188 420 M254 318 L212 420" stroke="{acc}" stroke-width="5" opacity=".7"/>',
+        'hoodie': f'<path d="M118 334 Q200 292 282 334 Q250 364 200 366 Q150 364 118 334Z" fill="{acc}" opacity=".85"/><path d="M186 366 v50 M214 366 v50" stroke="#e8e2d8" stroke-width="3"/>',
+        'shirt': f'<path d="M176 300 L200 346 L224 300 L216 324 L200 354 L184 324Z" fill="#ece6da"/>',
+        'scarf': f'<path d="M150 310 Q200 352 250 310 L262 338 Q200 384 138 338Z" fill="{acc}"/><path d="M228 352 l12 70 l-22 4z" fill="{acc}"/>',
+        'uniform': f'<path d="M176 300 L200 334 L224 300" fill="#0b0f18" opacity=".6"/><rect x="106" y="332" width="44" height="12" rx="3" fill="{acc}"/><rect x="250" y="332" width="44" height="12" rx="3" fill="{acc}"/><circle cx="200" cy="394" r="5" fill="{acc}"/><circle cx="200" cy="434" r="5" fill="{acc}"/>',
+        'armor': f'<path d="M66 416 Q86 334 158 322 L200 344 L242 322 Q314 334 334 416 Q302 396 270 400 L200 374 L130 400 Q98 396 66 416Z" fill="{acc}"/><path d="M130 400 L200 374 L270 400" stroke="#000" stroke-opacity=".35" stroke-width="3" fill="none"/>',
+        'cloak': f'<path d="M150 322 Q200 352 250 322" stroke="{acc}" stroke-width="6" fill="none"/><circle cx="200" cy="344" r="9" fill="{acc}"/>',
+        'robe': f'<path d="M176 300 L200 520 L224 300" fill="{acc}" opacity=".55"/><path d="M146 318 Q200 392 254 318" stroke="{acc}" stroke-width="4" fill="none"/>',
+        'overalls': f'<path d="M150 376 H250 V520 H150Z" fill="{acc}"/><path d="M150 376 L136 324 M250 376 L264 324" stroke="{acc}" stroke-width="12"/><circle cx="160" cy="388" r="5" fill="#ccc"/><circle cx="240" cy="388" r="5" fill="#ccc"/>',
+        'labcoat': f'<path d="M146 318 L186 520 H36 Q48 344 146 318Z M254 318 L214 520 H364 Q352 344 254 318Z" fill="#e8ebee"/><path d="M176 300 L200 346 L224 300" fill="#2b3440"/>',
+        'collar_gold': f'<path d="M140 322 Q200 374 260 322 L268 342 Q200 396 132 342Z" fill="{acc}"/>',
+        'vest': f'<path d="M146 318 L186 520 H118 Q108 396 146 318Z M254 318 L214 520 H282 Q292 396 254 318Z" fill="{acc}"/>',
     }.get(kind, '')
     if kind == 'cloak':
-        return extra
-    return base + extra
+        base = f'<path d="M36 520 Q56 324 200 310 Q344 324 364 520Z" fill="{col}"/>'
+    return f'<g transform="{sx}">{base}{extra}</g>'
 
 
 def build(p, tone, book_label):
+    f = Face(p)
     skin, shade = SKIN[p.get('skin', 'm2')]
+    dark_skin = p.get('skin', 'm2')[0] == 'd'
     hc = HAIR.get(p.get('hair_color', 'dark'), p.get('hair_color', '#2a1f1c'))
     hs = p.get('hair', 'short')
-    age = p.get('age', 'adult')
+    age = f.age
     child = age == 'child'
-    face_t = 'translate(200 200) scale(.9) translate(-200 -200) translate(0 24)' if child else ''
-    eye_r = 6.5 if child else 5
-    parts = []
-    parts.append('<g transform="translate(200 272) scale(1.36) translate(-200 -200)">')
-    parts.append(f'<path d="M0 410 Q120 380 200 400 T400 390 V520 H0Z" fill="#000" opacity=".22"/>')
-    if p.get('hood'):
-        parts.append(f'<path d="M96 300 Q84 70 200 40 Q316 70 304 300 Q260 230 200 226 Q140 230 96 300Z" fill="{p["hood"]}"/>')
-    parts.append(hair_back(hs, hc))
-    parts.append('<g transform="translate(0 -24)">' + clothes(p.get('clothes', 'tee'), p.get('col', '#3d5149'), p.get('acc', '#c9a76a')) + '</g>')
-    g = []
-    g.append(f'<path d="M176 200 H224 V296 Q200 310 176 296Z" fill="{shade}"/>')
-    g.append(f'<ellipse cx="129" cy="168" rx="11" ry="18" fill="{shade}"/><ellipse cx="271" cy="168" rx="11" ry="18" fill="{shade}"/>')
-    jaw = p.get('jaw', 'oval')
-    if jaw == 'square':
-        g.append(f'<path d="M132 150 Q132 70 200 66 Q268 70 268 150 Q268 226 236 250 Q200 270 164 250 Q132 226 132 150Z" fill="url(#sk)"/>')
-    elif jaw == 'round':
-        g.append(f'<ellipse cx="200" cy="160" rx="72" ry="86" fill="url(#sk)"/>')
-    else:
-        g.append(f'<ellipse cx="200" cy="158" rx="68" ry="92" fill="url(#sk)"/>')
-    g.append('<ellipse cx="188" cy="112" rx="34" ry="18" fill="#fff" opacity=".05"/><path d="M196 172 L194 190" stroke="#fff" stroke-opacity=".18" stroke-width="3" stroke-linecap="round"/>')
-    g.append(f'<ellipse cx="168" cy="196" rx="14" ry="8" fill="#c0504a" opacity=".12"/><ellipse cx="232" cy="196" rx="14" ry="8" fill="#c0504a" opacity=".12"/>')
+    covered = bool(p.get('headscarf') or p.get('headwrap'))
+    hooded = bool(p.get('hood'))
+    cx, cy = f.cx, f.cy
+    out = []
+
+    # Capuche (arrière)
+    if hooded:
+        out.append(f'<path d="M{f.L - 40:.0f} 330 Q{f.L - 46:.0f} {f.top - 40:.0f} 200 {f.top - 54:.0f} Q{f.R + 46:.0f} {f.top - 40:.0f} {f.R + 40:.0f} 330Z" fill="{p["hood"]}"/>')
+    if not covered and not hooded:
+        out.append(hair_back(hs, hc, f))
+    out.append(clothes(p.get('clothes', 'tee'), p.get('col', '#3d5149'), p.get('acc', '#c9a76a'), child))
+
+    # Cou
+    nw = 20 if child else (26 if p.get('jaw') == 'square' else 23)
+    out.append(f'<path d="M{cx - nw} {f.chin - 34:.0f} H{cx + nw} V{276 if child else 284} Q{cx} {290 if child else 298} {cx - nw} {276 if child else 284}Z" fill="{shade}"/>')
+    out.append(f'<path d="M{cx - nw} {f.chin - 6:.0f} Q{cx} {f.chin + 14:.0f} {cx + nw} {f.chin - 6:.0f}" fill="#000" opacity=".18"/>')
+    # Oreilles
+    ey = f.eye_y + 6
+    for side in (-1, 1):
+        x = cx + side * (f.fw - 2)
+        out.append(f'<ellipse cx="{x:.0f}" cy="{ey:.0f}" rx="10" ry="17" fill="{shade}"/><path d="M{x + side * 2:.0f} {ey - 8:.0f} q{side * 4} 8 0 16" stroke="{darker(shade, .8)}" stroke-width="2" fill="none"/>')
+    # Visage
+    out.append(f'<path d="{f.outline()}" fill="url(#sk)"/>')
+    out.append(f'<path d="{f.outline()}" fill="url(#rim)"/>')
+    blush = 0.04 if dark_skin else (0.06 if age in ('mature', 'elder') else 0.10)
+    out.append(f'<ellipse cx="{cx - 34}" cy="{ey + 26:.0f}" rx="15" ry="8" fill="#c0504a" opacity="{blush}"/><ellipse cx="{cx + 34}" cy="{ey + 26:.0f}" rx="15" ry="8" fill="#c0504a" opacity="{blush}"/>')
     if p.get('earrings'):
-        g.append(f'<circle cx="129" cy="190" r="5" fill="{p["earrings"]}"/><circle cx="271" cy="190" r="5" fill="{p["earrings"]}"/>')
-    # eyes
+        for side in (-1, 1):
+            out.append(f'<circle cx="{cx + side * (f.fw - 2):.0f}" cy="{ey + 18:.0f}" r="4.5" fill="{p["earrings"]}"/>')
+    if p.get('freckles'):
+        out.append(''.join(f'<circle cx="{cx + dx}" cy="{ey + dy:.0f}" r="1.5" fill="{darker(skin, .75)}"/>' for dx, dy in [(-38, 18), (-30, 22), (-22, 18), (22, 18), (30, 22), (38, 18), (-6, 14), (6, 14)]))
+
+    # Rides
+    if age in ('mature', 'elder'):
+        o = .55 if age == 'elder' else .3
+        w = darker(skin, .78)
+        out.append(f'<g stroke="{w}" stroke-width="2" fill="none" opacity="{o}" stroke-linecap="round">'
+                   f'<path d="M{cx - 30} {f.top + 34:.0f} q30 -7 60 0"/>'
+                   f'<path d="M{cx - f.eye_dx - f.eye_w - 4:.0f} {f.eye_y + 2:.0f} l-7 -3 M{cx - f.eye_dx - f.eye_w - 4:.0f} {f.eye_y + 6:.0f} l-7 3 M{cx + f.eye_dx + f.eye_w + 4:.0f} {f.eye_y + 2:.0f} l7 -3 M{cx + f.eye_dx + f.eye_w + 4:.0f} {f.eye_y + 6:.0f} l7 3"/>'
+                   f'<path d="M{cx - f.nose_w - 4:.0f} {f.eye_y + f.nose_len + 2:.0f} q-8 18 -2 30 M{cx + f.nose_w + 4:.0f} {f.eye_y + f.nose_len + 2:.0f} q8 18 2 30"/>'
+                   + (f'<path d="M{cx - 26} {f.top + 46:.0f} q26 -6 52 0"/><path d="M{cx - 20} {f.eye_y + 14:.0f} q-8 4 -16 2 M{cx + 20} {f.eye_y + 14:.0f} q8 4 16 2"/>' if age == 'elder' else '') + '</g>')
+
+    # Yeux
     ec = p.get('eye', '#2a1d18')
-    tilt = p.get('brow', 0)
-    for x in (172, 228):
-        g.append(f'<ellipse cx="{x}" cy="160" rx="11" ry="7" fill="#f4efe8"/><circle cx="{x}" cy="160" r="{eye_r}" fill="{ec}"/><circle cx="{x}" cy="160" r="{eye_r*0.5:.1f}" fill="#0d0b0c"/><circle cx="{x+2}" cy="158" r="1.6" fill="#fff"/>')
-        g.append(f'<path d="M{x-12} 160 Q{x} 150 {x+12} 160" stroke="#1d1515" stroke-width="2.4" fill="none"/>')
-    bc = HAIR['dark'] if hc in (HAIR['white'], HAIR['grey'], HAIR['blond']) and age != 'elder' else hc
-    if age == 'elder':
+    blind = p.get('blind')
+    for side in (-1, 1):
+        x = cx + side * f.eye_dx
+        y = f.eye_y
+        w, h = f.eye_w, f.eye_h
+        out.append(f'<path d="M{x - w:.1f} {y:.1f} Q{x:.1f} {y - h * 1.5:.1f} {x + w:.1f} {y:.1f} Q{x:.1f} {y + h * 1.25:.1f} {x - w:.1f} {y:.1f}Z" fill="#f2ece4"/>')
+        ir = h * 0.95
+        if blind:
+            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{ir:.1f}" fill="#c9ced3" opacity=".9"/>')
+        else:
+            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{ir:.1f}" fill="{ec}"/><circle cx="{x:.1f}" cy="{y:.1f}" r="{ir * .5:.1f}" fill="#0d0b0c"/><circle cx="{x + ir * .35:.1f}" cy="{y - ir * .35:.1f}" r="1.6" fill="#fff"/>')
+        out.append(f'<path d="M{x - w - 1:.1f} {y + .5:.1f} Q{x:.1f} {y - h * 1.6:.1f} {x + w + 1:.1f} {y:.1f}" stroke="#1d1515" stroke-width="2.6" fill="none" stroke-linecap="round"/>')
+        out.append(f'<path d="M{x - w * .7:.1f} {y + h * .9:.1f} Q{x:.1f} {y + h * 1.35:.1f} {x + w * .7:.1f} {y + h * .9:.1f}" stroke="{darker(skin, .7)}" stroke-width="1.4" fill="none" opacity=".6"/>')
+    # Sourcils
+    bc = darker(hc, .8) if hc not in (HAIR['white'], HAIR['grey']) else hc
+    if covered and hc in (HAIR['white'],):
         bc = HAIR['grey']
-    g.append(f'<path d="M156 {144+tilt} Q172 {136-tilt} 188 142 M212 142 Q228 {136-tilt} 244 {144+tilt}" stroke="{bc}" stroke-width="{5 if p.get("thick_brow") else 4}" fill="none" stroke-linecap="round"/>')
-    g.append(f'<path d="M198 170 L192 196 Q200 201 208 196" stroke="{shade}" stroke-width="3" fill="none" stroke-linecap="round"/>')
+    for side in (-1, 1):
+        x0 = cx + side * (f.eye_dx - f.eye_w - 2)
+        x1 = cx + side * (f.eye_dx + f.eye_w + 3)
+        yb = f.eye_y - f.brow_gap
+        out.append(f'<path d="M{x0:.1f} {yb + 1:.1f} Q{(x0 + x1) / 2:.1f} {yb - 4 - f.brow_tilt:.1f} {x1:.1f} {yb + 2 + f.brow_tilt * .4:.1f}" stroke="{bc}" stroke-width="{f.brow_w + (1 if p.get("thick_brow") else 0):.1f}" fill="none" stroke-linecap="round"/>')
+    # Nez
+    nt, nb = f.eye_y + 4, f.eye_y + f.nose_len
+    out.append(f'<path d="M{cx - 2} {nt:.0f} Q{cx - 4} {nb - 8:.0f} {cx - f.nose_w / 2:.1f} {nb - 2:.0f} Q{cx} {nb + 4:.0f} {cx + f.nose_w / 2:.1f} {nb - 2:.0f}" stroke="{darker(skin, .72)}" stroke-width="2.6" fill="none" stroke-linecap="round"/>')
+    out.append(f'<path d="M{cx + 3} {nt + 6:.0f} Q{cx + 4} {nb - 10:.0f} {cx + 3} {nb - 6:.0f}" stroke="#fff" stroke-opacity=".14" stroke-width="3" fill="none" stroke-linecap="round"/>')
+    # Bouche
+    my = nb + (13 if child else 17)
+    mw = f.mouth_w
+    lipc = p.get('lip', darker(skin, .62))
     mouth = p.get('mouth', 'neutral')
-    lip = p.get('lip', '#7a3f3a')
-    if mouth == 'smile':
-        g.append(f'<path d="M178 218 Q200 236 222 218" stroke="{lip}" stroke-width="4" fill="none" stroke-linecap="round"/>')
-    elif mouth == 'stern':
-        g.append(f'<path d="M180 222 Q200 218 220 222" stroke="{lip}" stroke-width="4" fill="none" stroke-linecap="round"/>')
-    else:
-        g.append(f'<path d="M181 220 Q200 228 219 220" stroke="{lip}" stroke-width="4" fill="none" stroke-linecap="round"/>')
-    if age in ('elder', 'mature'):
-        o = '.45' if age == 'elder' else '.25'
-        g.append(f'<path d="M150 176 q8 6 16 4 M250 176 q-8 6 -16 4 M176 128 q24 -6 48 0" stroke="{shade}" stroke-width="2" fill="none" opacity="{o}"/>')
-        g.append(f'<path d="M170 206 q-6 14 0 24 M230 206 q6 14 0 24" stroke="{shade}" stroke-width="2.4" fill="none" opacity="{o}"/>')
+    curve = {'smile': 9, 'stern': -1, 'neutral': 3}.get(mouth, 3)
+    out.append(f'<path d="M{cx - mw:.1f} {my:.1f} Q{cx} {my + curve:.1f} {cx + mw:.1f} {my:.1f}" stroke="{lipc}" stroke-width="3" fill="none" stroke-linecap="round"/>')
+    out.append(f'<path d="M{cx - mw * .6:.1f} {my + 3 + max(curve, 0) * .45:.1f} Q{cx} {my + 3 + f.lip + max(curve, 0) * .6:.1f} {cx + mw * .6:.1f} {my + 3 + max(curve, 0) * .45:.1f}" stroke="{lipc}" stroke-width="{f.lip:.1f}" fill="none" stroke-linecap="round" opacity=".45"/>')
+
+    # Barbe
     if p.get('beard'):
         bcol = HAIR.get(p.get('beard_color', p.get('hair_color', 'dark')), hc)
+        jw = f.fw * f.jaw
+        lower = (f'M{cx - f.fw + 2:.0f} {cy + 4:.0f} C{cx - f.fw + 2:.0f} {cy + f.fh * .42:.0f} {cx - jw:.0f} {f.chin - 10:.0f} {cx} {f.chin + (10 if p["beard"] == "full" else 0):.0f} '
+                 f'C{cx + jw:.0f} {f.chin - 10:.0f} {cx + f.fw - 2:.0f} {cy + f.fh * .42:.0f} {cx + f.fw - 2:.0f} {cy + 4:.0f} '
+                 f'Q{cx + f.fw - 16:.0f} {my - 14:.0f} {cx + mw + 6:.0f} {my - 10:.0f} Q{cx} {my - 18:.0f} {cx - mw - 6:.0f} {my - 10:.0f} Q{cx - f.fw + 16:.0f} {my - 14:.0f} {cx - f.fw + 2:.0f} {cy + 4:.0f}Z')
         if p['beard'] == 'full':
-            g.append(f'<path d="M134 168 Q136 240 172 262 Q200 280 228 262 Q264 240 266 168 Q252 214 230 212 Q200 204 170 212 Q148 214 134 168Z" fill="{bcol}"/><path d="M181 220 Q200 228 219 220" stroke="{lip}" stroke-width="4" fill="none"/>')
+            out.append(f'<path d="{lower}" fill="{bcol}"/><path d="M{cx - mw:.1f} {my + 1:.1f} Q{cx} {my + 8:.1f} {cx + mw:.1f} {my + 1:.1f}" stroke="{darker(skin, .5)}" stroke-width="4" fill="none" stroke-linecap="round"/>')
         elif p['beard'] == 'stubble':
-            g.append(f'<path d="M140 190 Q146 246 200 262 Q254 246 260 190 Q246 236 200 244 Q154 236 140 190Z" fill="{bcol}" opacity=".35"/>')
+            out.append(f'<path d="{lower}" fill="{bcol}" opacity=".28"/>')
         elif p['beard'] == 'goatee':
-            g.append(f'<path d="M184 232 Q200 260 216 232 Q200 240 184 232Z" fill="{bcol}"/><path d="M180 212 Q200 206 220 212" stroke="{bcol}" stroke-width="5" fill="none"/>')
+            out.append(f'<path d="M{cx - mw - 2:.0f} {my - 7:.0f} Q{cx} {my - 13:.0f} {cx + mw + 2:.0f} {my - 7:.0f}" stroke="{bcol}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M{cx - 10} {my + 8:.0f} Q{cx} {f.chin + 6:.0f} {cx + 10} {my + 8:.0f}Z" fill="{bcol}"/>')
     if p.get('scar'):
-        g.append('<path d="M236 128 L252 176" stroke="#d8b0a0" stroke-width="3" opacity=".8"/>')
+        x = cx + f.eye_dx + 4
+        out.append(f'<path d="M{x - 6:.0f} {f.eye_y - 26:.0f} L{x + 8:.0f} {f.eye_y + 24:.0f}" stroke="{darker(skin, .7)}" stroke-width="3" opacity=".7" stroke-linecap="round"/><path d="M{x - 5:.0f} {f.eye_y - 25:.0f} L{x + 9:.0f} {f.eye_y + 23:.0f}" stroke="#f1d2c4" stroke-width="1.2" opacity=".55"/>')
     if p.get('glasses'):
         gc = p['glasses']
-        g.append(f'<rect x="152" y="146" width="40" height="28" rx="8" fill="#fff" fill-opacity=".08" stroke="{gc}" stroke-width="3.5"/><rect x="208" y="146" width="40" height="28" rx="8" fill="#fff" fill-opacity=".08" stroke="{gc}" stroke-width="3.5"/><path d="M192 158 h16 M152 156 l-20 -4 M248 156 l20 -4" stroke="{gc}" stroke-width="3"/>')
-    if p.get('freckles'):
-        g.append(''.join(f'<circle cx="{x}" cy="{y}" r="1.6" fill="{shade}"/>' for x, y in [(160,186),(168,190),(176,186),(224,186),(232,190),(240,186),(196,182),(204,182)]))
-    if p.get('paint'):
-        g.append(f'<path d="M150 180 l20 6 M150 190 l18 6" stroke="{p["paint"]}" stroke-width="4" stroke-linecap="round"/>')
-    parts.append(f'<g transform="{face_t}">' + ''.join(g))
-    parts.append(hair_front(hs, hc))
+        for side in (-1, 1):
+            x = cx + side * f.eye_dx
+            out.append(f'<rect x="{x - 19:.1f}" y="{f.eye_y - 13:.1f}" width="38" height="26" rx="8" fill="#fff" fill-opacity=".07" stroke="{gc}" stroke-width="3.2"/>')
+        out.append(f'<path d="M{cx - f.eye_dx + 19:.1f} {f.eye_y - 2:.1f} Q{cx} {f.eye_y - 8:.1f} {cx + f.eye_dx - 19:.1f} {f.eye_y - 2:.1f} M{cx - f.eye_dx - 19:.1f} {f.eye_y - 4:.1f} L{f.L - 2:.1f} {f.eye_y - 6:.1f} M{cx + f.eye_dx + 19:.1f} {f.eye_y - 4:.1f} L{f.R + 2:.1f} {f.eye_y - 6:.1f}" stroke="{gc}" stroke-width="2.6" fill="none"/>')
+
+    # Cheveux (devant) ou couvre-chef
     if p.get('headscarf'):
-        parts.append(f'<path d="M120 170 Q108 50 200 44 Q292 50 280 170 Q276 110 200 100 Q124 110 120 170Z" fill="{p["headscarf"]}"/><path d="M120 170 Q120 250 150 290 L138 300 Q100 250 112 160Z M280 170 Q280 250 250 290 L262 300 Q300 250 288 160Z" fill="{p["headscarf"]}"/>')
-    if p.get('turban'):
-        parts.append(f'<path d="M124 132 Q116 44 200 40 Q284 44 276 132 Q240 100 200 104 Q160 100 124 132Z" fill="{p["turban"]}"/><path d="M140 80 Q200 60 262 100" stroke="#000" stroke-opacity=".2" stroke-width="4" fill="none"/>')
+        c = p['headscarf']
+        out.append(f'<path d="M{f.L - 14:.0f} 300 Q{f.L - 22:.0f} {f.top - 30:.0f} 200 {f.top - 34:.0f} Q{f.R + 22:.0f} {f.top - 30:.0f} {f.R + 14:.0f} 300 '
+                   f'L{cx + 36:.0f} 300 Q{f.R - 4:.0f} {f.chin - 20:.0f} {f.R - 6:.0f} {cy - 10:.0f} Q{f.R - 8:.0f} {f.top + 8:.0f} 200 {f.top + 4:.0f} Q{f.L + 8:.0f} {f.top + 8:.0f} {f.L + 6:.0f} {cy - 10:.0f} Q{f.L + 4:.0f} {f.chin - 20:.0f} {cx - 36:.0f} 300Z" fill="{c}"/>'
+                   f'<path d="M{f.L + 6:.0f} {cy - 10:.0f} Q{f.L + 8:.0f} {f.top + 8:.0f} 200 {f.top + 4:.0f} Q{f.R - 8:.0f} {f.top + 8:.0f} {f.R - 6:.0f} {cy - 10:.0f}" stroke="{darker(c, .7)}" stroke-width="3" fill="none"/>')
+    elif p.get('headwrap'):
+        c = p['headwrap']
+        out.append(f'<path d="M{f.L - 6:.0f} {cy - 14:.0f} Q{f.L - 16:.0f} {f.top - 70:.0f} 200 {f.top - 78:.0f} Q{f.R + 16:.0f} {f.top - 70:.0f} {f.R + 6:.0f} {cy - 14:.0f} Q{f.R - 6:.0f} {f.top + 22:.0f} 200 {f.top + 16:.0f} Q{f.L + 6:.0f} {f.top + 22:.0f} {f.L - 6:.0f} {cy - 14:.0f}Z" fill="{c}"/>'
+                   f'<g stroke="{darker(c, .7)}" stroke-width="3" fill="none"><path d="M{f.L + 4:.0f} {f.top - 10:.0f} Q200 {f.top - 50:.0f} {f.R - 4:.0f} {f.top - 26:.0f}"/><path d="M{f.L + 14:.0f} {f.top - 40:.0f} Q200 {f.top - 76:.0f} {f.R - 10:.0f} {f.top + 2:.0f}"/></g>')
+    elif not hooded:
+        out.append(hair_front(hs, hc, f))
+    else:
+        out.append(hair_front('short' if hs not in ('bald',) else 'bald', hc, f))
+    if hooded:
+        c = p['hood']
+        out.append(f'<path d="M{f.L - 40:.0f} 330 Q{f.L - 46:.0f} {f.top - 40:.0f} 200 {f.top - 54:.0f} Q{f.R + 46:.0f} {f.top - 40:.0f} {f.R + 40:.0f} 330 L{f.R + 8:.0f} 330 '
+                   f'Q{f.R + 14:.0f} {cy:.0f} {f.R + 2:.0f} {f.top + 30:.0f} Q200 {f.top - 26:.0f} {f.L - 2:.0f} {f.top + 30:.0f} Q{f.L - 14:.0f} {cy:.0f} {f.L - 8:.0f} 330Z" fill="{c}"/>'
+                   f'<path d="M{f.L - 8:.0f} 330 Q{f.L - 14:.0f} {cy:.0f} {f.L - 2:.0f} {f.top + 30:.0f} Q200 {f.top - 26:.0f} {f.R + 2:.0f} {f.top + 30:.0f} Q{f.R + 14:.0f} {cy:.0f} {f.R + 8:.0f} 330" stroke="#000" stroke-opacity=".35" stroke-width="5" fill="none"/>')
     if p.get('cap'):
-        parts.append(f'<path d="M128 124 Q130 58 200 56 Q270 58 272 124Z" fill="{p["cap"]}"/><path d="M128 122 Q200 110 300 128 Q260 140 200 132 Q160 132 128 122Z" fill="{p["cap"]}"/><path d="M128 122 Q200 110 300 128" stroke="#000" stroke-opacity=".25" stroke-width="3" fill="none"/>')
-    if p.get('headband'):
-        parts.append(f'<path d="M128 118 Q200 92 272 118" stroke="{p["headband"]}" stroke-width="9" fill="none"/>')
+        c = p['cap']
+        out.append(f'<path d="M{f.L - 2:.0f} {f.top + 36:.0f} Q{f.L:.0f} {f.top - 26:.0f} 200 {f.top - 28:.0f} Q{f.R:.0f} {f.top - 26:.0f} {f.R + 2:.0f} {f.top + 36:.0f}Z" fill="{c}"/>'
+                   f'<path d="M{f.L - 2:.0f} {f.top + 34:.0f} Q200 {f.top + 18:.0f} {f.R + 40:.0f} {f.top + 40:.0f} Q{f.R + 10:.0f} {f.top + 52:.0f} 200 {f.top + 44:.0f} Q{f.L + 20:.0f} {f.top + 44:.0f} {f.L - 2:.0f} {f.top + 34:.0f}Z" fill="{darker(c, .8)}"/>')
     if p.get('crown'):
         c = p['crown']
-        parts.append(f'<path d="M136 92 L150 46 L170 80 L186 34 L200 70 L214 34 L230 80 L250 46 L264 92 Q200 76 136 92Z" fill="{c}" opacity=".95"/><circle cx="200" cy="66" r="5" fill="#e9f4f2"/>')
+        t = f.top - 8
+        out.append(f'<path d="M{cx - 62} {t + 20:.0f} L{cx - 50} {t - 24:.0f} L{cx - 30} {t + 6:.0f} L{cx - 14} {t - 40:.0f} L{cx} {t:.0f} L{cx + 14} {t - 40:.0f} L{cx + 30} {t + 6:.0f} L{cx + 50} {t - 24:.0f} L{cx + 62} {t + 20:.0f} Q{cx} {t + 6:.0f} {cx - 62} {t + 20:.0f}Z" fill="{c}" opacity=".95"/><circle cx="{cx}" cy="{t - 6:.0f}" r="5" fill="#e9f4f2"/>')
     if p.get('laurel'):
-        parts.append(''.join(f'<ellipse cx="{x}" cy="{y}" rx="9" ry="4" fill="{p["laurel"]}" transform="rotate({r} {x} {y})"/>' for x, y, r in [(140,112,-50),(152,96,-35),(168,84,-20),(232,84,20),(248,96,35),(260,112,50)]))
-    parts.append('</g>')
+        lc = p['laurel']
+        t = f.top + 14
+        out.append(''.join(f'<ellipse cx="{cx + s * dx:.0f}" cy="{t + dy:.0f}" rx="11" ry="5" fill="{lc}" transform="rotate({s * r} {cx + s * dx:.0f} {t + dy:.0f})"/>' for s in (-1, 1) for dx, dy, r in [(64, 26, 60), (56, 6, 40), (42, -10, 25), (24, -18, 10)]))
     if p.get('necklace'):
-        parts.append(f'<path d="M168 294 Q200 326 232 294" stroke="{p["necklace"]}" stroke-width="2.5" fill="none"/><circle cx="200" cy="320" r="7" fill="{p["necklace"]}"/>')
+        out.append(f'<path d="M{cx - 30} 278 Q{cx} 308 {cx + 30} 278" stroke="{p["necklace"]}" stroke-width="2.5" fill="none"/><circle cx="{cx}" cy="300" r="7" fill="{p["necklace"]}"/>')
     if p.get('camera'):
-        parts.append('<path d="M150 330 L170 420 M250 330 L230 420" stroke="#1a1a1a" stroke-width="5"/><rect x="164" y="412" width="72" height="46" rx="6" fill="#1e2126"/><circle cx="200" cy="435" r="15" fill="#3a4250" stroke="#9aa3ad" stroke-width="3"/>')
-    parts.append('</g>')
+        out.append('<path d="M150 302 L170 392 M250 302 L230 392" stroke="#1a1a1a" stroke-width="5"/><rect x="164" y="384" width="72" height="46" rx="6" fill="#1e2126"/><circle cx="200" cy="407" r="15" fill="#3a4250" stroke="#9aa3ad" stroke-width="3"/>')
+
+    figure = ''.join(out)
+    scale = 1.30 if child else 1.34
     name = p['name']
-    import hashlib, random
-    rnd = random.Random(int(hashlib.md5(name.encode()).hexdigest()[:8], 16))
-    bokeh = ''.join(f'<circle cx="{rnd.randint(0,400)}" cy="{rnd.randint(0,330)}" r="{rnd.randint(10,42)}" fill="{tone[2] if rnd.random()<.6 else "#ffffff"}" opacity="{rnd.uniform(.05,.2):.2f}"/>' for _ in range(16))
-    back = f'<rect width="400" height="500" fill="url(#bg)"/><g filter="url(#blur)">{bokeh}</g><circle cx="{p.get("glow_x",290)}" cy="140" r="190" fill="url(#gl)"/>'
-    front = '<rect width="400" height="500" fill="url(#vig)"/>'
-    parts.insert(0, back)
-    parts.append(front)
-    defs = f'<defs><linearGradient id="bg" x2=".8" y2="1"><stop stop-color="{tone[0]}"/><stop offset="1" stop-color="{tone[1]}"/></linearGradient><radialGradient id="gl"><stop stop-color="{tone[2]}" stop-opacity=".28"/><stop offset="1" stop-color="{tone[2]}" stop-opacity="0"/></radialGradient><radialGradient id="vig" cx=".5" cy=".42" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient><linearGradient id="sk" x1="0" x2="1"><stop offset=".3" stop-color="{skin}"/><stop offset="1" stop-color="{shade}"/></linearGradient><filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter></defs>'
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Portrait illustré de {esc(name)} — {esc(book_label)}">{defs}{"".join(parts)}</svg>'
+    rnd = random.Random(int(hashlib.md5(name.encode()).hexdigest()[:8], 16) + 7)
+    bokeh = ''.join(f'<circle cx="{rnd.randint(0, 400)}" cy="{rnd.randint(0, 330)}" r="{rnd.randint(10, 42)}" fill="{tone[2] if rnd.random() < .6 else "#ffffff"}" opacity="{rnd.uniform(.05, .2):.2f}"/>' for _ in range(16))
+    defs = (f'<defs><linearGradient id="bg" x2=".8" y2="1"><stop stop-color="{tone[0]}"/><stop offset="1" stop-color="{tone[1]}"/></linearGradient>'
+            f'<radialGradient id="gl"><stop stop-color="{tone[2]}" stop-opacity=".28"/><stop offset="1" stop-color="{tone[2]}" stop-opacity="0"/></radialGradient>'
+            f'<radialGradient id="vig" cx=".5" cy=".42" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient>'
+            f'<linearGradient id="sk" x1="0" x2="1"><stop offset=".25" stop-color="{skin}"/><stop offset="1" stop-color="{shade}"/></linearGradient>'
+            f'<linearGradient id="rim" x1="0" x2="1"><stop offset="0" stop-color="{tone[2]}" stop-opacity=".18"/><stop offset=".12" stop-color="{tone[2]}" stop-opacity="0"/></linearGradient>'
+            f'<filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter></defs>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Portrait illustré de {esc(name)} — {esc(book_label)}">{defs}'
+            f'<rect width="400" height="500" fill="url(#bg)"/><g filter="url(#blur)">{bokeh}</g><circle cx="{p.get("glow_x", 290)}" cy="140" r="190" fill="url(#gl)"/>'
+            f'<g transform="translate(200 {262 if child else 258}) scale({scale}) translate(-200 -200)">{figure}</g>'
+            f'<rect width="400" height="500" fill="url(#vig)"/></svg>')
 
 
 if __name__ == '__main__':
     spec = json.load(open(sys.argv[1], encoding='utf8'))
     out = sys.argv[2]
     os.makedirs(out, exist_ok=True)
+    n = 0
     for book, info in spec.items():
         for p in info['people']:
-            fn = f"{book}-{p['id']}.svg"
-            open(os.path.join(out, fn), 'w', encoding='utf8').write(build(p, info['tone'], info['label']))
-    print('ok')
+            open(os.path.join(out, f"{book}-{p['id']}.svg"), 'w', encoding='utf8').write(build(p, info['tone'], info['label']))
+            n += 1
+    print(n, 'portraits')
