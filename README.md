@@ -48,9 +48,10 @@ Le lecteur HTML autonome de SEVEN inclut les mêmes commandes et ses illustratio
 
 Au 27 novembre 2026 : 13 œuvres, 650 chapitres numérotés, plus le prologue de SEVEN. Les trois PDF historiques ne constituent pas trois œuvres supplémentaires.
 
-- [Quatre sagas](nouveaux-romans.html) : *Les Veilleurs de Brume*, *Les Héritiers de Valdorne* *Arodan — Le Sang des Libres* et *Les Jardins de l’Abîme*, 50 chapitres chacune. Les chapitres 1 à 12 de Brume sont enrichis; les suivants restent courts.
+- [Quatre sagas](nouveaux-romans.html) : *Les Veilleurs de Brume*, *Les Héritiers de Valdorne* *Arodan — Le Sang des Libres* et *Les Jardins de l’Abîme*, 50 chapitres chacune. Les chapitres de Brume, Valdorne et Arodan sont désormais développés en scènes (édition du 28 novembre 2026).
 - *Les Héritiers de Valdorne* (édition du 28 novembre 2026) : les chapitres 1 à 46, auparavant des résumés de 94 à 178 mots, sont développés en scènes de 385 à 520 mots, et le roman passe d’environ 6 900 à 21 500 mots. Les résumés au présent insérés dans le texte sont intégrés au récit. La clé du chapitre 3 se trouve désormais sous une armoire du vestiaire 17, sous les gradins, ce qui supprime la contradiction entre le résumé et le texte. Les chapitres 47 à 50 sont inchangés. *Jusqu’à Toi* : les chapitres 32 à 50 sont développés de la même manière (400 à 560 mots).
 - *Arodan — Le Sang des Libres* (28 novembre 2026) : les chapitres 1 à 46 sont développés en scènes de 370 à 480 mots, et le roman passe d’environ 7 400 à 20 000 mots. Les chapitres 47 à 50 sont inchangés. Conformément à la bible narrative, Bren meurt au chapitre 40, Varis est capturé vivant au chapitre 42, et le sort de Cassien après sa blessure (chapitre 20) n’est pas tranché.
+- *Les Veilleurs de Brume* (28 novembre 2026) : les chapitres 13 à 46, auparavant de 60 à 160 mots, sont développés en scènes de 360 à 470 mots. Les chapitres 1 à 12 et 47 à 50 sont inchangés.
 - [Ma lecture](ma-lecture.html) : progressions, reprises, filtres et carnet de lecture. SEVEN y est inclus.
 - [Personnages](personnages.html), [personnages de Brume](personnages-brume.html) et [sept artistes](seven.html).
 - [Mes livres importés](mes-livres.html) : EPUB/PDF personnels de 30 Mio maximum, conservés dans IndexedDB. Leur lecture nécessite encore des essais avec divers fichiers et appareils.
