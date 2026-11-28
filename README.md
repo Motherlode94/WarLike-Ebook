@@ -52,6 +52,7 @@ Au 27 novembre 2026 : 13 œuvres, 650 chapitres numérotés, plus le prologue de
 - *Les Héritiers de Valdorne* (édition du 28 novembre 2026) : les chapitres 1 à 46, auparavant des résumés de 94 à 178 mots, sont développés en scènes de 385 à 520 mots, et le roman passe d’environ 6 900 à 21 500 mots. Les résumés au présent insérés dans le texte sont intégrés au récit. La clé du chapitre 3 se trouve désormais sous une armoire du vestiaire 17, sous les gradins, ce qui supprime la contradiction entre le résumé et le texte. Les chapitres 47 à 50 sont inchangés. *Jusqu’à Toi* : les chapitres 32 à 50 sont développés de la même manière (400 à 560 mots).
 - *Arodan — Le Sang des Libres* (28 novembre 2026) : les chapitres 1 à 46 sont développés en scènes de 370 à 480 mots, et le roman passe d’environ 7 400 à 20 000 mots. Les chapitres 47 à 50 sont inchangés. Conformément à la bible narrative, Bren meurt au chapitre 40, Varis est capturé vivant au chapitre 42, et le sort de Cassien après sa blessure (chapitre 20) n’est pas tranché.
 - *Les Veilleurs de Brume* (28 novembre 2026) : les chapitres 13 à 46, auparavant de 60 à 160 mots, sont développés en scènes de 360 à 470 mots. Les chapitres 1 à 12 et 47 à 50 sont inchangés.
+- *Les Jardins de l’Abîme* (28 novembre 2026) : les 50 chapitres sont réécrits en scènes chronologiques de 320 à 420 mots (environ 8 800 → 18 200 mots). Les synopsis collés dans le texte, qui faisaient lire certaines scènes dans le désordre, sont intégrés au récit. Le décret est brûlé et la graine conservée ; le sort d’Orane n’est pas tranché ; Naelys choisit de vieillir.
 - [Ma lecture](ma-lecture.html) : progressions, reprises, filtres et carnet de lecture. SEVEN y est inclus.
 - [Personnages](personnages.html), [personnages de Brume](personnages-brume.html) et [sept artistes](seven.html).
 - [Mes livres importés](mes-livres.html) : EPUB/PDF personnels de 30 Mio maximum, conservés dans IndexedDB. Leur lecture nécessite encore des essais avec divers fichiers et appareils.
@@ -83,7 +84,7 @@ Validation de cette édition : 29 tests réussis, scripts des quatre lecteurs v�
 
 ## Les Jardins de l’Abîme — Tome I : Le prix de l’éternité
 
-[Lire les 50 chapitres courts](nouveaux-romans.html?livre=abime). Roman original de dark fantasy, cinq arcs de dix chapitres, couverture SVG originale, navigation du lecteur commun, lecture vocale du navigateur et sauvegarde de progression. Texte court, pas un roman de plusieurs centaines de pages. Aucun EPUB/PDF ni portrait illustré spécifique dans ce lot.
+[Lire les 50 chapitres courts](nouveaux-romans.html?livre=abime). Roman original de dark fantasy, cinq arcs de dix chapitres, couverture SVG originale, navigation du lecteur commun, lecture vocale du navigateur et sauvegarde de progression. Chapitres développés en scènes (édition du 28 novembre 2026). Aucun EPUB/PDF ni portrait illustré spécifique dans ce lot.
 
 ## EXTINCTION 2091
 
