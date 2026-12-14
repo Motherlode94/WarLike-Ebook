@@ -32,6 +32,10 @@ Ces textes restent des **chapitres courts**. Le nombre 50 ne signifie pas que ch
 
 Chaque œuvre du catalogue a sa couverture SVG (`assets/covers/`), y compris SEVEN, Brume, Valdorne et Arodan depuis le 28 novembre 2026. Les 14 couvertures partagent un gabarit commun (`tools/covers/harmonize.py`). Chaque livre affiche aussi les visages de ses personnages principaux au-dessus du texte : 48 nouveaux portraits illustrés originaux, en plus des portraits déjà existants. L’apparence est une proposition d’illustration, à valider : voir `docs/visual-continuity.md`.
 
+## Réglages de lecture
+
+`saisons.html` propose taille du texte (15 à 28 px), largeur de colonne et thème Clair / Sépia / Nuit, mémorisés localement (`warlike:reading-prefs:v1`, `reading-prefs.js`). Les autres lecteurs ne les ont pas encore.
+
 ## Lecture à voix haute
 
 Disponible dans `seven-livre.html`, `saisons.html`, `reader.html` et `nouveaux-romans.html` :
@@ -53,6 +57,7 @@ Au 27 novembre 2026 : 13 œuvres, 650 chapitres numérotés, plus le prologue de
 - *Arodan — Le Sang des Libres* (28 novembre 2026) : les chapitres 1 à 46 sont développés en scènes de 370 à 480 mots, et le roman passe d’environ 7 400 à 20 000 mots. Les chapitres 47 à 50 sont inchangés. Conformément à la bible narrative, Bren meurt au chapitre 40, Varis est capturé vivant au chapitre 42, et le sort de Cassien après sa blessure (chapitre 20) n’est pas tranché.
 - *Les Veilleurs de Brume* (28 novembre 2026) : les chapitres 13 à 46, auparavant de 60 à 160 mots, sont développés en scènes de 360 à 470 mots. Les chapitres 1 à 12 et 47 à 50 sont inchangés.
 - *Les Jardins de l’Abîme* (28 novembre 2026) : les 50 chapitres sont réécrits en scènes chronologiques de 320 à 420 mots (environ 8 800 → 18 200 mots). Les synopsis collés dans le texte, qui faisaient lire certaines scènes dans le désordre, sont intégrés au récit. Le décret est brûlé et la graine conservée ; le sort d’Orane n’est pas tranché ; Naelys choisit de vieillir.
+- *La Dernière Ligne* (14 décembre 2026) : les chapitres 21 à 50 sont développés en scènes de 210 à 260 mots (environ 3 400 → 6 800 mots pour cette partie). Événements, titres et personnages inchangés. Les saisons Jours, Toi, Dieu, Ombres, Heures, Archives et Néon gardent leurs chapitres courts.
 - [Ma lecture](ma-lecture.html) : progressions, reprises, filtres et carnet de lecture. SEVEN y est inclus.
 - [Personnages](personnages.html), [personnages de Brume](personnages-brume.html) et [sept artistes](seven.html).
 - [Mes livres importés](mes-livres.html) : EPUB/PDF personnels de 30 Mio maximum, conservés dans IndexedDB. Leur lecture nécessite encore des essais avec divers fichiers et appareils.
