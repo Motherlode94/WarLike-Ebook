@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-warlike-app="warlike-ebook" lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17211B"><meta name="description" content="WarLike Ebook — quatorze romans et saisons originales de HardieBay à lire en ligne, chapitre par chapitre."><title>WarLike Ebook — HardieBay Books</title>
+<html data-warlike-app="warlike-ebook" lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17211B"><meta name="description" content="WarLike Ebook — quinze romans et saisons originales de HardieBay à lire en ligne, chapitre par chapitre."><title>WarLike Ebook — HardieBay Books</title>
 <link rel="stylesheet" href="./design-system/warlike-foundation.css?v=1.1">
 <link rel="stylesheet" href="./design-system/warlike-shell.css?v=1.1">
 <link rel="stylesheet" href="./warlike-update-status.css">
@@ -142,7 +142,7 @@ body.light .spine img,body.light .item .cover{box-shadow:0 10px 20px #37463D33}
 
 <main>
 <section class="opening" aria-labelledby="titre"><div class="page">
-<h1 id="titre">Quatorze histoires à lire en ligne.</h1>
+<h1 id="titre">Quinze histoires à lire en ligne.</h1>
 <div class="lede"><p>Survie, guerre, enquêtes, cyberpunk, dark fantasy et romance adulte : les romans et saisons originales de HardieBay, à lire chapitre par chapitre. Votre progression reste enregistrée sur cet appareil.</p>
 <div class="actions"><a class="action main" id="heroAction" href="#bibliotheque">Choisir un livre</a><a class="action" href="./nouveaux-romans.html">Lire les nouveaux romans</a></div></div>
 </div>
@@ -166,7 +166,7 @@ body.light .spine img,body.light .item .cover{box-shadow:0 10px 20px #37463D33}
 <p class="count" id="count" aria-live="polite"></p>
 <div id="books" class="books"></div>
 <p id="empty" class="empty">Aucun livre ne correspond à cette recherche. <button type="button" id="reset">Afficher tous les livres</button></p>
-<p class="note">Chaque œuvre compte 50 chapitres. Trois livres existent aussi en PDF : le PDF de « La Promesse des Ombres » est un extrait de 11 pages, la suite se lit sur le site.</p>
+<p class="note">Les œuvres historiques comptent 50 chapitres ; les nouvelles séries peuvent compter 100 épisodes. Trois livres existent aussi en PDF : le PDF de « La Promesse des Ombres » est un extrait de 11 pages, la suite se lit sur le site.</p>
 </section>
 
 <section class="block page" id="personnages" aria-labelledby="t-perso">
@@ -191,6 +191,7 @@ body.light .spine img,body.light .item .cover{box-shadow:0 10px 20px #37463D33}
 <dialog id="modal" aria-labelledby="modalTitle"><button class="close" id="close" aria-label="Fermer">×</button><div class="genre" id="modalGenre"></div><h2 id="modalTitle"></h2><p id="modalDescription"></p><p id="modalMeta"></p><div class="extract" id="excerpt"></div><p id="modalNote"></p><div class="actions"><a class="action main" id="modalRead">Lire</a><a class="action" id="modalPdf" target="_blank" rel="noopener">Ouvrir le PDF</a></div></dialog>
 <script>
 const items=[
+{"id":"favori-des-reines","title":"Le Favori des reines","subtitle":"Saison 1 — Le cercle des reines","genre":"Romance adulte / Drame contemporain","cat":"romance","pages":null,"status":"1 épisode disponible sur 100 + prologue","desc":"Victor, artiste noir de 30 ans, rencontre des femmes plus âgées et influentes. Entre désir, rivalités et ambitions, il refuse de sacrifier son indépendance.","reader":"./le-favori-des-reines.html","total":100},
 {id:'extinction',title:'EXTINCTION 2091',subtitle:'Tome I — L’Humanité après l’Humanité',genre:'Science-fiction / Apocalypse',cat:'survival',pages:null,status:'Roman en 50 chapitres',desc:'Quarante ans après la catastrophe de 2091, Sanaa découvre six formes d’infection et remet en question les frontières de l’humanité.',short:'Sanaa, Abel et la colonie du Fleuve face aux six formes de l’infection.'},
 {id:'abime',title:'Les Jardins de l’Abîme',subtitle:'Tome I — Le prix de l’éternité',genre:'Dark fantasy / Horreur spirituelle',cat:'fantasy',pages:null,status:'Roman en 50 chapitres',desc:'Douze condamnés cherchent une graine qui vainc la mort. Chaque pouvoir exige une dette, chaque immortalité menace un souvenir.',short:'Douze condamnés et une graine qui promet de vaincre la mort.'},
 {id:'seven',title:'WarLike SEVEN — Les voix derrière la lumière',subtitle:'Tome I · Idoles virtuelles',genre:'Science-fiction / Musique / Mystère',cat:'cyberpunk',pages:null,status:'Roman illustré en 50 chapitres, lecture vocale',desc:'AERYN, SEO-YUN, ZAHRA, ISABELLA, NOA, JASLEEN et HIKARI affrontent une huitième voix mystérieuse avant leur premier concert.',short:'Sept idoles virtuelles et une huitième voix avant le premier concert.'},
@@ -208,14 +209,14 @@ const items=[
 ];
 const NOVELS=['brume','valdorne','arodan','abime','extinction'];
 const EDITION=['seven','brume','valdorne','arodan','abime','extinction'];
-const SHELF=['ombres','toi','dieu','ligne','jours','heures','archives','neon','seven','brume','valdorne','arodan','abime','extinction'];
+const SHELF=['favori-des-reines','ombres','toi','dieu','ligne','jours','heures','archives','neon','seven','brume','valdorne','arodan','abime','extinction'];
 const EXCERPTS={ombres:'La première fois qu’elle réussit à disparaître aux yeux de son frère, elle avait attendu qu’il se retourne avant de se cacher derrière un cerisier.\n\n— Je sais que tu es là, dit-il.\n\nElle retint son souffle. Les branches remuaient au-dessus d’elle, chargées de fleurs pâles.\n\n— Ton ombre dépasse.',toi:'Après la rupture d’un barrage, Malik perd tout contact avec Lina, sa fille de dix ans. Sa recherche le conduira à travers des territoires noyés où chaque décision compte.\n\nCeci est un aperçu de l’intrigue, pas une citation du manuscrit.',ligne:'À l’aube du quarante-troisième jour, le pont de Sarne tenait encore. Il n’en restait que deux travées, une chaussée crevassée et les carcasses de trois camions, mais on pouvait passer à pied.',jours:'À trente-deux ans, Adèle avait appris à quitter les lieux avant qu’ils ne deviennent des souvenirs. C’était du moins ce qu’elle racontait à ses amis.',dieu:'Il n’y avait pas de présage cette nuit-là.\n\nPas d’étoile filante traversant le ciel de Veldrath. Pas de tremblement de terre secouant les fondations déjà fragiles du quartier bas.\n\nJuste la pluie — fine, froide, parfaitement indifférente — qui martelait le toit de tôle d’une maison trop petite pour mériter ce nom.',neon:'La carte portait le nom de Sera Voss, la sœur de Naïa déclarée morte cinq ans auparavant. Sous les néons, une notification apparut : « Ne livre pas ce que tu n’as pas encore compris. »',archives:'Dans la main de l’ancien juge, les enquêteurs trouvèrent un fragment de papier bleu : « Ce n’était pas un accident. » La porte se verrouillait pourtant toute seule.',heures:'À 2 h 17, Iris plaça la bande dans le magnétophone. Trois coups résonnèrent depuis l’intérieur de la machine. Puis la voix de Noé demanda : « Iris, tu m’entends ? »'};
 const PDF={ombres:'la-promesse-des-ombres',toi:'jusqua-toi',dieu:'le-dieu-oublie'};
 const $=s=>document.querySelector(s);
 const byId=id=>items.find(b=>b.id===id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cover=id=>'assets/covers/'+id+'.svg';
-const readUrl=(b,chapter)=>b.id==='seven'?'./seven.html':NOVELS.includes(b.id)?'./nouveaux-romans.html?livre='+encodeURIComponent(b.id):'./saisons.html?livre='+encodeURIComponent(b.id);
+const readUrl=(b,chapter)=>b.reader?b.reader:b.id==='seven'?'./seven.html':NOVELS.includes(b.id)?'./nouveaux-romans.html?livre='+encodeURIComponent(b.id):'./saisons.html?livre='+encodeURIComponent(b.id);
 const readLabel=b=>b.id==='seven'?'Ouvrir le lecteur illustré':NOVELS.includes(b.id)?'Lire le roman':'Lire la saison 1';
 const store=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 
@@ -223,6 +224,7 @@ $('#shelf').innerHTML=SHELF.map(id=>{const b=byId(id);return '<a class="spine" h
 $('#edition').innerHTML=EDITION.map(id=>{const b=byId(id);return '<a href="'+readUrl(b)+'"><img loading="lazy" src="'+cover(id)+'" alt=""><div><b>'+esc(b.title.split(' — ')[0])+'</b><span>'+esc(b.short)+'</span></div></a>'}).join('');
 
 function progress(b){
+ if(b.reader){const raw=store('warlike-reading-'+b.id);const n=Number(raw);return raw!==null&&Number.isInteger(n)&&n>=0&&n<=1?{chapter:n,total:b.total}:null;}
  if(NOVELS.includes(b.id)||b.id==='seven'){const raw=store('warlike-reading-'+b.id);const n=Number(raw);if(raw===null||!Number.isInteger(n)||n<0||n>49)return null;return {chapter:n+1}}
  let a=[];try{a=JSON.parse(store('warlike:chapters:'+b.id)||'[]')}catch(e){}
  if(!Array.isArray(a))return null;a=a.map(Number).filter(n=>Number.isInteger(n)&&n>=1&&n<=50);if(!a.length)return null;return {chapter:Math.max(...a)}
@@ -230,7 +232,7 @@ function progress(b){
 const started=SHELF.map(byId).map(b=>({b,p:progress(b)})).filter(x=>x.p);
 if(started.length){
  $('#continuer').hidden=false;
- $('#resume').innerHTML=started.slice(0,6).map(({b,p})=>'<a href="'+(b.id==='seven'?'./seven-livre.html':readUrl(b))+'"><img src="'+cover(b.id)+'" alt=""><div><b>'+esc(b.title.split(' — ')[0])+'</b><small>Chapitre '+p.chapter+' sur 50</small><div class="bar"><i style="width:'+(p.chapter*2)+'%"></i></div></div></a>').join('');
+ $('#resume').innerHTML=started.slice(0,6).map(({b,p})=>'<a href="'+(b.id==='seven'?'./seven-livre.html':readUrl(b))+'"><img src="'+cover(b.id)+'" alt=""><div><b>'+esc(b.title.split(' — ')[0])+'</b><small>'+(b.reader?'Épisode ':'Chapitre ')+p.chapter+' sur '+(p.total||50)+'</small><div class="bar"><i style="width:'+(p.chapter/(p.total||50)*100)+'%"></i></div></div></a>').join('');
  const first=started[0];$('#heroAction').textContent='Reprendre '+first.b.title.split(' — ')[0];$('#heroAction').href='#continuer';
 }
 
