@@ -34,7 +34,7 @@ Chaque œuvre du catalogue a sa couverture SVG (`assets/covers/`), y compris SEV
 
 ## Réglages de lecture
 
-`saisons.html` propose taille du texte (15 à 28 px), largeur de colonne et thème Clair / Sépia / Nuit, mémorisés localement (`warlike:reading-prefs:v1`, `reading-prefs.js`). Les autres lecteurs ne les ont pas encore.
+`saisons.html` propose taille du texte (15 à 28 px), largeur de colonne et thème Clair / Sépia / Nuit, mémorisés localement (`warlike:reading-prefs:v1`, `reading-prefs.js`). Les autres lecteurs ne les ont pas encore. Dans le même lecteur : flèches ← / → pour changer de chapitre, Échap pour fermer (inactives dans un champ de saisie), barre de progression du chapitre et bouton « Reprendre au chapitre N » (`reader-nav.js`, aucune donnée nouvelle stockée).
 
 ## Lecture à voix haute
 
