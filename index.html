@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-warlike-app="warlike-ebook" lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17211B"><meta name="description" content="WarLike Ebook — quinze romans et saisons originales de HardieBay à lire en ligne, chapitre par chapitre."><title>WarLike Ebook — HardieBay Books</title>
+<html data-warlike-app="warlike-ebook" lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17211B"><meta name="description" content="WarLike Ebook — seize romans et saisons originales de HardieBay à lire en ligne, chapitre par chapitre."><title>WarLike Ebook — HardieBay Books</title>
 <link rel="stylesheet" href="./design-system/warlike-foundation.css?v=1.1">
 <link rel="stylesheet" href="./design-system/warlike-shell.css?v=1.1">
 <link rel="stylesheet" href="./warlike-update-status.css">
@@ -132,7 +132,7 @@ body.light .spine img,body.light .item .cover{box-shadow:0 10px 20px #37463D33}
 @media(max-width:820px){.links{display:none}.menu{display:block}.lede{grid-template-columns:1fr}.foot .page{grid-template-columns:1fr 1fr}.foot .page>div:first-child{grid-column:1/-1}}
 @media(max-width:560px){:root{--page:calc(100% - 32px)}.edition{grid-template-columns:1fr}.books{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}.item p{-webkit-line-clamp:2}.search{flex:1 1 100%}.filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.filter{flex:none}.spine{width:108px}.shelf{padding-inline:0}.spine:first-child{margin-left:16px}.spine:last-child{margin-right:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spine,.spine span{transition:none}}
-</style></head><body>
+</style><link rel="stylesheet" href="./text-edition.css"></head><body class="wl-text-edition">
 <a class="skip" href="#bibliotheque">Aller à la bibliothèque</a>
 <details class="warlike-update-notice"><summary>Mises à jour en cours</summary><p>WarLike évolue : améliorations et nouvelles fonctionnalités. Vous pouvez continuer à utiliser cette application normalement.</p></details>
 <header class="top"><div class="page"><a class="logo" href="./index.html">WarLike <span>Ebook</span></a>
@@ -142,11 +142,11 @@ body.light .spine img,body.light .item .cover{box-shadow:0 10px 20px #37463D33}
 
 <main>
 <section class="opening" aria-labelledby="titre"><div class="page">
-<h1 id="titre">Quinze histoires à lire en ligne.</h1>
+<h1 id="titre">Seize histoires à lire en ligne.</h1>
 <div class="lede"><p>Survie, guerre, enquêtes, cyberpunk, dark fantasy et romance adulte : les romans et saisons originales de HardieBay, à lire chapitre par chapitre. Votre progression reste enregistrée sur cet appareil.</p>
 <div class="actions"><a class="action main" id="heroAction" href="#bibliotheque">Choisir un livre</a><a class="action" href="./nouveaux-romans.html">Lire les nouveaux romans</a></div></div>
 </div>
-<div class="shelf" id="shelf" aria-label="Toutes les couvertures"></div>
+<div class="shelf" id="shelf" aria-label="Accès rapide aux livres"></div>
 </section>
 
 <section class="block page" id="continuer" hidden aria-labelledby="t-continuer">
@@ -170,14 +170,14 @@ body.light .spine img,body.light .item .cover{box-shadow:0 10px 20px #37463D33}
 </section>
 
 <section class="block page" id="personnages" aria-labelledby="t-perso">
-<div class="head"><div><h2 id="t-perso">Les personnages</h2><p class="intro">Portraits, rôles et liens de famille de chaque saga.</p></div><a href="./personnages-reference.html">Voir tous les portraits</a></div>
+<div class="head"><div><h2 id="t-perso">Les personnages</h2><p class="intro">Rôles et liens de famille de chaque saga.</p></div><a href="./personnages-reference.html">Voir tous les portraits</a></div>
 <div class="faces">
-<a href="./personnages.html"><img loading="lazy" src="assets/characters/elias.webp" alt=""><b>Elias Mavoko</b><small>La Dernière Ligne</small></a>
-<a href="./personnages.html"><img loading="lazy" src="assets/characters/malik.webp" alt=""><b>Malik</b><small>Jusqu’à Toi</small></a>
-<a href="./personnages.html"><img loading="lazy" src="assets/characters/kain.webp" alt=""><b>Kaïn</b><small>Le Dieu Oublié</small></a>
-<a href="./personnages-brume.html"><img loading="lazy" src="assets/characters/brume-eline.svg" alt=""><b>Éline Varo</b><small>Les Veilleurs de Brume</small></a>
-<a href="./personnages-reference.html"><img loading="lazy" src="assets/characters/arodan-arodan.svg" alt=""><b>Arodan</b><small>Le Sang des Libres</small></a>
-<a href="./personnages-reference.html"><img loading="lazy" src="assets/characters/extinction-sanaa.svg" alt=""><b>Sanaa</b><small>EXTINCTION 2091</small></a>
+<a href="./personnages.html"><b>Elias Mavoko</b><small>La Dernière Ligne</small></a>
+<a href="./personnages.html"><b>Malik</b><small>Jusqu’à Toi</small></a>
+<a href="./personnages.html"><b>Kaïn</b><small>Le Dieu Oublié</small></a>
+<a href="./personnages-brume.html"><b>Éline Varo</b><small>Les Veilleurs de Brume</small></a>
+<a href="./personnages-reference.html"><b>Arodan</b><small>Le Sang des Libres</small></a>
+<a href="./personnages-reference.html"><b>Sanaa</b><small>EXTINCTION 2091</small></a>
 </div>
 </section>
 </main>
@@ -195,7 +195,7 @@ const items=[
 {"id":"favori-des-reines","title":"Le Favori des reines","subtitle":"Saison 1 — Le cercle des reines","genre":"Romance adulte / Thriller criminel","cat":"romance","pages":null,"status":"4 épisodes disponibles sur 100 + prologue","desc":"Victor, artiste noir de 30 ans, rencontre des femmes plus âgées et influentes. Derrière leur influence se cache le Cercle des Sept, une entente criminelle qui menace leur avenir. Victor refuse de sacrifier son indépendance.","reader":"./le-favori-des-reines.html","total":100},
 {id:'extinction',title:'EXTINCTION 2091',subtitle:'Tome I — L’Humanité après l’Humanité',genre:'Science-fiction / Apocalypse',cat:'survival',pages:null,status:'Roman en 50 chapitres',desc:'Quarante ans après la catastrophe de 2091, Sanaa découvre six formes d’infection et remet en question les frontières de l’humanité.',short:'Sanaa, Abel et la colonie du Fleuve face aux six formes de l’infection.'},
 {id:'abime',title:'Les Jardins de l’Abîme',subtitle:'Tome I — Le prix de l’éternité',genre:'Dark fantasy / Horreur spirituelle',cat:'fantasy',pages:null,status:'Roman en 50 chapitres',desc:'Douze condamnés cherchent une graine qui vainc la mort. Chaque pouvoir exige une dette, chaque immortalité menace un souvenir.',short:'Douze condamnés et une graine qui promet de vaincre la mort.'},
-{id:'seven',title:'WarLike SEVEN — Les voix derrière la lumière',subtitle:'Tome I · Idoles virtuelles',genre:'Science-fiction / Musique / Mystère',cat:'cyberpunk',pages:null,status:'Roman illustré en 50 chapitres, lecture vocale',desc:'AERYN, SEO-YUN, ZAHRA, ISABELLA, NOA, JASLEEN et HIKARI affrontent une huitième voix mystérieuse avant leur premier concert.',short:'Sept idoles virtuelles et une huitième voix avant le premier concert.'},
+{id:'seven',title:'WarLike SEVEN — Les voix derrière la lumière',subtitle:'Tome I · Idoles virtuelles',genre:'Science-fiction / Musique / Mystère',cat:'cyberpunk',pages:null,status:'Roman en 50 chapitres, lecture vocale',desc:'AERYN, SEO-YUN, ZAHRA, ISABELLA, NOA, JASLEEN et HIKARI affrontent une huitième voix mystérieuse avant leur premier concert.',short:'Sept idoles virtuelles et une huitième voix avant le premier concert.'},
 {id:'ombres',title:'La Promesse des Ombres',subtitle:'Le chemin vers la guérisseuse',genre:'Ninja / Fantasy',cat:'fantasy',pages:11,status:'Saison 1 en 50 chapitres, PDF de 11 pages',desc:'Née dans une famille de ninjas, une petite sœur voit son grand frère blessé par une lame empoisonnée lors de l’attaque de leur clan. Elle le traîne à travers la forêt et la neige jusqu’à une guérisseuse bannie. Épuisée, elle s’évanouit devant sa porte. Un secret sur le poison ouvre un nouveau chapitre.'},
 {id:'toi',title:'Jusqu’à Toi',subtitle:'Tome 1 — Les Terres Noyées',genre:'Survival / Drame',cat:'survival',pages:160,status:'Saison 1 en 50 chapitres, PDF de 160 pages',desc:'Après la rupture d’un barrage, Malik perd le contact avec Lina, sa fille de dix ans. Il traverse des routes noyées, des villes abandonnées et des territoires dangereux pour la retrouver. Une histoire de survie et de ténacité.'},
 {id:'dieu',title:'Le Dieu Oublié',subtitle:'Tome I — La Cendre et le Réveil',genre:'Dark fantasy',cat:'fantasy',pages:66,status:'Saison 1 en 50 chapitres, PDF des chapitres I à X',desc:'Les dix chapitres originaux sont prolongés dans une saison de cinquante chapitres courts. À Veldrath, Kaïn, sa mère Mara, Ceth et Soran affrontent les traces d’une histoire volontairement effacée. Tome I : La Cendre et le Réveil.'},
@@ -218,11 +218,11 @@ const byId=id=>items.find(b=>b.id===id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cover=id=>'assets/covers/'+id+'.svg';
 const readUrl=(b,chapter)=>b.reader?b.reader:b.id==='seven'?'./seven.html':NOVELS.includes(b.id)?'./nouveaux-romans.html?livre='+encodeURIComponent(b.id):'./saisons.html?livre='+encodeURIComponent(b.id);
-const readLabel=b=>b.id==='seven'?'Ouvrir le lecteur illustré':NOVELS.includes(b.id)?'Lire le roman':'Lire la saison 1';
+const readLabel=b=>b.id==='seven'?'Lire le roman':NOVELS.includes(b.id)?'Lire le roman':'Lire la saison 1';
 const store=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 
-$('#shelf').innerHTML=SHELF.map(id=>{const b=byId(id);return '<a class="spine" href="'+readUrl(b)+'"><img src="'+cover(id)+'" alt="'+esc(b.title)+'" width="150" height="210"><span>'+esc(b.title.split(' — ')[0])+'</span></a>'}).join('');
-$('#edition').innerHTML=EDITION.map(id=>{const b=byId(id);return '<a href="'+readUrl(b)+'"><img loading="lazy" src="'+cover(id)+'" alt=""><div><b>'+esc(b.title.split(' — ')[0])+'</b><span>'+esc(b.short)+'</span></div></a>'}).join('');
+$('#shelf').innerHTML=SHELF.map(id=>{const b=byId(id);return '<a class="spine" href="'+readUrl(b)+'"><span>'+esc(b.title.split(' — ')[0])+'</span></a>'}).join('');
+$('#edition').innerHTML=EDITION.map(id=>{const b=byId(id);return '<a href="'+readUrl(b)+'"><div><b>'+esc(b.title.split(' — ')[0])+'</b><span>'+esc(b.short)+'</span></div></a>'}).join('');
 
 function progress(b){
  if(b.reader){const raw=store('warlike-reading-'+b.id);const n=Number(raw);return raw!==null&&Number.isInteger(n)&&n>=0&&n<=(b.available??4)?{chapter:n,total:b.total}:null;}
@@ -233,7 +233,7 @@ function progress(b){
 const started=SHELF.map(byId).map(b=>({b,p:progress(b)})).filter(x=>x.p);
 if(started.length){
  $('#continuer').hidden=false;
- $('#resume').innerHTML=started.slice(0,6).map(({b,p})=>'<a href="'+(b.id==='seven'?'./seven-livre.html':readUrl(b))+'"><img src="'+cover(b.id)+'" alt=""><div><b>'+esc(b.title.split(' — ')[0])+'</b><small>'+(b.reader?'Épisode ':'Chapitre ')+p.chapter+' sur '+(p.total||50)+'</small><div class="bar"><i style="width:'+(p.chapter/(p.total||50)*100)+'%"></i></div></div></a>').join('');
+ $('#resume').innerHTML=started.slice(0,6).map(({b,p})=>'<a href="'+(b.id==='seven'?'./seven-livre.html':readUrl(b))+'"><div><b>'+esc(b.title.split(' — ')[0])+'</b><small>'+(b.reader?'Épisode ':'Chapitre ')+p.chapter+' sur '+(p.total||50)+'</small><div class="bar"><i style="width:'+(p.chapter/(p.total||50)*100)+'%"></i></div></div></a>').join('');
  const first=started[0];$('#heroAction').textContent='Reprendre '+first.b.title.split(' — ')[0];$('#heroAction').href='#continuer';
 }
 
@@ -241,7 +241,7 @@ let filter='all';
 function draw(){
  const q=$('#search').value.toLocaleLowerCase('fr').trim();
  const list=items.filter(b=>(filter==='all'||b.cat===filter)&&[b.title,b.subtitle,b.genre,b.desc].join(' ').toLocaleLowerCase('fr').includes(q));
- $('#books').innerHTML=list.map(b=>'<article class="item"><a class="cover" href="'+readUrl(b)+'" tabindex="-1" aria-hidden="true"><img loading="lazy" src="'+cover(b.id)+'" alt=""></a><div class="genre">'+esc(b.genre)+'</div><h3><a href="'+readUrl(b)+'">'+esc(b.title)+'</a></h3><p>'+esc(b.desc)+'</p><div class="status">'+esc(b.status)+'</div><div class="row"><a href="'+readUrl(b)+'">'+readLabel(b)+'</a><button type="button" data-id="'+b.id+'">Résumé et extrait</button></div></article>').join('');
+ $('#books').innerHTML=list.map(b=>'<article class="item"><div class="genre">'+esc(b.genre)+'</div><h3><a href="'+readUrl(b)+'">'+esc(b.title)+'</a></h3><p>'+esc(b.desc)+'</p><div class="status">'+esc(b.status)+'</div><div class="row"><a href="'+readUrl(b)+'">'+readLabel(b)+'</a><button type="button" data-id="'+b.id+'">Résumé et extrait</button></div></article>').join('');
  $('#empty').style.display=list.length?'none':'block';
  $('#count').textContent=list.length===items.length?items.length+' livres':list.length+' livre'+(list.length>1?'s':'')+' sur '+items.length;
 }
