@@ -1,0 +1,15 @@
+{
+ "version":1,
+ "note":"Encyclopédie publique de L’Abandon des Immortels. Ne contient que ce que révèlent le prologue et les dix premiers épisodes. Les entrées plus avancées sont dans la bible interne et seront ouvertes selon la progression de lecture dans un lot ultérieur.",
+ "revealedThrough":10,
+ "entries":[
+  {"id":"chayah-vehuiah","type":"personnage","name":"CHAYAH VEHUIAH","revealedAt":0,"summary":"Immortel libre, qui s’est interposé devant ZI LANG face à la flamme d’un dieu primordial dans les gorges d’ASHKAR. Il refuse de promettre un mariage terrestre."},
+  {"id":"zi-lang","type":"personnage","name":"ZI LANG","revealedAt":0,"summary":"Reine et déesse guerrière. Elle a rencontré d’autres CHAYAH avant lui ; aucun ne lui avait donné le sentiment d’être comprise."},
+  {"id":"seraphine","type":"personnage","name":"SÉRAPHINE","revealedAt":8,"summary":"Voyageuse qui aime CHAYAH et dit ne pas vouloir qu’il choisisse entre elle et ZI. Elle restaure un jardin et garde son indépendance."},
+  {"id":"ashkar","type":"lieu","name":"Gorges d’ASHKAR","revealedAt":0,"summary":"Gorges aux frontières de VARDEN, où ZI et CHAYAH ont fait face à un dieu primordial."},
+  {"id":"sanctuaire","type":"lieu","name":"Le sanctuaire","revealedAt":1,"summary":"Lieu de rendez-vous de ZI et CHAYAH."},
+  {"id":"chambre-aux-etoiles","type":"lieu","name":"La Chambre aux Étoiles","revealedAt":5,"summary":"Pièce du sanctuaire dont le plafond reproduit les constellations des mondes disparus ; son balcon s’ouvre sur sept lunes."},
+  {"id":"dix-lumieres","type":"notion","name":"Les dix lumières","revealedAt":9,"summary":"Mosaïque de la tradition spirituelle des personnages, dont Malkhout, la royauté, Tiferet, l’harmonie, et Hessed, la bienveillance. Les personnages les lisent comme des symboles, non comme des règles."},
+  {"id":"registre","type":"objet","name":"Le registre des CHAYAH disparus","revealedAt":2,"summary":"Ancien livre où figurent les noms des incarnations disparues de CHAYAH."}
+ ]
+}
