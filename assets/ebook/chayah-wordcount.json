@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 45172,
+  "episodeWords": 47214,
   "prologueWords": 156,
-  "totalWords": 45328,
+  "totalWords": 47370,
   "episodesWritten": 67,
-  "progressVsEpisodeTarget": 7.53,
+  "progressVsEpisodeTarget": 7.87,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 197.1,
+  "readingMinutes": 206,
   "autoStates": {
    "synopsis": 30,
    "brouillon": 15,
@@ -92,9 +92,9 @@
    "from": 61,
    "to": 70,
    "episodes": 7,
-   "words": 16794,
+   "words": 18836,
    "targetWords": 60000,
-   "readingMinutes": 73
+   "readingMinutes": 81.9
   }
  ],
  "episodes": [
@@ -695,10 +695,10 @@
   {
    "number": 67,
    "title": "La fleur venue du ciel",
-   "words": 5573,
+   "words": 7615,
    "titleWords": 5,
-   "paragraphs": 338,
-   "readingMinutes": 24.2,
+   "paragraphs": 464,
+   "readingMinutes": 33.1,
    "autoState": "développé"
   }
  ],
