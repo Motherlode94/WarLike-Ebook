@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 33246,
+  "episodeWords": 39599,
   "prologueWords": 156,
-  "totalWords": 33402,
-  "episodesWritten": 65,
-  "progressVsEpisodeTarget": 5.54,
+  "totalWords": 39755,
+  "episodesWritten": 66,
+  "progressVsEpisodeTarget": 6.6,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 145.2,
+  "readingMinutes": 172.8,
   "autoStates": {
    "synopsis": 30,
-   "brouillon": 18,
-   "développé": 17
+   "brouillon": 15,
+   "développé": 21
   },
   "branchWords": 0
  },
@@ -74,7 +74,7 @@
    "from": 41,
    "to": 50,
    "episodes": 10,
-   "words": 9043,
+   "words": 9048,
    "targetWords": 60000,
    "readingMinutes": 39.3
   },
@@ -83,18 +83,18 @@
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 9528,
+   "words": 10948,
    "targetWords": 60000,
-   "readingMinutes": 41.4
+   "readingMinutes": 47.6
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
-   "episodes": 5,
-   "words": 6293,
+   "episodes": 6,
+   "words": 11221,
    "targetWords": 60000,
-   "readingMinutes": 27.4
+   "readingMinutes": 48.8
   }
  ],
  "episodes": [
@@ -542,19 +542,19 @@
   {
    "number": 50,
    "title": "Les blessures d'AÉLYSIA",
-   "words": 1224,
+   "words": 1229,
    "titleWords": 3,
-   "paragraphs": 69,
+   "paragraphs": 70,
    "readingMinutes": 5.3,
    "autoState": "développé"
   },
   {
    "number": 51,
    "title": "La fête des marées célestes",
-   "words": 805,
+   "words": 1066,
    "titleWords": 5,
-   "paragraphs": 53,
-   "readingMinutes": 3.5,
+   "paragraphs": 66,
+   "readingMinutes": 4.6,
    "autoState": "développé"
   },
   {
@@ -569,47 +569,47 @@
   {
    "number": 53,
    "title": "La patience des créateurs",
-   "words": 759,
+   "words": 1009,
    "titleWords": 4,
-   "paragraphs": 53,
-   "readingMinutes": 3.3,
+   "paragraphs": 68,
+   "readingMinutes": 4.4,
    "autoState": "développé"
   },
   {
    "number": 54,
    "title": "Une lune de miel à LUMÉRIA",
-   "words": 1027,
+   "words": 1034,
    "titleWords": 6,
-   "paragraphs": 66,
+   "paragraphs": 67,
    "readingMinutes": 4.5,
    "autoState": "développé"
   },
   {
    "number": 55,
    "title": "L'ombre sous les marées",
-   "words": 523,
+   "words": 530,
    "titleWords": 4,
-   "paragraphs": 35,
+   "paragraphs": 36,
    "readingMinutes": 2.3,
    "autoState": "brouillon"
   },
   {
    "number": 56,
    "title": "Le gardien des profondeurs",
-   "words": 608,
+   "words": 897,
    "titleWords": 4,
-   "paragraphs": 36,
-   "readingMinutes": 2.6,
-   "autoState": "brouillon"
+   "paragraphs": 51,
+   "readingMinutes": 3.9,
+   "autoState": "développé"
   },
   {
    "number": 57,
    "title": "Les cartes des vies perdues",
-   "words": 521,
+   "words": 820,
    "titleWords": 5,
-   "paragraphs": 20,
-   "readingMinutes": 2.3,
-   "autoState": "brouillon"
+   "paragraphs": 36,
+   "readingMinutes": 3.6,
+   "autoState": "développé"
   },
   {
    "number": 58,
@@ -623,28 +623,28 @@
   {
    "number": 59,
    "title": "Les lieux où l'on revient",
-   "words": 530,
+   "words": 820,
    "titleWords": 5,
-   "paragraphs": 30,
-   "readingMinutes": 2.3,
-   "autoState": "brouillon"
+   "paragraphs": 46,
+   "readingMinutes": 3.6,
+   "autoState": "développé"
   },
   {
    "number": 60,
    "title": "Deux âmes sous le tonnerre",
-   "words": 3406,
+   "words": 3423,
    "titleWords": 5,
-   "paragraphs": 357,
-   "readingMinutes": 14.8,
+   "paragraphs": 358,
+   "readingMinutes": 14.9,
    "autoState": "développé"
   },
   {
    "number": 61,
    "title": "Le pays des douze lunes",
-   "words": 827,
+   "words": 1559,
    "titleWords": 5,
-   "paragraphs": 58,
-   "readingMinutes": 3.6,
+   "paragraphs": 120,
+   "readingMinutes": 6.8,
    "autoState": "développé"
   },
   {
@@ -668,19 +668,28 @@
   {
    "number": 64,
    "title": "Le premier serment",
-   "words": 1532,
+   "words": 3868,
    "titleWords": 3,
-   "paragraphs": 94,
-   "readingMinutes": 6.7,
+   "paragraphs": 215,
+   "readingMinutes": 16.8,
    "autoState": "développé"
   },
   {
    "number": 65,
    "title": "L'alliance des deux couronnes",
-   "words": 1325,
+   "words": 1361,
    "titleWords": 4,
    "paragraphs": 80,
-   "readingMinutes": 5.8,
+   "readingMinutes": 5.9,
+   "autoState": "développé"
+  },
+  {
+   "number": 66,
+   "title": "Une journée sans couronne",
+   "words": 1824,
+   "titleWords": 4,
+   "paragraphs": 112,
+   "readingMinutes": 7.9,
    "autoState": "développé"
   }
  ],
