@@ -1,0 +1,702 @@
+{
+ "ruleVersion": 1,
+ "generatedFrom": "abandon-des-immortels.html",
+ "wordsPerMinute": 230,
+ "target": {
+  "words": 600000,
+  "episodes": 100,
+  "prologueWords": 5000,
+  "episodesPerArc": 10
+ },
+ "totals": {
+  "episodeWords": 39599,
+  "prologueWords": 156,
+  "totalWords": 39755,
+  "episodesWritten": 66,
+  "progressVsEpisodeTarget": 6.6,
+  "progressVsPrologueTarget": 3.12,
+  "readingMinutes": 172.8,
+  "autoStates": {
+   "synopsis": 30,
+   "brouillon": 15,
+   "développé": 21
+  },
+  "branchWords": 0
+ },
+ "prologue": {
+  "number": 0,
+  "title": "Prologue — Celui qu’elle ne pouvait tuer",
+  "words": 156,
+  "titleWords": 6,
+  "paragraphs": 7,
+  "readingMinutes": 0.7,
+  "autoState": "synopsis"
+ },
+ "arcs": [
+  {
+   "arc": 1,
+   "from": 1,
+   "to": 10,
+   "episodes": 10,
+   "words": 1613,
+   "targetWords": 60000,
+   "readingMinutes": 7
+  },
+  {
+   "arc": 2,
+   "from": 11,
+   "to": 20,
+   "episodes": 10,
+   "words": 1062,
+   "targetWords": 60000,
+   "readingMinutes": 4.6
+  },
+  {
+   "arc": 3,
+   "from": 21,
+   "to": 30,
+   "episodes": 10,
+   "words": 1865,
+   "targetWords": 60000,
+   "readingMinutes": 8.1
+  },
+  {
+   "arc": 4,
+   "from": 31,
+   "to": 40,
+   "episodes": 10,
+   "words": 3842,
+   "targetWords": 60000,
+   "readingMinutes": 16.7
+  },
+  {
+   "arc": 5,
+   "from": 41,
+   "to": 50,
+   "episodes": 10,
+   "words": 9048,
+   "targetWords": 60000,
+   "readingMinutes": 39.3
+  },
+  {
+   "arc": 6,
+   "from": 51,
+   "to": 60,
+   "episodes": 10,
+   "words": 10948,
+   "targetWords": 60000,
+   "readingMinutes": 47.6
+  },
+  {
+   "arc": 7,
+   "from": 61,
+   "to": 70,
+   "episodes": 6,
+   "words": 11221,
+   "targetWords": 60000,
+   "readingMinutes": 48.8
+  }
+ ],
+ "episodes": [
+  {
+   "number": 1,
+   "title": "À tes risques et périls",
+   "words": 216,
+   "titleWords": 5,
+   "paragraphs": 17,
+   "readingMinutes": 0.9,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 2,
+   "title": "Les noms disparus",
+   "words": 133,
+   "titleWords": 3,
+   "paragraphs": 8,
+   "readingMinutes": 0.6,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 3,
+   "title": "Une promesse sans chaînes",
+   "words": 131,
+   "titleWords": 4,
+   "paragraphs": 12,
+   "readingMinutes": 0.6,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 4,
+   "title": "Le banquet des immortels",
+   "words": 136,
+   "titleWords": 4,
+   "paragraphs": 10,
+   "readingMinutes": 0.6,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 5,
+   "title": "La chambre aux étoiles",
+   "words": 312,
+   "titleWords": 4,
+   "paragraphs": 14,
+   "readingMinutes": 1.4,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 6,
+   "title": "Le droit de dire non",
+   "words": 110,
+   "titleWords": 5,
+   "paragraphs": 10,
+   "readingMinutes": 0.5,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 7,
+   "title": "Rien que nous deux",
+   "words": 190,
+   "titleWords": 4,
+   "paragraphs": 23,
+   "readingMinutes": 0.8,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 8,
+   "title": "SÉRAPHINE",
+   "words": 140,
+   "titleWords": 1,
+   "paragraphs": 8,
+   "readingMinutes": 0.6,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 9,
+   "title": "La couronne invisible",
+   "words": 120,
+   "titleWords": 3,
+   "paragraphs": 8,
+   "readingMinutes": 0.5,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 10,
+   "title": "Le choix de CHAYAH",
+   "words": 125,
+   "titleWords": 4,
+   "paragraphs": 7,
+   "readingMinutes": 0.5,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 11,
+   "title": "Les lettres sans réponse",
+   "words": 121,
+   "titleWords": 4,
+   "paragraphs": 7,
+   "readingMinutes": 0.5,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 12,
+   "title": "La lumière de Hessed",
+   "words": 105,
+   "titleWords": 4,
+   "paragraphs": 8,
+   "readingMinutes": 0.5,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 13,
+   "title": "Le jardin de SÉRAPHINE",
+   "words": 104,
+   "titleWords": 4,
+   "paragraphs": 8,
+   "readingMinutes": 0.5,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 14,
+   "title": "Le retour de la reine",
+   "words": 110,
+   "titleWords": 5,
+   "paragraphs": 8,
+   "readingMinutes": 0.5,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 15,
+   "title": "Le registre ouvert",
+   "words": 111,
+   "titleWords": 3,
+   "paragraphs": 8,
+   "readingMinutes": 0.5,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 16,
+   "title": "L'harmonie et la mesure",
+   "words": 98,
+   "titleWords": 4,
+   "paragraphs": 7,
+   "readingMinutes": 0.4,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 17,
+   "title": "Une soirée choisie",
+   "words": 102,
+   "titleWords": 3,
+   "paragraphs": 6,
+   "readingMinutes": 0.4,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 18,
+   "title": "Le seuil du sanctuaire",
+   "words": 89,
+   "titleWords": 4,
+   "paragraphs": 6,
+   "readingMinutes": 0.4,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 19,
+   "title": "Le Tikkoun",
+   "words": 108,
+   "titleWords": 2,
+   "paragraphs": 7,
+   "readingMinutes": 0.5,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 20,
+   "title": "Trois chemins, une rencontre",
+   "words": 114,
+   "titleWords": 4,
+   "paragraphs": 6,
+   "readingMinutes": 0.5,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 21,
+   "title": "Les portes du sanctuaire",
+   "words": 180,
+   "titleWords": 4,
+   "paragraphs": 11,
+   "readingMinutes": 0.8,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 22,
+   "title": "Le sceau de la reine",
+   "words": 178,
+   "titleWords": 5,
+   "paragraphs": 11,
+   "readingMinutes": 0.8,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 23,
+   "title": "Les deux lampes",
+   "words": 165,
+   "titleWords": 3,
+   "paragraphs": 11,
+   "readingMinutes": 0.7,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 24,
+   "title": "Une invitation de SÉRAPHINE",
+   "words": 219,
+   "titleWords": 4,
+   "paragraphs": 10,
+   "readingMinutes": 1,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 25,
+   "title": "L'orage de ZI LANG",
+   "words": 171,
+   "titleWords": 4,
+   "paragraphs": 11,
+   "readingMinutes": 0.7,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 26,
+   "title": "Le Yihoud",
+   "words": 238,
+   "titleWords": 2,
+   "paragraphs": 14,
+   "readingMinutes": 1,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 27,
+   "title": "Le voyage de SÉRAPHINE",
+   "words": 161,
+   "titleWords": 4,
+   "paragraphs": 9,
+   "readingMinutes": 0.7,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 28,
+   "title": "Le miroir de la reine",
+   "words": 164,
+   "titleWords": 5,
+   "paragraphs": 11,
+   "readingMinutes": 0.7,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 29,
+   "title": "La parole donnée",
+   "words": 172,
+   "titleWords": 3,
+   "paragraphs": 8,
+   "readingMinutes": 0.7,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 30,
+   "title": "Le premier pas",
+   "words": 217,
+   "titleWords": 3,
+   "paragraphs": 15,
+   "readingMinutes": 0.9,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 31,
+   "title": "L’invitation de la reine",
+   "words": 238,
+   "titleWords": 4,
+   "paragraphs": 10,
+   "readingMinutes": 1,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 32,
+   "title": "Les caprices de la reine",
+   "words": 173,
+   "titleWords": 5,
+   "paragraphs": 10,
+   "readingMinutes": 0.8,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 33,
+   "title": "Les souvenirs de SÉRAPHINE",
+   "words": 295,
+   "titleWords": 4,
+   "paragraphs": 12,
+   "readingMinutes": 1.3,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 34,
+   "title": "Les confidences de la reine",
+   "words": 159,
+   "titleWords": 5,
+   "paragraphs": 14,
+   "readingMinutes": 0.7,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 35,
+   "title": "Le banquet des immortelles",
+   "words": 178,
+   "titleWords": 4,
+   "paragraphs": 9,
+   "readingMinutes": 0.8,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 36,
+   "title": "L'homme aux mille énigmes",
+   "words": 170,
+   "titleWords": 4,
+   "paragraphs": 12,
+   "readingMinutes": 0.7,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 37,
+   "title": "La jalousie du lendemain",
+   "words": 161,
+   "titleWords": 4,
+   "paragraphs": 8,
+   "readingMinutes": 0.7,
+   "autoState": "synopsis"
+  },
+  {
+   "number": 38,
+   "title": "La constellation retrouvée",
+   "words": 628,
+   "titleWords": 3,
+   "paragraphs": 41,
+   "readingMinutes": 2.7,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 39,
+   "title": "Le duel des présents",
+   "words": 538,
+   "titleWords": 4,
+   "paragraphs": 44,
+   "readingMinutes": 2.3,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 40,
+   "title": "La plus grande énigme",
+   "words": 1302,
+   "titleWords": 4,
+   "paragraphs": 132,
+   "readingMinutes": 5.7,
+   "autoState": "développé"
+  },
+  {
+   "number": 41,
+   "title": "Le royaume des âmes silencieuses",
+   "words": 384,
+   "titleWords": 5,
+   "paragraphs": 36,
+   "readingMinutes": 1.7,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 42,
+   "title": "Celui qui portait ton visage",
+   "words": 590,
+   "titleWords": 5,
+   "paragraphs": 49,
+   "readingMinutes": 2.6,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 43,
+   "title": "Une confiance à conquérir",
+   "words": 447,
+   "titleWords": 4,
+   "paragraphs": 43,
+   "readingMinutes": 1.9,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 44,
+   "title": "Les caprices de la Mère",
+   "words": 675,
+   "titleWords": 5,
+   "paragraphs": 57,
+   "readingMinutes": 2.9,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 45,
+   "title": "Le tonnerre du conquérant",
+   "words": 851,
+   "titleWords": 4,
+   "paragraphs": 63,
+   "readingMinutes": 3.7,
+   "autoState": "développé"
+  },
+  {
+   "number": 46,
+   "title": "Une éternité à partager",
+   "words": 930,
+   "titleWords": 4,
+   "paragraphs": 87,
+   "readingMinutes": 4,
+   "autoState": "développé"
+  },
+  {
+   "number": 47,
+   "title": "Le réveil des immortels",
+   "words": 1373,
+   "titleWords": 4,
+   "paragraphs": 137,
+   "readingMinutes": 6,
+   "autoState": "développé"
+  },
+  {
+   "number": 48,
+   "title": "Six jours loin de la reine",
+   "words": 999,
+   "titleWords": 6,
+   "paragraphs": 92,
+   "readingMinutes": 4.3,
+   "autoState": "développé"
+  },
+  {
+   "number": 49,
+   "title": "Sous les océans suspendus",
+   "words": 1570,
+   "titleWords": 4,
+   "paragraphs": 89,
+   "readingMinutes": 6.8,
+   "autoState": "développé"
+  },
+  {
+   "number": 50,
+   "title": "Les blessures d'AÉLYSIA",
+   "words": 1229,
+   "titleWords": 3,
+   "paragraphs": 70,
+   "readingMinutes": 5.3,
+   "autoState": "développé"
+  },
+  {
+   "number": 51,
+   "title": "La fête des marées célestes",
+   "words": 1066,
+   "titleWords": 5,
+   "paragraphs": 66,
+   "readingMinutes": 4.6,
+   "autoState": "développé"
+  },
+  {
+   "number": 52,
+   "title": "La couronne et le silence",
+   "words": 754,
+   "titleWords": 5,
+   "paragraphs": 56,
+   "readingMinutes": 3.3,
+   "autoState": "développé"
+  },
+  {
+   "number": 53,
+   "title": "La patience des créateurs",
+   "words": 1009,
+   "titleWords": 4,
+   "paragraphs": 68,
+   "readingMinutes": 4.4,
+   "autoState": "développé"
+  },
+  {
+   "number": 54,
+   "title": "Une lune de miel à LUMÉRIA",
+   "words": 1034,
+   "titleWords": 6,
+   "paragraphs": 67,
+   "readingMinutes": 4.5,
+   "autoState": "développé"
+  },
+  {
+   "number": 55,
+   "title": "L'ombre sous les marées",
+   "words": 530,
+   "titleWords": 4,
+   "paragraphs": 36,
+   "readingMinutes": 2.3,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 56,
+   "title": "Le gardien des profondeurs",
+   "words": 897,
+   "titleWords": 4,
+   "paragraphs": 51,
+   "readingMinutes": 3.9,
+   "autoState": "développé"
+  },
+  {
+   "number": 57,
+   "title": "Les cartes des vies perdues",
+   "words": 820,
+   "titleWords": 5,
+   "paragraphs": 36,
+   "readingMinutes": 3.6,
+   "autoState": "développé"
+  },
+  {
+   "number": 58,
+   "title": "Trois visages dans l'infini",
+   "words": 595,
+   "titleWords": 4,
+   "paragraphs": 26,
+   "readingMinutes": 2.6,
+   "autoState": "brouillon"
+  },
+  {
+   "number": 59,
+   "title": "Les lieux où l'on revient",
+   "words": 820,
+   "titleWords": 5,
+   "paragraphs": 46,
+   "readingMinutes": 3.6,
+   "autoState": "développé"
+  },
+  {
+   "number": 60,
+   "title": "Deux âmes sous le tonnerre",
+   "words": 3423,
+   "titleWords": 5,
+   "paragraphs": 358,
+   "readingMinutes": 14.9,
+   "autoState": "développé"
+  },
+  {
+   "number": 61,
+   "title": "Le pays des douze lunes",
+   "words": 1559,
+   "titleWords": 5,
+   "paragraphs": 120,
+   "readingMinutes": 6.8,
+   "autoState": "développé"
+  },
+  {
+   "number": 62,
+   "title": "La chambre sans couronne",
+   "words": 754,
+   "titleWords": 4,
+   "paragraphs": 50,
+   "readingMinutes": 3.3,
+   "autoState": "développé"
+  },
+  {
+   "number": 63,
+   "title": "Le défi des océans",
+   "words": 1855,
+   "titleWords": 4,
+   "paragraphs": 107,
+   "readingMinutes": 8.1,
+   "autoState": "développé"
+  },
+  {
+   "number": 64,
+   "title": "Le premier serment",
+   "words": 3868,
+   "titleWords": 3,
+   "paragraphs": 215,
+   "readingMinutes": 16.8,
+   "autoState": "développé"
+  },
+  {
+   "number": 65,
+   "title": "L'alliance des deux couronnes",
+   "words": 1361,
+   "titleWords": 4,
+   "paragraphs": 80,
+   "readingMinutes": 5.9,
+   "autoState": "développé"
+  },
+  {
+   "number": 66,
+   "title": "Une journée sans couronne",
+   "words": 1824,
+   "titleWords": 4,
+   "paragraphs": 112,
+   "readingMinutes": 7.9,
+   "autoState": "développé"
+  }
+ ],
+ "branches": [],
+ "duplicates": {
+  "count": 0,
+  "extraWords": 0,
+  "items": []
+ }
+}
