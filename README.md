@@ -89,3 +89,7 @@ Validation de cette édition : 29 tests réussis, scripts des quatre lecteurs v�
 ## EXTINCTION 2091
 
 [50 chapitres courts](nouveaux-romans.html?livre=extinction). Quatorze œuvres et 700 chapitres numérotés au catalogue après cet ajout. Récit original, six catégories fictives d’infectés. Chapitres développés en scènes chronologiques (édition du 28 novembre 2026, environ 17 000 mots). Pas encore de PDF/EPUB.
+
+## Bible CHAYAH
+
+`docs/chayah/bible-interne.md` : bible narrative **avec spoilers**, usage interne (sources par épisode, statuts établi / indiqué / non établi, contradictions à trancher). `assets/ebook/chayah-encyclopedie.json` : encyclopédie publique limitée au prologue et aux dix premiers épisodes. `docs/ebook-wordcount.md` : règle de comptage lexical et rapport de progression.
