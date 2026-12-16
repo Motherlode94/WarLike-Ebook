@@ -9,16 +9,16 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 90558,
+  "episodeWords": 94708,
   "prologueWords": 156,
-  "totalWords": 90714,
+  "totalWords": 94864,
   "episodesWritten": 73,
-  "progressVsEpisodeTarget": 15.09,
+  "progressVsEpisodeTarget": 15.78,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 394.4,
+  "readingMinutes": 412.5,
   "autoStates": {
-   "synopsis": 9,
-   "brouillon": 28,
+   "synopsis": 0,
+   "brouillon": 37,
    "développé": 36
   },
   "branchWords": 0
@@ -38,36 +38,36 @@
    "from": 1,
    "to": 10,
    "episodes": 10,
-   "words": 3836,
+   "words": 4739,
    "targetWords": 60000,
-   "readingMinutes": 16.7
+   "readingMinutes": 20.6
   },
   {
    "arc": 2,
    "from": 11,
    "to": 20,
    "episodes": 10,
-   "words": 3089,
+   "words": 4480,
    "targetWords": 60000,
-   "readingMinutes": 13.4
+   "readingMinutes": 19.5
   },
   {
    "arc": 3,
    "from": 21,
    "to": 30,
    "episodes": 10,
-   "words": 4086,
+   "words": 5015,
    "targetWords": 60000,
-   "readingMinutes": 17.8
+   "readingMinutes": 21.8
   },
   {
    "arc": 4,
    "from": 31,
    "to": 40,
    "episodes": 10,
-   "words": 5403,
+   "words": 6330,
    "targetWords": 60000,
-   "readingMinutes": 23.5
+   "readingMinutes": 27.5
   },
   {
    "arc": 5,
@@ -164,11 +164,11 @@
   {
    "number": 7,
    "title": "Rien que nous deux",
-   "words": 190,
+   "words": 645,
    "titleWords": 4,
-   "paragraphs": 23,
-   "readingMinutes": 0.8,
-   "autoState": "synopsis"
+   "paragraphs": 56,
+   "readingMinutes": 2.8,
+   "autoState": "brouillon"
   },
   {
    "number": 8,
@@ -191,11 +191,11 @@
   {
    "number": 10,
    "title": "Le choix de CHAYAH",
-   "words": 125,
+   "words": 573,
    "titleWords": 4,
-   "paragraphs": 7,
-   "readingMinutes": 0.5,
-   "autoState": "synopsis"
+   "paragraphs": 33,
+   "readingMinutes": 2.5,
+   "autoState": "brouillon"
   },
   {
    "number": 11,
@@ -218,11 +218,11 @@
   {
    "number": 13,
    "title": "Le jardin de SÉRAPHINE",
-   "words": 104,
+   "words": 598,
    "titleWords": 4,
-   "paragraphs": 8,
-   "readingMinutes": 0.5,
-   "autoState": "synopsis"
+   "paragraphs": 43,
+   "readingMinutes": 2.6,
+   "autoState": "brouillon"
   },
   {
    "number": 14,
@@ -254,11 +254,11 @@
   {
    "number": 17,
    "title": "Une soirée choisie",
-   "words": 102,
+   "words": 538,
    "titleWords": 3,
-   "paragraphs": 6,
-   "readingMinutes": 0.4,
-   "autoState": "synopsis"
+   "paragraphs": 34,
+   "readingMinutes": 2.3,
+   "autoState": "brouillon"
   },
   {
    "number": 18,
@@ -281,11 +281,11 @@
   {
    "number": 20,
    "title": "Trois chemins, une rencontre",
-   "words": 114,
+   "words": 575,
    "titleWords": 4,
-   "paragraphs": 6,
-   "readingMinutes": 0.5,
-   "autoState": "synopsis"
+   "paragraphs": 37,
+   "readingMinutes": 2.5,
+   "autoState": "brouillon"
   },
   {
    "number": 21,
@@ -326,11 +326,11 @@
   {
    "number": 25,
    "title": "L'orage de ZI LANG",
-   "words": 171,
+   "words": 645,
    "titleWords": 4,
-   "paragraphs": 11,
-   "readingMinutes": 0.7,
-   "autoState": "synopsis"
+   "paragraphs": 41,
+   "readingMinutes": 2.8,
+   "autoState": "brouillon"
   },
   {
    "number": 26,
@@ -362,11 +362,11 @@
   {
    "number": 29,
    "title": "La parole donnée",
-   "words": 172,
+   "words": 627,
    "titleWords": 3,
-   "paragraphs": 8,
-   "readingMinutes": 0.7,
-   "autoState": "synopsis"
+   "paragraphs": 39,
+   "readingMinutes": 2.7,
+   "autoState": "brouillon"
   },
   {
    "number": 30,
@@ -407,20 +407,20 @@
   {
    "number": 34,
    "title": "Les confidences de la reine",
-   "words": 159,
+   "words": 600,
    "titleWords": 5,
-   "paragraphs": 14,
-   "readingMinutes": 0.7,
-   "autoState": "synopsis"
+   "paragraphs": 50,
+   "readingMinutes": 2.6,
+   "autoState": "brouillon"
   },
   {
    "number": 35,
    "title": "Le banquet des immortelles",
-   "words": 178,
+   "words": 664,
    "titleWords": 4,
-   "paragraphs": 9,
-   "readingMinutes": 0.8,
-   "autoState": "synopsis"
+   "paragraphs": 43,
+   "readingMinutes": 2.9,
+   "autoState": "brouillon"
   },
   {
    "number": 36,
