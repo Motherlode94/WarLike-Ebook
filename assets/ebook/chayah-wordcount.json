@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 82205,
+  "episodeWords": 84112,
   "prologueWords": 156,
-  "totalWords": 82361,
-  "episodesWritten": 69,
-  "progressVsEpisodeTarget": 13.7,
+  "totalWords": 84268,
+  "episodesWritten": 70,
+  "progressVsEpisodeTarget": 14.02,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 358.1,
+  "readingMinutes": 366.4,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 28,
-   "développé": 32
+   "développé": 33
   },
   "branchWords": 0
  },
@@ -91,10 +91,10 @@
    "arc": 7,
    "from": 61,
    "to": 70,
-   "episodes": 9,
-   "words": 33357,
+   "episodes": 10,
+   "words": 35264,
    "targetWords": 60000,
-   "readingMinutes": 145
+   "readingMinutes": 153.3
   }
  ],
  "episodes": [
@@ -717,6 +717,15 @@
    "titleWords": 5,
    "paragraphs": 142,
    "readingMinutes": 8.7,
+   "autoState": "développé"
+  },
+  {
+   "number": 70,
+   "title": "La lettre qui attend",
+   "words": 1907,
+   "titleWords": 4,
+   "paragraphs": 152,
+   "readingMinutes": 8.3,
    "autoState": "développé"
   }
  ],
