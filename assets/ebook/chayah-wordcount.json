@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 113280,
+  "episodeWords": 114869,
   "prologueWords": 156,
-  "totalWords": 113436,
+  "totalWords": 115025,
   "episodesWritten": 73,
-  "progressVsEpisodeTarget": 18.88,
+  "progressVsEpisodeTarget": 19.14,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 493.2,
+  "readingMinutes": 500.1,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 3,
@@ -38,9 +38,9 @@
    "from": 1,
    "to": 10,
    "episodes": 10,
-   "words": 9493,
+   "words": 10009,
    "targetWords": 60000,
-   "readingMinutes": 41.3
+   "readingMinutes": 43.5
   },
   {
    "arc": 2,
@@ -56,18 +56,18 @@
    "from": 21,
    "to": 30,
    "episodes": 10,
-   "words": 8998,
+   "words": 9549,
    "targetWords": 60000,
-   "readingMinutes": 39.1
+   "readingMinutes": 41.5
   },
   {
    "arc": 4,
    "from": 31,
    "to": 40,
    "episodes": 10,
-   "words": 10877,
+   "words": 11399,
    "targetWords": 60000,
-   "readingMinutes": 47.3
+   "readingMinutes": 49.6
   },
   {
    "arc": 5,
@@ -155,10 +155,10 @@
   {
    "number": 6,
    "title": "Le droit de dire non",
-   "words": 863,
+   "words": 1379,
    "titleWords": 5,
-   "paragraphs": 61,
-   "readingMinutes": 3.8,
+   "paragraphs": 99,
+   "readingMinutes": 6,
    "autoState": "développé"
   },
   {
@@ -299,10 +299,10 @@
   {
    "number": 22,
    "title": "Le sceau de la reine",
-   "words": 1073,
+   "words": 1624,
    "titleWords": 5,
-   "paragraphs": 64,
-   "readingMinutes": 4.7,
+   "paragraphs": 105,
+   "readingMinutes": 7.1,
    "autoState": "développé"
   },
   {
@@ -425,10 +425,10 @@
   {
    "number": 36,
    "title": "L'homme aux mille énigmes",
-   "words": 835,
+   "words": 1357,
    "titleWords": 4,
-   "paragraphs": 59,
-   "readingMinutes": 3.6,
+   "paragraphs": 96,
+   "readingMinutes": 5.9,
    "autoState": "développé"
   },
   {
