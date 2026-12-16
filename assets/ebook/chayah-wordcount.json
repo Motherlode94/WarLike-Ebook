@@ -9,16 +9,16 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 56898,
+  "episodeWords": 59503,
   "prologueWords": 156,
-  "totalWords": 57054,
+  "totalWords": 59659,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 9.48,
+  "progressVsEpisodeTarget": 9.92,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 248.1,
+  "readingMinutes": 259.4,
   "autoStates": {
-   "synopsis": 19,
-   "brouillon": 23,
+   "synopsis": 16,
+   "brouillon": 26,
    "développé": 26
   },
   "branchWords": 0
@@ -38,63 +38,63 @@
    "from": 1,
    "to": 10,
    "episodes": 10,
-   "words": 2825,
+   "words": 3123,
    "targetWords": 60000,
-   "readingMinutes": 12.3
+   "readingMinutes": 13.6
   },
   {
    "arc": 2,
    "from": 11,
    "to": 20,
    "episodes": 10,
-   "words": 1998,
+   "words": 2247,
    "targetWords": 60000,
-   "readingMinutes": 8.7
+   "readingMinutes": 9.8
   },
   {
    "arc": 3,
    "from": 21,
    "to": 30,
    "episodes": 10,
-   "words": 2631,
+   "words": 2905,
    "targetWords": 60000,
-   "readingMinutes": 11.4
+   "readingMinutes": 12.6
   },
   {
    "arc": 4,
    "from": 31,
    "to": 40,
    "episodes": 10,
-   "words": 4570,
+   "words": 4818,
    "targetWords": 60000,
-   "readingMinutes": 19.9
+   "readingMinutes": 20.9
   },
   {
    "arc": 5,
    "from": 41,
    "to": 50,
    "episodes": 10,
-   "words": 9758,
+   "words": 10003,
    "targetWords": 60000,
-   "readingMinutes": 42.4
+   "readingMinutes": 43.5
   },
   {
    "arc": 6,
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 13562,
+   "words": 13800,
    "targetWords": 60000,
-   "readingMinutes": 59
+   "readingMinutes": 60
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 21554,
+   "words": 22607,
    "targetWords": 60000,
-   "readingMinutes": 93.7
+   "readingMinutes": 98.3
   }
  ],
  "episodes": [
@@ -146,11 +146,11 @@
   {
    "number": 6,
    "title": "Le droit de dire non",
-   "words": 110,
+   "words": 408,
    "titleWords": 5,
-   "paragraphs": 10,
-   "readingMinutes": 0.5,
-   "autoState": "synopsis"
+   "paragraphs": 28,
+   "readingMinutes": 1.8,
+   "autoState": "brouillon"
   },
   {
    "number": 7,
@@ -218,11 +218,11 @@
   {
    "number": 14,
    "title": "Le retour de la reine",
-   "words": 110,
+   "words": 359,
    "titleWords": 5,
-   "paragraphs": 8,
-   "readingMinutes": 0.5,
-   "autoState": "synopsis"
+   "paragraphs": 25,
+   "readingMinutes": 1.6,
+   "autoState": "brouillon"
   },
   {
    "number": 15,
@@ -335,10 +335,10 @@
   {
    "number": 27,
    "title": "Le voyage de SÉRAPHINE",
-   "words": 422,
+   "words": 696,
    "titleWords": 4,
-   "paragraphs": 22,
-   "readingMinutes": 1.8,
+   "paragraphs": 35,
+   "readingMinutes": 3,
    "autoState": "brouillon"
   },
   {
@@ -416,11 +416,11 @@
   {
    "number": 36,
    "title": "L'homme aux mille énigmes",
-   "words": 170,
+   "words": 418,
    "titleWords": 4,
-   "paragraphs": 12,
-   "readingMinutes": 0.7,
-   "autoState": "synopsis"
+   "paragraphs": 27,
+   "readingMinutes": 1.8,
+   "autoState": "brouillon"
   },
   {
    "number": 37,
@@ -533,10 +533,10 @@
   {
    "number": 49,
    "title": "Sous les océans suspendus",
-   "words": 1570,
+   "words": 1815,
    "titleWords": 4,
-   "paragraphs": 89,
-   "readingMinutes": 6.8,
+   "paragraphs": 104,
+   "readingMinutes": 7.9,
    "autoState": "développé"
   },
   {
@@ -632,10 +632,10 @@
   {
    "number": 60,
    "title": "Deux âmes sous le tonnerre",
-   "words": 3657,
+   "words": 3895,
    "titleWords": 5,
-   "paragraphs": 367,
-   "readingMinutes": 15.9,
+   "paragraphs": 382,
+   "readingMinutes": 16.9,
    "autoState": "développé"
   },
   {
@@ -659,10 +659,10 @@
   {
    "number": 63,
    "title": "Le défi des océans",
-   "words": 1855,
+   "words": 2054,
    "titleWords": 4,
-   "paragraphs": 107,
-   "readingMinutes": 8.1,
+   "paragraphs": 118,
+   "readingMinutes": 8.9,
    "autoState": "développé"
   },
   {
@@ -677,28 +677,28 @@
   {
    "number": 65,
    "title": "L'alliance des deux couronnes",
-   "words": 1681,
+   "words": 1975,
    "titleWords": 4,
-   "paragraphs": 95,
-   "readingMinutes": 7.3,
+   "paragraphs": 111,
+   "readingMinutes": 8.6,
    "autoState": "développé"
   },
   {
    "number": 66,
    "title": "Une journée sans couronne",
-   "words": 1824,
+   "words": 2099,
    "titleWords": 4,
-   "paragraphs": 112,
-   "readingMinutes": 7.9,
+   "paragraphs": 128,
+   "readingMinutes": 9.1,
    "autoState": "développé"
   },
   {
    "number": 67,
    "title": "La fleur venue du ciel",
-   "words": 7615,
+   "words": 7900,
    "titleWords": 5,
-   "paragraphs": 464,
-   "readingMinutes": 33.1,
+   "paragraphs": 481,
+   "readingMinutes": 34.3,
    "autoState": "développé"
   },
   {
