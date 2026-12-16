@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 64074,
+  "episodeWords": 64764,
   "prologueWords": 156,
-  "totalWords": 64230,
+  "totalWords": 64920,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 10.68,
+  "progressVsEpisodeTarget": 10.79,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 279.3,
+  "readingMinutes": 282.3,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 33,
@@ -92,9 +92,9 @@
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 23340,
+   "words": 24030,
    "targetWords": 60000,
-   "readingMinutes": 101.5
+   "readingMinutes": 104.5
   }
  ],
  "episodes": [
@@ -704,10 +704,10 @@
   {
    "number": 68,
    "title": "Les mondes du renoncement",
-   "words": 1865,
+   "words": 2555,
    "titleWords": 4,
-   "paragraphs": 105,
-   "readingMinutes": 8.1,
+   "paragraphs": 137,
+   "readingMinutes": 11.1,
    "autoState": "développé"
   }
  ],
