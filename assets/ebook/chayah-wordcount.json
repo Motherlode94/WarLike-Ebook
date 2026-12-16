@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 86206,
+  "episodeWords": 88448,
   "prologueWords": 156,
-  "totalWords": 86362,
-  "episodesWritten": 71,
-  "progressVsEpisodeTarget": 14.37,
+  "totalWords": 88604,
+  "episodesWritten": 72,
+  "progressVsEpisodeTarget": 14.74,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 375.5,
+  "readingMinutes": 385.2,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 28,
-   "développé": 34
+   "développé": 35
   },
   "branchWords": 0
  },
@@ -100,10 +100,10 @@
    "arc": 8,
    "from": 71,
    "to": 80,
-   "episodes": 1,
-   "words": 2094,
+   "episodes": 2,
+   "words": 4336,
    "targetWords": 60000,
-   "readingMinutes": 9.1
+   "readingMinutes": 18.9
   }
  ],
  "episodes": [
@@ -744,6 +744,15 @@
    "titleWords": 5,
    "paragraphs": 151,
    "readingMinutes": 9.1,
+   "autoState": "développé"
+  },
+  {
+   "number": 72,
+   "title": "Le chant du lendemain",
+   "words": 2242,
+   "titleWords": 4,
+   "paragraphs": 182,
+   "readingMinutes": 9.7,
    "autoState": "développé"
   }
  ],
