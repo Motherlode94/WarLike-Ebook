@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 75389,
+  "episodeWords": 76570,
   "prologueWords": 156,
-  "totalWords": 75545,
+  "totalWords": 76726,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 12.56,
+  "progressVsEpisodeTarget": 12.76,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 328.5,
+  "readingMinutes": 333.6,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 28,
@@ -74,27 +74,27 @@
    "from": 41,
    "to": 50,
    "episodes": 10,
-   "words": 13358,
+   "words": 13741,
    "targetWords": 60000,
-   "readingMinutes": 58.1
+   "readingMinutes": 59.7
   },
   {
    "arc": 6,
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 16361,
+   "words": 16727,
    "targetWords": 60000,
-   "readingMinutes": 71.1
+   "readingMinutes": 72.7
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 29256,
+   "words": 29688,
    "targetWords": 60000,
-   "readingMinutes": 127.2
+   "readingMinutes": 129.1
   }
  ],
  "episodes": [
@@ -515,10 +515,10 @@
   {
    "number": 47,
    "title": "Le réveil des immortels",
-   "words": 1373,
+   "words": 1756,
    "titleWords": 4,
-   "paragraphs": 137,
-   "readingMinutes": 6,
+   "paragraphs": 157,
+   "readingMinutes": 7.6,
    "autoState": "développé"
   },
   {
@@ -623,10 +623,10 @@
   {
    "number": 59,
    "title": "Les lieux où l'on revient",
-   "words": 1312,
+   "words": 1678,
    "titleWords": 5,
-   "paragraphs": 78,
-   "readingMinutes": 5.7,
+   "paragraphs": 101,
+   "readingMinutes": 7.3,
    "autoState": "développé"
   },
   {
@@ -677,10 +677,10 @@
   {
    "number": 65,
    "title": "L'alliance des deux couronnes",
-   "words": 3762,
+   "words": 4194,
    "titleWords": 4,
-   "paragraphs": 206,
-   "readingMinutes": 16.4,
+   "paragraphs": 229,
+   "readingMinutes": 18.2,
    "autoState": "développé"
   },
   {
