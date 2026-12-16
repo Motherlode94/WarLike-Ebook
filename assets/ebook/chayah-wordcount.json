@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 103300,
+  "episodeWords": 107283,
   "prologueWords": 156,
-  "totalWords": 103456,
+  "totalWords": 107439,
   "episodesWritten": 73,
-  "progressVsEpisodeTarget": 17.22,
+  "progressVsEpisodeTarget": 17.88,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 449.8,
+  "readingMinutes": 467.1,
   "autoStates": {
    "synopsis": 0,
-   "brouillon": 19,
-   "développé": 54
+   "brouillon": 10,
+   "développé": 63
   },
   "branchWords": 0
  },
@@ -56,9 +56,9 @@
    "from": 21,
    "to": 30,
    "episodes": 10,
-   "words": 5015,
+   "words": 8998,
    "targetWords": 60000,
-   "readingMinutes": 21.8
+   "readingMinutes": 39.1
   },
   {
    "arc": 4,
@@ -290,92 +290,92 @@
   {
    "number": 21,
    "title": "Les portes du sanctuaire",
-   "words": 434,
+   "words": 800,
    "titleWords": 4,
-   "paragraphs": 26,
-   "readingMinutes": 1.9,
-   "autoState": "brouillon"
+   "paragraphs": 49,
+   "readingMinutes": 3.5,
+   "autoState": "développé"
   },
   {
    "number": 22,
    "title": "Le sceau de la reine",
-   "words": 683,
+   "words": 1073,
    "titleWords": 5,
-   "paragraphs": 38,
-   "readingMinutes": 3,
-   "autoState": "brouillon"
+   "paragraphs": 64,
+   "readingMinutes": 4.7,
+   "autoState": "développé"
   },
   {
    "number": 23,
    "title": "Les deux lampes",
-   "words": 393,
+   "words": 783,
    "titleWords": 3,
-   "paragraphs": 24,
-   "readingMinutes": 1.7,
-   "autoState": "brouillon"
+   "paragraphs": 50,
+   "readingMinutes": 3.4,
+   "autoState": "développé"
   },
   {
    "number": 24,
    "title": "Une invitation de SÉRAPHINE",
-   "words": 447,
+   "words": 844,
    "titleWords": 4,
-   "paragraphs": 25,
-   "readingMinutes": 1.9,
-   "autoState": "brouillon"
+   "paragraphs": 56,
+   "readingMinutes": 3.7,
+   "autoState": "développé"
   },
   {
    "number": 25,
    "title": "L'orage de ZI LANG",
-   "words": 645,
+   "words": 1027,
    "titleWords": 4,
+   "paragraphs": 64,
+   "readingMinutes": 4.5,
+   "autoState": "développé"
+  },
+  {
+   "number": 26,
+   "title": "Le Yihoud",
+   "words": 643,
+   "titleWords": 2,
    "paragraphs": 41,
    "readingMinutes": 2.8,
    "autoState": "brouillon"
   },
   {
-   "number": 26,
-   "title": "Le Yihoud",
-   "words": 238,
-   "titleWords": 2,
-   "paragraphs": 14,
-   "readingMinutes": 1,
-   "autoState": "brouillon"
-  },
-  {
    "number": 27,
    "title": "Le voyage de SÉRAPHINE",
-   "words": 696,
+   "words": 1103,
    "titleWords": 4,
-   "paragraphs": 35,
-   "readingMinutes": 3,
-   "autoState": "brouillon"
+   "paragraphs": 55,
+   "readingMinutes": 4.8,
+   "autoState": "développé"
   },
   {
    "number": 28,
    "title": "Le miroir de la reine",
-   "words": 399,
+   "words": 801,
    "titleWords": 5,
-   "paragraphs": 30,
-   "readingMinutes": 1.7,
-   "autoState": "brouillon"
+   "paragraphs": 59,
+   "readingMinutes": 3.5,
+   "autoState": "développé"
   },
   {
    "number": 29,
    "title": "La parole donnée",
-   "words": 627,
+   "words": 1051,
    "titleWords": 3,
-   "paragraphs": 39,
-   "readingMinutes": 2.7,
-   "autoState": "brouillon"
+   "paragraphs": 74,
+   "readingMinutes": 4.6,
+   "autoState": "développé"
   },
   {
    "number": 30,
    "title": "Le premier pas",
-   "words": 453,
+   "words": 873,
    "titleWords": 3,
-   "paragraphs": 32,
-   "readingMinutes": 2,
-   "autoState": "brouillon"
+   "paragraphs": 67,
+   "readingMinutes": 3.8,
+   "autoState": "développé"
   },
   {
    "number": 31,
