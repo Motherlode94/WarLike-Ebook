@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 76570,
+  "episodeWords": 77801,
   "prologueWords": 156,
-  "totalWords": 76726,
+  "totalWords": 77957,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 12.76,
+  "progressVsEpisodeTarget": 12.97,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 333.6,
+  "readingMinutes": 338.9,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 28,
@@ -83,18 +83,18 @@
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 16727,
+   "words": 17531,
    "targetWords": 60000,
-   "readingMinutes": 72.7
+   "readingMinutes": 76.2
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 29688,
+   "words": 30115,
    "targetWords": 60000,
-   "readingMinutes": 129.1
+   "readingMinutes": 130.9
   }
  ],
  "episodes": [
@@ -560,10 +560,10 @@
   {
    "number": 52,
    "title": "La couronne et le silence",
-   "words": 1305,
+   "words": 1716,
    "titleWords": 5,
-   "paragraphs": 87,
-   "readingMinutes": 5.7,
+   "paragraphs": 104,
+   "readingMinutes": 7.5,
    "autoState": "développé"
   },
   {
@@ -632,10 +632,10 @@
   {
    "number": 60,
    "title": "Deux âmes sous le tonnerre",
-   "words": 3895,
+   "words": 4288,
    "titleWords": 5,
-   "paragraphs": 382,
-   "readingMinutes": 16.9,
+   "paragraphs": 402,
+   "readingMinutes": 18.6,
    "autoState": "développé"
   },
   {
@@ -677,10 +677,10 @@
   {
    "number": 65,
    "title": "L'alliance des deux couronnes",
-   "words": 4194,
+   "words": 4621,
    "titleWords": 4,
-   "paragraphs": 229,
-   "readingMinutes": 18.2,
+   "paragraphs": 252,
+   "readingMinutes": 20.1,
    "autoState": "développé"
   },
   {
