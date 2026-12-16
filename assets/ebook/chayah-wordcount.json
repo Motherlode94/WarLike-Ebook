@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 111363,
+  "episodeWords": 113280,
   "prologueWords": 156,
-  "totalWords": 111519,
+  "totalWords": 113436,
   "episodesWritten": 73,
-  "progressVsEpisodeTarget": 18.56,
+  "progressVsEpisodeTarget": 18.88,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 484.9,
+  "readingMinutes": 493.2,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 3,
@@ -38,18 +38,18 @@
    "from": 1,
    "to": 10,
    "episodes": 10,
-   "words": 9024,
+   "words": 9493,
    "targetWords": 60000,
-   "readingMinutes": 39.2
+   "readingMinutes": 41.3
   },
   {
    "arc": 2,
    "from": 11,
    "to": 20,
    "episodes": 10,
-   "words": 8787,
+   "words": 9768,
    "targetWords": 60000,
-   "readingMinutes": 38.2
+   "readingMinutes": 42.5
   },
   {
    "arc": 3,
@@ -65,9 +65,9 @@
    "from": 31,
    "to": 40,
    "episodes": 10,
-   "words": 10410,
+   "words": 10877,
    "targetWords": 60000,
-   "readingMinutes": 45.3
+   "readingMinutes": 47.3
   },
   {
    "arc": 5,
@@ -119,10 +119,10 @@
   {
    "number": 2,
    "title": "Les noms disparus",
-   "words": 1037,
+   "words": 1506,
    "titleWords": 3,
-   "paragraphs": 63,
-   "readingMinutes": 4.5,
+   "paragraphs": 91,
+   "readingMinutes": 6.5,
    "autoState": "développé"
   },
   {
@@ -236,10 +236,10 @@
   {
    "number": 15,
    "title": "Le registre ouvert",
-   "words": 759,
+   "words": 1225,
    "titleWords": 3,
-   "paragraphs": 53,
-   "readingMinutes": 3.3,
+   "paragraphs": 85,
+   "readingMinutes": 5.3,
    "autoState": "développé"
   },
   {
@@ -263,10 +263,10 @@
   {
    "number": 18,
    "title": "Le seuil du sanctuaire",
-   "words": 768,
+   "words": 1283,
    "titleWords": 4,
-   "paragraphs": 43,
-   "readingMinutes": 3.3,
+   "paragraphs": 72,
+   "readingMinutes": 5.6,
    "autoState": "développé"
   },
   {
@@ -461,10 +461,10 @@
   {
    "number": 40,
    "title": "La plus grande énigme",
-   "words": 1734,
+   "words": 2201,
    "titleWords": 4,
-   "paragraphs": 158,
-   "readingMinutes": 7.5,
+   "paragraphs": 186,
+   "readingMinutes": 9.6,
    "autoState": "développé"
   },
   {
