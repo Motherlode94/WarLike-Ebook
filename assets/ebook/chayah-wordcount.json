@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 80207,
+  "episodeWords": 82205,
   "prologueWords": 156,
-  "totalWords": 80363,
-  "episodesWritten": 68,
-  "progressVsEpisodeTarget": 13.37,
+  "totalWords": 82361,
+  "episodesWritten": 69,
+  "progressVsEpisodeTarget": 13.7,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 349.4,
+  "readingMinutes": 358.1,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 28,
-   "développé": 31
+   "développé": 32
   },
   "branchWords": 0
  },
@@ -91,10 +91,10 @@
    "arc": 7,
    "from": 61,
    "to": 70,
-   "episodes": 8,
-   "words": 31359,
+   "episodes": 9,
+   "words": 33357,
    "targetWords": 60000,
-   "readingMinutes": 136.3
+   "readingMinutes": 145
   }
  ],
  "episodes": [
@@ -708,6 +708,15 @@
    "titleWords": 4,
    "paragraphs": 239,
    "readingMinutes": 18.7,
+   "autoState": "développé"
+  },
+  {
+   "number": 69,
+   "title": "Les jardins du huitième jour",
+   "words": 1998,
+   "titleWords": 5,
+   "paragraphs": 142,
+   "readingMinutes": 8.7,
    "autoState": "développé"
   }
  ],
