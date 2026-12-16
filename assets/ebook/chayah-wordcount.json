@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 114869,
+  "episodeWords": 116634,
   "prologueWords": 156,
-  "totalWords": 115025,
+  "totalWords": 116790,
   "episodesWritten": 73,
-  "progressVsEpisodeTarget": 19.14,
+  "progressVsEpisodeTarget": 19.44,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 500.1,
+  "readingMinutes": 507.8,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 3,
@@ -38,36 +38,36 @@
    "from": 1,
    "to": 10,
    "episodes": 10,
-   "words": 10009,
+   "words": 10442,
    "targetWords": 60000,
-   "readingMinutes": 43.5
+   "readingMinutes": 45.4
   },
   {
    "arc": 2,
    "from": 11,
    "to": 20,
    "episodes": 10,
-   "words": 9768,
+   "words": 10215,
    "targetWords": 60000,
-   "readingMinutes": 42.5
+   "readingMinutes": 44.4
   },
   {
    "arc": 3,
    "from": 21,
    "to": 30,
    "episodes": 10,
-   "words": 9549,
+   "words": 9985,
    "targetWords": 60000,
-   "readingMinutes": 41.5
+   "readingMinutes": 43.4
   },
   {
    "arc": 4,
    "from": 31,
    "to": 40,
    "episodes": 10,
-   "words": 11399,
+   "words": 11848,
    "targetWords": 60000,
-   "readingMinutes": 49.6
+   "readingMinutes": 51.5
   },
   {
    "arc": 5,
@@ -137,10 +137,10 @@
   {
    "number": 4,
    "title": "Le banquet des immortels",
-   "words": 1046,
+   "words": 1479,
    "titleWords": 4,
-   "paragraphs": 76,
-   "readingMinutes": 4.5,
+   "paragraphs": 99,
+   "readingMinutes": 6.4,
    "autoState": "développé"
   },
   {
@@ -272,10 +272,10 @@
   {
    "number": 19,
    "title": "Le Tikkoun",
-   "words": 789,
+   "words": 1236,
    "titleWords": 2,
-   "paragraphs": 45,
-   "readingMinutes": 3.4,
+   "paragraphs": 72,
+   "readingMinutes": 5.4,
    "autoState": "développé"
   },
   {
@@ -344,10 +344,10 @@
   {
    "number": 27,
    "title": "Le voyage de SÉRAPHINE",
-   "words": 1103,
+   "words": 1539,
    "titleWords": 4,
-   "paragraphs": 55,
-   "readingMinutes": 4.8,
+   "paragraphs": 80,
+   "readingMinutes": 6.7,
    "autoState": "développé"
   },
   {
@@ -398,10 +398,10 @@
   {
    "number": 33,
    "title": "Les souvenirs de SÉRAPHINE",
-   "words": 960,
+   "words": 1409,
    "titleWords": 4,
-   "paragraphs": 56,
-   "readingMinutes": 4.2,
+   "paragraphs": 84,
+   "readingMinutes": 6.1,
    "autoState": "développé"
   },
   {
