@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 98993,
+  "episodeWords": 103300,
   "prologueWords": 156,
-  "totalWords": 99149,
+  "totalWords": 103456,
   "episodesWritten": 73,
-  "progressVsEpisodeTarget": 16.5,
+  "progressVsEpisodeTarget": 17.22,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 431.1,
+  "readingMinutes": 449.8,
   "autoStates": {
    "synopsis": 0,
-   "brouillon": 28,
-   "développé": 45
+   "brouillon": 19,
+   "développé": 54
   },
   "branchWords": 0
  },
@@ -47,9 +47,9 @@
    "from": 11,
    "to": 20,
    "episodes": 10,
-   "words": 4480,
+   "words": 8787,
    "targetWords": 60000,
-   "readingMinutes": 19.5
+   "readingMinutes": 38.2
   },
   {
    "arc": 3,
@@ -200,92 +200,92 @@
   {
    "number": 11,
    "title": "Les lettres sans réponse",
-   "words": 330,
+   "words": 757,
    "titleWords": 4,
-   "paragraphs": 18,
-   "readingMinutes": 1.4,
-   "autoState": "brouillon"
+   "paragraphs": 37,
+   "readingMinutes": 3.3,
+   "autoState": "développé"
   },
   {
    "number": 12,
    "title": "La lumière de Hessed",
-   "words": 351,
+   "words": 796,
    "titleWords": 4,
-   "paragraphs": 19,
-   "readingMinutes": 1.5,
-   "autoState": "brouillon"
+   "paragraphs": 51,
+   "readingMinutes": 3.5,
+   "autoState": "développé"
   },
   {
    "number": 13,
    "title": "Le jardin de SÉRAPHINE",
-   "words": 598,
+   "words": 1028,
    "titleWords": 4,
-   "paragraphs": 43,
-   "readingMinutes": 2.6,
-   "autoState": "brouillon"
+   "paragraphs": 73,
+   "readingMinutes": 4.5,
+   "autoState": "développé"
   },
   {
    "number": 14,
    "title": "Le retour de la reine",
-   "words": 731,
+   "words": 1162,
    "titleWords": 5,
-   "paragraphs": 47,
-   "readingMinutes": 3.2,
+   "paragraphs": 80,
+   "readingMinutes": 5.1,
    "autoState": "développé"
   },
   {
    "number": 15,
    "title": "Le registre ouvert",
-   "words": 331,
+   "words": 759,
    "titleWords": 3,
-   "paragraphs": 23,
-   "readingMinutes": 1.4,
-   "autoState": "brouillon"
+   "paragraphs": 53,
+   "readingMinutes": 3.3,
+   "autoState": "développé"
   },
   {
    "number": 16,
    "title": "L'harmonie et la mesure",
-   "words": 321,
+   "words": 777,
    "titleWords": 4,
-   "paragraphs": 22,
-   "readingMinutes": 1.4,
-   "autoState": "brouillon"
+   "paragraphs": 58,
+   "readingMinutes": 3.4,
+   "autoState": "développé"
   },
   {
    "number": 17,
    "title": "Une soirée choisie",
-   "words": 538,
+   "words": 944,
    "titleWords": 3,
-   "paragraphs": 34,
-   "readingMinutes": 2.3,
-   "autoState": "brouillon"
+   "paragraphs": 62,
+   "readingMinutes": 4.1,
+   "autoState": "développé"
   },
   {
    "number": 18,
    "title": "Le seuil du sanctuaire",
-   "words": 350,
+   "words": 768,
    "titleWords": 4,
-   "paragraphs": 19,
-   "readingMinutes": 1.5,
-   "autoState": "brouillon"
+   "paragraphs": 43,
+   "readingMinutes": 3.3,
+   "autoState": "développé"
   },
   {
    "number": 19,
    "title": "Le Tikkoun",
-   "words": 355,
+   "words": 789,
    "titleWords": 2,
-   "paragraphs": 22,
-   "readingMinutes": 1.5,
-   "autoState": "brouillon"
+   "paragraphs": 45,
+   "readingMinutes": 3.4,
+   "autoState": "développé"
   },
   {
    "number": 20,
    "title": "Trois chemins, une rencontre",
-   "words": 575,
+   "words": 1007,
    "titleWords": 4,
-   "paragraphs": 37,
-   "readingMinutes": 2.5,
-   "autoState": "brouillon"
+   "paragraphs": 66,
+   "readingMinutes": 4.4,
+   "autoState": "développé"
   },
   {
    "number": 21,
