@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 70650,
+  "episodeWords": 71822,
   "prologueWords": 156,
-  "totalWords": 70806,
+  "totalWords": 71978,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 11.78,
+  "progressVsEpisodeTarget": 11.97,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 307.9,
+  "readingMinutes": 312.9,
   "autoStates": {
    "synopsis": 9,
-   "brouillon": 32,
-   "développé": 27
+   "brouillon": 31,
+   "développé": 28
   },
   "branchWords": 0
  },
@@ -47,9 +47,9 @@
    "from": 11,
    "to": 20,
    "episodes": 10,
-   "words": 2717,
+   "words": 3089,
    "targetWords": 60000,
-   "readingMinutes": 11.8
+   "readingMinutes": 13.4
   },
   {
    "arc": 3,
@@ -74,9 +74,9 @@
    "from": 41,
    "to": 50,
    "episodes": 10,
-   "words": 11408,
+   "words": 11794,
    "targetWords": 60000,
-   "readingMinutes": 49.6
+   "readingMinutes": 51.3
   },
   {
    "arc": 6,
@@ -92,9 +92,9 @@
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 27187,
+   "words": 27601,
    "targetWords": 60000,
-   "readingMinutes": 118.2
+   "readingMinutes": 120
   }
  ],
  "episodes": [
@@ -218,11 +218,11 @@
   {
    "number": 14,
    "title": "Le retour de la reine",
-   "words": 359,
+   "words": 731,
    "titleWords": 5,
-   "paragraphs": 25,
-   "readingMinutes": 1.6,
-   "autoState": "brouillon"
+   "paragraphs": 47,
+   "readingMinutes": 3.2,
+   "autoState": "développé"
   },
   {
    "number": 15,
@@ -542,10 +542,10 @@
   {
    "number": 50,
    "title": "Les blessures d'AÉLYSIA",
-   "words": 1722,
+   "words": 2108,
    "titleWords": 3,
-   "paragraphs": 95,
-   "readingMinutes": 7.5,
+   "paragraphs": 113,
+   "readingMinutes": 9.2,
    "autoState": "développé"
   },
   {
@@ -668,10 +668,10 @@
   {
    "number": 64,
    "title": "Le premier serment",
-   "words": 4916,
+   "words": 5330,
    "titleWords": 3,
-   "paragraphs": 271,
-   "readingMinutes": 21.4,
+   "paragraphs": 291,
+   "readingMinutes": 23.2,
    "autoState": "développé"
   },
   {
