@@ -1,0 +1,51 @@
+# Chronologie relative — L'Abandon des Immortels
+
+Référence de continuité pour l'auteur. Les dates absolues de l'origine des entités et les équivalences entre calendriers ne sont pas établies. Les durées nouvelles proposées par l'auteur sont locales et ne changent pas les durées données par CHAYAH.
+
+## Repères attestés dans le manuscrit
+
+| Repère | Succession | Épisodes |
+|---|---|---|
+| Formation de ZI auprès du Tribunal | Avant la rupture du serment, l'errance de sa compagnie et ASHKAR | 2, 64 |
+| Anciennes campagnes de ZI et protection d'ORÉVAN | Avant ASHKAR ; ordre précis entre campagnes non établi | 52, 59, 60, 64 |
+| Vie humaine de CHAYAH avec Esmira | Rencontre à ses 20 ans, mariage de plusieurs années, avant la seconde guerre des Titans | 67 |
+| Seconde guerre des Titans | Mort d'Esmira, malédiction des âmes, retraite de CHAYAH | 64, 67 |
+| Retraite | Trois siècles vécus par CHAYAH avant la reprise de ses voyages ; tentative de renoncement inachevée | 68 |
+| Voyages de CHAYAH | Après la retraite, avant ASHKAR ; durée totale inconnue ; rencontres humaines et campagne de VARDEN | 6, 36, 60, 68 |
+| ASHKAR | Première rencontre de CHAYAH avec ZI, première déesse rencontrée ; bataille, refuge trois heures plus tard | 60, 67 |
+| Rapprochement de ZI et CHAYAH | Plusieurs mois après ASHKAR, premier baiser choisi | 62, 68 |
+| Ancienne relation de SÉRAPHINE et CHAYAH | Postérieure à la première rencontre avec ZI, antérieure aux retrouvailles au sanctuaire ; dates et ordre par rapport à l'union spirituelle non établis | 8, 33, 49, 67 |
+| Création d'AÉLYSIA, rencontres avec ILYNE, développement des cités | ILYNE avant la création d'AÉLYSIA ; création avant les observations des bâtisseurs, NÉRÉVAN et observatoires ; pas de synchronisation absolue avec le passé de ZI | 12, 49, 50, 55–57 |
+| Voyage de SÉRAPHINE au port | Épisode 27, suivi d'une évocation d'un retour environ un siècle **local** plus tard ; position du retour par rapport au présent non établie | 27 |
+| Présent du sanctuaire | Épisodes 1–48 : séquence narrative, ellipses variables, pas une journée par épisode | 1–48 |
+
+## Séjours récents — repère journalier
+
+| Jour vécu par les protagonistes | Épisodes | Remarque |
+|---|---|---|
+| AÉLYSIA 1 | 49–51 | Première nuit |
+| AÉLYSIA 2 | 52–53 | 52 : palais en parallèle |
+| AÉLYSIA 3 | 54 | LUMÉRIA |
+| AÉLYSIA 4 | 55–56 | Crise des marées |
+| AÉLYSIA 5 | 57 | Palais en parallèle |
+| AÉLYSIA 6 | 58–59 | 58 : interlude sans synchronisation horaire précise ; sixième nuit incluse |
+| Retour après six jours | 59–60 | Interlude au palais, avant LUNARÉTH |
+| LUNARÉTH 1 | 61 | Onze jours restants après la nuit |
+| LUNARÉTH 2 | 62 | AÉLYSIA et routes en parallèle |
+| LUNARÉTH 3 | 63 | THALÉOR |
+| LUNARÉTH 4 | 64–65 | Archives, FERROX, ORÉVAN en parallèle ; flashbacks distincts |
+| LUNARÉTH 5 | 66 | Activités indépendantes de SÉRAPHINE |
+| LUNARÉTH 6 | 67 | Souvenirs d'Esmira ; sixième nuit |
+| LUNARÉTH 7 | 68 | Matin seulement ; séjour non terminé |
+| LUNARÉTH 8–12 | Non écrits | Aucun événement futur fixé ici |
+
+## Règles de continuité
+
+- Ne pas attribuer une année absolue aux événements sans source canonique. Les siècles vécus et les siècles d'un calendrier local ne sont pas automatiquement interchangeables.
+- Un retour après un siècle local implique vieillissement, décès ou succession des mortels ; ne pas conserver artificiellement les mêmes personnes, sauf longévité explicitement établie.
+- La longévité exacte des compagnons anciens de ZI n'est pas définie. Ne pas leur assigner une espèce ou un âge arbitraire.
+- Les rencontres ajoutées avant ASHKAR pour CHAYAH sont humaines : aucune déesse rencontrée auparavant.
+- Ne pas confondre création d'un monde extérieur et renoncement irréversible. La prison de CHAYAH reste une tentative non achevée ; mécanisme à préciser.
+- Les récits rétrospectifs sont distingués du présent par un lieu, un repère relatif ou une transition explicite ; les connaissances d'un personnage sont limitées à ce qu'il a appris.
+- Ne pas déduire une simultanéité exacte de deux scènes montées en parallèle. Les calendriers et durées de transit doivent être conservés séparément.
+- Les événements et dialogues ajoutés sont des propositions d'auteur, pas des dates révélées par l'utilisateur. Conserver les incertitudes plutôt que fabriquer des chiffres.
