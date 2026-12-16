@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 71822,
+  "episodeWords": 72949,
   "prologueWords": 156,
-  "totalWords": 71978,
+  "totalWords": 73105,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 11.97,
+  "progressVsEpisodeTarget": 12.16,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 312.9,
+  "readingMinutes": 317.8,
   "autoStates": {
    "synopsis": 9,
-   "brouillon": 31,
-   "développé": 28
+   "brouillon": 30,
+   "développé": 29
   },
   "branchWords": 0
  },
@@ -65,9 +65,9 @@
    "from": 31,
    "to": 40,
    "episodes": 10,
-   "words": 5055,
+   "words": 5403,
    "targetWords": 60000,
-   "readingMinutes": 22
+   "readingMinutes": 23.5
   },
   {
    "arc": 5,
@@ -92,9 +92,9 @@
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 27601,
+   "words": 28380,
    "targetWords": 60000,
-   "readingMinutes": 120
+   "readingMinutes": 123.4
   }
  ],
  "episodes": [
@@ -443,11 +443,11 @@
   {
    "number": 39,
    "title": "Le duel des présents",
-   "words": 538,
+   "words": 886,
    "titleWords": 4,
-   "paragraphs": 44,
-   "readingMinutes": 2.3,
-   "autoState": "brouillon"
+   "paragraphs": 58,
+   "readingMinutes": 3.9,
+   "autoState": "développé"
   },
   {
    "number": 40,
@@ -659,10 +659,10 @@
   {
    "number": 63,
    "title": "Le défi des océans",
-   "words": 2054,
+   "words": 2437,
    "titleWords": 4,
-   "paragraphs": 118,
-   "readingMinutes": 8.9,
+   "paragraphs": 134,
+   "readingMinutes": 10.6,
    "autoState": "développé"
   },
   {
@@ -695,10 +695,10 @@
   {
    "number": 67,
    "title": "La fleur venue du ciel",
-   "words": 8169,
+   "words": 8565,
    "titleWords": 5,
-   "paragraphs": 499,
-   "readingMinutes": 35.5,
+   "paragraphs": 518,
+   "readingMinutes": 37.2,
    "autoState": "développé"
   },
   {
