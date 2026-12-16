@@ -1,7 +1,7 @@
 # Continuité CHAYAH — audit initial
 
 ## Corpus confirmé
-- L’Abandon des Immortels : CHAYAH VEHUIAH, ZI LANG, SÉRAPHINE, AZRAEL, autres incarnations. 60 épisodes, 28411 mots hors prologue.
+- L’Abandon des Immortels : CHAYAH VEHUIAH, ZI LANG, SÉRAPHINE, AZRAEL, autres incarnations. 68 épisodes, 80 207 mots hors prologue au terme de LORE.19 (80 363 avec prologue).
 - Les Huit Fragments de l’Être Unique : appellation de la saga dans le lecteur ; aucun manuscrit autonome sous ce titre identifié dans le corpus inspecté.
 
 ## Corpus inspecté sans correspondance explicite
@@ -14,3 +14,10 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 - Page publique sans spoilers ; bible interne pour les liens futurs.
 - Objectif saga : 600 000 mots uniques, 100 épisodes, fins multiples à implémenter. Série romanesque : 300 000 mots ; novelette : 10 000 ; novella : 30 000. Le court métrage est mesuré en durée.
 - Reprise progressive des épisodes existants sans perte de canon. Le moteur de choix n'est pas livré dans ce lot.
+
+## Mise à jour LORE.20
+
+- Bible interne : `docs/chayah/bible-interne.md` (version 2). Plan non canonique : `docs/chayah/roadmap-069-100.md`.
+- EP061–068 : jours 1 à 7 de LUNARÉTH ; terminer les jours 8 à 12 avant le retour, sans confondre avec les six jours d'AÉLYSIA.
+- Les 32 épisodes à venir ne sont pas présents dans le lecteur ; ne pas les comptabiliser comme écrits. Aucun moteur de choix ajouté.
+- Préserver les événements établis et réserver les identités des fragments, la nature de la Mère et les règles de réunion à une décision d'auteur.
