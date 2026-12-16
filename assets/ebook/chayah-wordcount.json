@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 66007,
+  "episodeWords": 67199,
   "prologueWords": 156,
-  "totalWords": 66163,
+  "totalWords": 67355,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 11,
+  "progressVsEpisodeTarget": 11.2,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 287.7,
+  "readingMinutes": 292.8,
   "autoStates": {
    "synopsis": 9,
-   "brouillon": 33,
-   "développé": 26
+   "brouillon": 32,
+   "développé": 27
   },
   "branchWords": 0
  },
@@ -74,27 +74,27 @@
    "from": 41,
    "to": 50,
    "episodes": 10,
-   "words": 10240,
+   "words": 10609,
    "targetWords": 60000,
-   "readingMinutes": 44.5
+   "readingMinutes": 46.1
   },
   {
    "arc": 6,
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 14800,
+   "words": 15230,
    "targetWords": 60000,
-   "readingMinutes": 64.3
+   "readingMinutes": 66.2
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 25273,
+   "words": 25666,
    "targetWords": 60000,
-   "readingMinutes": 109.9
+   "readingMinutes": 111.6
   }
  ],
  "episodes": [
@@ -479,11 +479,11 @@
   {
    "number": 43,
    "title": "Une confiance à conquérir",
-   "words": 693,
+   "words": 1062,
    "titleWords": 4,
-   "paragraphs": 58,
-   "readingMinutes": 3,
-   "autoState": "brouillon"
+   "paragraphs": 76,
+   "readingMinutes": 4.6,
+   "autoState": "développé"
   },
   {
    "number": 44,
@@ -605,10 +605,10 @@
   {
    "number": 57,
    "title": "Les cartes des vies perdues",
-   "words": 1098,
+   "words": 1528,
    "titleWords": 5,
-   "paragraphs": 48,
-   "readingMinutes": 4.8,
+   "paragraphs": 69,
+   "readingMinutes": 6.6,
    "autoState": "développé"
   },
   {
@@ -677,10 +677,10 @@
   {
    "number": 65,
    "title": "L'alliance des deux couronnes",
-   "words": 2570,
+   "words": 2963,
    "titleWords": 4,
-   "paragraphs": 143,
-   "readingMinutes": 11.2,
+   "paragraphs": 162,
+   "readingMinutes": 12.9,
    "autoState": "développé"
   },
   {
