@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 74245,
+  "episodeWords": 75389,
   "prologueWords": 156,
-  "totalWords": 74401,
+  "totalWords": 75545,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 12.37,
+  "progressVsEpisodeTarget": 12.56,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 323.5,
+  "readingMinutes": 328.5,
   "autoStates": {
    "synopsis": 9,
-   "brouillon": 29,
-   "développé": 30
+   "brouillon": 28,
+   "développé": 31
   },
   "branchWords": 0
  },
@@ -74,9 +74,9 @@
    "from": 41,
    "to": 50,
    "episodes": 10,
-   "words": 12603,
+   "words": 13358,
    "targetWords": 60000,
-   "readingMinutes": 54.8
+   "readingMinutes": 58.1
   },
   {
    "arc": 6,
@@ -92,9 +92,9 @@
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 28867,
+   "words": 29256,
    "targetWords": 60000,
-   "readingMinutes": 125.5
+   "readingMinutes": 127.2
   }
  ],
  "episodes": [
@@ -479,20 +479,20 @@
   {
    "number": 43,
    "title": "Une confiance à conquérir",
-   "words": 1062,
+   "words": 1472,
    "titleWords": 4,
-   "paragraphs": 76,
-   "readingMinutes": 4.6,
+   "paragraphs": 95,
+   "readingMinutes": 6.4,
    "autoState": "développé"
   },
   {
    "number": 44,
    "title": "Les caprices de la Mère",
-   "words": 675,
+   "words": 1020,
    "titleWords": 5,
-   "paragraphs": 57,
-   "readingMinutes": 2.9,
-   "autoState": "brouillon"
+   "paragraphs": 75,
+   "readingMinutes": 4.4,
+   "autoState": "développé"
   },
   {
    "number": 45,
@@ -677,10 +677,10 @@
   {
    "number": 65,
    "title": "L'alliance des deux couronnes",
-   "words": 3373,
+   "words": 3762,
    "titleWords": 4,
-   "paragraphs": 188,
-   "readingMinutes": 14.7,
+   "paragraphs": 206,
+   "readingMinutes": 16.4,
    "autoState": "développé"
   },
   {
