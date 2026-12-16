@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 84112,
+  "episodeWords": 86206,
   "prologueWords": 156,
-  "totalWords": 84268,
-  "episodesWritten": 70,
-  "progressVsEpisodeTarget": 14.02,
+  "totalWords": 86362,
+  "episodesWritten": 71,
+  "progressVsEpisodeTarget": 14.37,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 366.4,
+  "readingMinutes": 375.5,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 28,
-   "développé": 33
+   "développé": 34
   },
   "branchWords": 0
  },
@@ -95,6 +95,15 @@
    "words": 35264,
    "targetWords": 60000,
    "readingMinutes": 153.3
+  },
+  {
+   "arc": 8,
+   "from": 71,
+   "to": 80,
+   "episodes": 1,
+   "words": 2094,
+   "targetWords": 60000,
+   "readingMinutes": 9.1
   }
  ],
  "episodes": [
@@ -726,6 +735,15 @@
    "titleWords": 4,
    "paragraphs": 152,
    "readingMinutes": 8.3,
+   "autoState": "développé"
+  },
+  {
+   "number": 71,
+   "title": "Les heures de la reine",
+   "words": 2094,
+   "titleWords": 5,
+   "paragraphs": 151,
+   "readingMinutes": 9.1,
    "autoState": "développé"
   }
  ],
