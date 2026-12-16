@@ -17,6 +17,10 @@ export const NOVELS=[
  ['abime','Les Jardins de l’Abîme','Dark fantasy / Horreur spirituelle'],
  ['extinction','EXTINCTION 2091','Science-fiction / Apocalypse']
 ];
+export const EPISODIC=[
+ ['abandon-immortels','L’Abandon des Immortels','Fantasy mystique / Dark romance','./abandon-des-immortels.html'],
+ ['favori-des-reines','Le Favori des reines','Romance adulte / Thriller criminel','./le-favori-des-reines.html']
+];
 export const PDFS=[
  ['ombres','La Promesse des Ombres · extrait'],
  ['toi','Jusqu’à Toi · Les Terres Noyées'],
@@ -25,6 +29,7 @@ export const PDFS=[
 export const CATALOG=[
  ...SEASONS.map(([id,title,genre])=>({kind:'season',id,title,genre,total:50,href:'./saisons.html?livre='+id})),
  ...NOVELS.map(([id,title,genre])=>({kind:'novel',id,title,genre,total:50,href:id==='seven'?'./seven-livre.html':'./nouveaux-romans.html?livre='+id})),
+ ...EPISODIC.map(([id,title,genre,href])=>({kind:'episodic',id,title,genre,total:100,href})),
  ...PDFS.map(([id,title])=>({kind:'pdf',id,title,genre:'Manuscrit / PDF',total:0,href:'./reader.html?livre='+id}))
 ];
 const safeStorage={
@@ -51,6 +56,11 @@ export function getProgress(item,get=safeStorage.get){
   const seen=chapters.length;
   return {started:started||seen>0,seen,total:item.total,position:started?position:(chapters.at(-1)||1),next:started?position:(chapters.at(-1)||1),finished:seen===item.total};
  }
+ if(item.kind==='episodic'){
+  const raw=get('warlike-reading-'+item.id),n=Number(raw),started=raw!==null&&raw!==''&&Number.isInteger(n)&&n>=0&&n<=100;
+  // These readers store the last position, not a history of all opened episodes.
+  return {started,seen:0,total:item.total,position:started?n:0,next:started?n:0,finished:false};
+ }
  const current=Number(get('warlike-ebook:page:'+item.id));
  const started=Number.isInteger(current)&&current>=1&&get('warlike-ebook:page:'+item.id)!==null;
  return {started,seen:started?current:0,total:0,position:started?current:1,next:started?current:1,finished:false};
@@ -58,16 +68,16 @@ export function getProgress(item,get=safeStorage.get){
 export function resumeUrl(item,progress){
  const url=new URL(item.href,'https://warlike.local/');
  if(item.kind==='pdf')url.searchParams.set('page',String(progress.position));
- else url.searchParams.set('chapitre',String(progress.next));
+ else if(item.kind!=='episodic')url.searchParams.set('chapitre',String(progress.next));
  return url.pathname.replace(/^\//,'./')+url.search;
 }
 function element(tag,content,cls){const e=document.createElement(tag);if(content!==undefined)e.textContent=String(content);if(cls)e.className=cls;return e}
 function makeCard(item,progress){
- const article=element('article',undefined,'card');article.append(element('span',item.kind==='season'?'Saison de 50 chapitres':item.kind==='novel'?'Saga de 50 chapitres':'Pages de manuscrit','type'));
+ const article=element('article',undefined,'card');article.append(element('span',item.kind==='season'?'Saison de 50 chapitres':item.kind==='novel'?'Saga de 50 chapitres':item.kind==='episodic'?'Série en cours · 18+':'Pages de manuscrit','type'));
  article.append(element('h3',item.title),element('p',item.genre));
- const desc=progress.started?(item.kind==='pdf'?'Dernière page : '+progress.position:progress.seen+' / '+item.total+' chapitres ouverts'):'Pas encore commencé';
+ const desc=progress.started?(item.kind==='pdf'?'Dernière page : '+progress.position:item.kind==='episodic'?(progress.position===0?'Dernière position : prologue':'Dernière position : épisode '+progress.position):progress.seen+' / '+item.total+' chapitres ouverts'):'Pas encore commencé';
  article.append(element('p',desc));
- if(item.total){const track=element('div',undefined,'track');track.setAttribute('role','progressbar');track.setAttribute('aria-label','Progression de '+item.title);track.setAttribute('aria-valuemin','0');track.setAttribute('aria-valuemax',String(item.total));track.setAttribute('aria-valuenow',String(progress.seen));const fill=element('div');fill.style.width=Math.min(100,progress.seen/item.total*100)+'%';track.append(fill);article.append(track)}
+ if(item.total&&item.kind!=='episodic'){const track=element('div',undefined,'track');track.setAttribute('role','progressbar');track.setAttribute('aria-label','Progression de '+item.title);track.setAttribute('aria-valuemin','0');track.setAttribute('aria-valuemax',String(item.total));track.setAttribute('aria-valuenow',String(progress.seen));const fill=element('div');fill.style.width=Math.min(100,progress.seen/item.total*100)+'%';track.append(fill);article.append(track)}
  const link=element('a',progress.started?'Reprendre la lecture':'Commencer la lecture','resume');link.href=resumeUrl(item,progress);article.append(link);
  return article;
 }
@@ -112,7 +122,7 @@ function exportProgress(){
 }
 function clearProgress(){
  if(!window.confirm('Effacer sur cet appareil toutes les progressions WarLike Ebook connues ? Cette action est irréversible sans sauvegarde.'))return;
- const keys=[...SEASONS.map(b=>'warlike:chapters:'+b[0]),...NOVELS.map(b=>'warlike-reading-'+b[0]),...NOVELS.map(b=>'warlike:novel-chapters:'+b[0]),...PDFS.map(b=>'warlike-ebook:page:'+b[0])];
+ const keys=[...SEASONS.map(b=>'warlike:chapters:'+b[0]),...NOVELS.map(b=>'warlike-reading-'+b[0]),...EPISODIC.map(b=>'warlike-reading-'+b[0]),...NOVELS.map(b=>'warlike:novel-chapters:'+b[0]),...PDFS.map(b=>'warlike-ebook:page:'+b[0])];
  let ok=true;for(const key of keys)if(!safeStorage.remove(key))ok=false;
  notice(ok?'Les progressions enregistrées ont été effacées de ce navigateur.':'Certaines progressions n’ont pas pu être effacées (stockage bloqué).');render();
 }
