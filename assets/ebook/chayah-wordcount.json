@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 77801,
+  "episodeWords": 78981,
   "prologueWords": 156,
-  "totalWords": 77957,
+  "totalWords": 79137,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 12.97,
+  "progressVsEpisodeTarget": 13.16,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 338.9,
+  "readingMinutes": 344.1,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 28,
@@ -83,18 +83,18 @@
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 17531,
+   "words": 18299,
    "targetWords": 60000,
-   "readingMinutes": 76.2
+   "readingMinutes": 79.6
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 30115,
+   "words": 30527,
    "targetWords": 60000,
-   "readingMinutes": 130.9
+   "readingMinutes": 132.7
   }
  ],
  "episodes": [
@@ -596,10 +596,10 @@
   {
    "number": 56,
    "title": "Le gardien des profondeurs",
-   "words": 1771,
+   "words": 2146,
    "titleWords": 4,
-   "paragraphs": 96,
-   "readingMinutes": 7.7,
+   "paragraphs": 119,
+   "readingMinutes": 9.3,
    "autoState": "développé"
   },
   {
@@ -632,10 +632,10 @@
   {
    "number": 60,
    "title": "Deux âmes sous le tonnerre",
-   "words": 4288,
+   "words": 4681,
    "titleWords": 5,
-   "paragraphs": 402,
-   "readingMinutes": 18.6,
+   "paragraphs": 425,
+   "readingMinutes": 20.4,
    "autoState": "développé"
   },
   {
@@ -695,10 +695,10 @@
   {
    "number": 67,
    "title": "La fleur venue du ciel",
-   "words": 8565,
+   "words": 8977,
    "titleWords": 5,
-   "paragraphs": 518,
-   "readingMinutes": 37.2,
+   "paragraphs": 543,
+   "readingMinutes": 39,
    "autoState": "développé"
   },
   {
