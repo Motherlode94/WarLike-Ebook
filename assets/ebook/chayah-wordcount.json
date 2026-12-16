@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 68359,
+  "episodeWords": 69500,
   "prologueWords": 156,
-  "totalWords": 68515,
+  "totalWords": 69656,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 11.39,
+  "progressVsEpisodeTarget": 11.58,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 297.9,
+  "readingMinutes": 302.9,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 32,
@@ -83,18 +83,18 @@
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 15603,
+   "words": 15967,
    "targetWords": 60000,
-   "readingMinutes": 67.8
+   "readingMinutes": 69.4
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 26047,
+   "words": 26824,
    "targetWords": 60000,
-   "readingMinutes": 113.2
+   "readingMinutes": 116.6
   }
  ],
  "episodes": [
@@ -614,10 +614,10 @@
   {
    "number": 58,
    "title": "Trois visages dans l'infini",
-   "words": 1187,
+   "words": 1551,
    "titleWords": 4,
-   "paragraphs": 57,
-   "readingMinutes": 5.2,
+   "paragraphs": 79,
+   "readingMinutes": 6.7,
    "autoState": "développé"
   },
   {
@@ -668,19 +668,19 @@
   {
    "number": 64,
    "title": "Le premier serment",
-   "words": 4549,
+   "words": 4916,
    "titleWords": 3,
-   "paragraphs": 252,
-   "readingMinutes": 19.8,
+   "paragraphs": 271,
+   "readingMinutes": 21.4,
    "autoState": "développé"
   },
   {
    "number": 65,
    "title": "L'alliance des deux couronnes",
-   "words": 2963,
+   "words": 3373,
    "titleWords": 4,
-   "paragraphs": 162,
-   "readingMinutes": 12.9,
+   "paragraphs": 188,
+   "readingMinutes": 14.7,
    "autoState": "développé"
   },
   {
