@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 78981,
+  "episodeWords": 80207,
   "prologueWords": 156,
-  "totalWords": 79137,
+  "totalWords": 80363,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 13.16,
+  "progressVsEpisodeTarget": 13.37,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 344.1,
+  "readingMinutes": 349.4,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 28,
@@ -83,18 +83,18 @@
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 18299,
+   "words": 18693,
    "targetWords": 60000,
-   "readingMinutes": 79.6
+   "readingMinutes": 81.3
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 30527,
+   "words": 31359,
    "targetWords": 60000,
-   "readingMinutes": 132.7
+   "readingMinutes": 136.3
   }
  ],
  "episodes": [
@@ -632,10 +632,10 @@
   {
    "number": 60,
    "title": "Deux âmes sous le tonnerre",
-   "words": 4681,
+   "words": 5075,
    "titleWords": 5,
-   "paragraphs": 425,
-   "readingMinutes": 20.4,
+   "paragraphs": 445,
+   "readingMinutes": 22.1,
    "autoState": "développé"
   },
   {
@@ -695,19 +695,19 @@
   {
    "number": 67,
    "title": "La fleur venue du ciel",
-   "words": 8977,
+   "words": 9395,
    "titleWords": 5,
-   "paragraphs": 543,
-   "readingMinutes": 39,
+   "paragraphs": 560,
+   "readingMinutes": 40.8,
    "autoState": "développé"
   },
   {
    "number": 68,
    "title": "Les mondes du renoncement",
-   "words": 3894,
+   "words": 4308,
    "titleWords": 4,
-   "paragraphs": 214,
-   "readingMinutes": 16.9,
+   "paragraphs": 239,
+   "readingMinutes": 18.7,
    "autoState": "développé"
   }
  ],
