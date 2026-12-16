@@ -191,7 +191,7 @@ body.light .spine img,body.light .item .cover{box-shadow:0 10px 20px #37463D33}
 <dialog id="modal" aria-labelledby="modalTitle"><button class="close" id="close" aria-label="Fermer">×</button><div class="genre" id="modalGenre"></div><h2 id="modalTitle"></h2><p id="modalDescription"></p><p id="modalMeta"></p><div class="extract" id="excerpt"></div><p id="modalNote"></p><div class="actions"><a class="action main" id="modalRead">Lire</a><a class="action" id="modalPdf" target="_blank" rel="noopener">Ouvrir le PDF</a></div></dialog>
 <script>
 const items=[
-{"id":"abandon-immortels","title":"L’Abandon des Immortels","subtitle":"Les Huit Fragments de l’Être Unique — Saison 1","genre":"Fantasy mystique / Dark romance","cat":"fantasy","pages":null,"status":"68 épisodes disponibles sur 100 + prologue","desc":"CHAYAH VEHUIAH, ZI LANG et SÉRAPHINE affrontent leur passé et les mystères des incarnations. Premier roman vérifié de la saga CHAYAH.","reader":"./abandon-des-immortels.html","total":100,"available":68},
+{"id":"abandon-immortels","title":"L’Abandon des Immortels","subtitle":"Les Huit Fragments de l’Être Unique — Saison 1","genre":"Fantasy mystique / Dark romance","cat":"fantasy","pages":null,"status":"73 épisodes disponibles sur 100 + prologue","desc":"CHAYAH VEHUIAH, ZI LANG et SÉRAPHINE affrontent leur passé et les mystères des incarnations. Premier roman vérifié de la saga CHAYAH.","reader":"./abandon-des-immortels.html","total":100,"available":73},
 {"id":"favori-des-reines","title":"Le Favori des reines","subtitle":"Saison 1 — Le cercle des reines","genre":"Romance adulte / Thriller criminel","cat":"romance","pages":null,"status":"4 épisodes disponibles sur 100 + prologue","desc":"Victor, artiste noir de 30 ans, rencontre des femmes plus âgées et influentes. Derrière leur influence se cache le Cercle des Sept, une entente criminelle qui menace leur avenir. Victor refuse de sacrifier son indépendance.","reader":"./le-favori-des-reines.html","total":100},
 {id:'extinction',title:'EXTINCTION 2091',subtitle:'Tome I — L’Humanité après l’Humanité',genre:'Science-fiction / Apocalypse',cat:'survival',pages:null,status:'Roman en 50 chapitres',desc:'Quarante ans après la catastrophe de 2091, Sanaa découvre six formes d’infection et remet en question les frontières de l’humanité.',short:'Sanaa, Abel et la colonie du Fleuve face aux six formes de l’infection.'},
 {id:'abime',title:'Les Jardins de l’Abîme',subtitle:'Tome I — Le prix de l’éternité',genre:'Dark fantasy / Horreur spirituelle',cat:'fantasy',pages:null,status:'Roman en 50 chapitres',desc:'Douze condamnés cherchent une graine qui vainc la mort. Chaque pouvoir exige une dette, chaque immortalité menace un souvenir.',short:'Douze condamnés et une graine qui promet de vaincre la mort.'},
@@ -217,15 +217,15 @@ const $=s=>document.querySelector(s);
 const byId=id=>items.find(b=>b.id===id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cover=id=>'assets/covers/'+id+'.svg';
-const readUrl=(b,chapter)=>b.reader?b.reader:b.id==='seven'?'./seven.html':NOVELS.includes(b.id)?'./nouveaux-romans.html?livre='+encodeURIComponent(b.id):'./saisons.html?livre='+encodeURIComponent(b.id);
-const readLabel=b=>b.id==='seven'?'Lire le roman':NOVELS.includes(b.id)?'Lire le roman':'Lire la saison 1';
+const readUrl=(b,chapter)=>b.reader?b.reader:b.id==='seven'?'./seven-livre.html':NOVELS.includes(b.id)?'./nouveaux-romans.html?livre='+encodeURIComponent(b.id):'./saisons.html?livre='+encodeURIComponent(b.id);
+const readLabel=b=>b.reader?'Lire les épisodes':b.id==='seven'||NOVELS.includes(b.id)?'Lire le roman':'Lire la saison 1';
 const store=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 
 $('#shelf').innerHTML=SHELF.map(id=>{const b=byId(id);return '<a class="spine" href="'+readUrl(b)+'"><span>'+esc(b.title.split(' — ')[0])+'</span></a>'}).join('');
 $('#edition').innerHTML=EDITION.map(id=>{const b=byId(id);return '<a href="'+readUrl(b)+'"><div><b>'+esc(b.title.split(' — ')[0])+'</b><span>'+esc(b.short)+'</span></div></a>'}).join('');
 
 function progress(b){
- if(b.reader){const raw=store('warlike-reading-'+b.id);const n=Number(raw);return raw!==null&&Number.isInteger(n)&&n>=0&&n<=(b.available??4)?{chapter:n,total:b.total}:null;}
+ if(b.reader){const raw=store('warlike-reading-'+b.id);const n=Number(raw);return raw!==null&&Number.isInteger(n)&&n>=0&&n<=b.total?{chapter:n,total:b.total}:null;}
  if(NOVELS.includes(b.id)||b.id==='seven'){const raw=store('warlike-reading-'+b.id);const n=Number(raw);if(raw===null||!Number.isInteger(n)||n<0||n>49)return null;return {chapter:n+1}}
  let a=[];try{a=JSON.parse(store('warlike:chapters:'+b.id)||'[]')}catch(e){}
  if(!Array.isArray(a))return null;a=a.map(Number).filter(n=>Number.isInteger(n)&&n>=1&&n<=50);if(!a.length)return null;return {chapter:Math.max(...a)}
@@ -245,6 +245,7 @@ function draw(){
  $('#empty').style.display=list.length?'none':'block';
  $('#count').textContent=list.length===items.length?items.length+' livres':list.length+' livre'+(list.length>1?'s':'')+' sur '+items.length;
 }
+fetch('./assets/ebook/chayah-wordcount.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(report=>{const n=report?.totals?.episodesWritten;if(Number.isInteger(n)&&n>=0&&n<=100){const b=byId('abandon-immortels');b.available=n;b.status=n+' épisodes disponibles sur 100 + prologue';draw()}}).catch(()=>{});
 $('#search').addEventListener('input',draw);
 document.querySelectorAll('.filter').forEach(x=>x.addEventListener('click',()=>{filter=x.dataset.filter;document.querySelectorAll('.filter').forEach(y=>{y.classList.toggle('active',x===y);y.setAttribute('aria-pressed',String(x===y))});draw()}));
 $('#reset').onclick=()=>{$('#search').value='';document.querySelector('.filter[data-filter=all]').click()};
