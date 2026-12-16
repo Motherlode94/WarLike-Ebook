@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 107283,
+  "episodeWords": 111363,
   "prologueWords": 156,
-  "totalWords": 107439,
+  "totalWords": 111519,
   "episodesWritten": 73,
-  "progressVsEpisodeTarget": 17.88,
+  "progressVsEpisodeTarget": 18.56,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 467.1,
+  "readingMinutes": 484.9,
   "autoStates": {
    "synopsis": 0,
-   "brouillon": 10,
-   "développé": 63
+   "brouillon": 3,
+   "développé": 70
   },
   "branchWords": 0
  },
@@ -65,9 +65,9 @@
    "from": 31,
    "to": 40,
    "episodes": 10,
-   "words": 6330,
+   "words": 10410,
    "targetWords": 60000,
-   "readingMinutes": 27.5
+   "readingMinutes": 45.3
   },
   {
    "arc": 5,
@@ -380,91 +380,91 @@
   {
    "number": 31,
    "title": "L’invitation de la reine",
-   "words": 238,
+   "words": 653,
    "titleWords": 4,
-   "paragraphs": 10,
-   "readingMinutes": 1,
+   "paragraphs": 37,
+   "readingMinutes": 2.8,
    "autoState": "brouillon"
   },
   {
    "number": 32,
    "title": "Les caprices de la reine",
-   "words": 638,
+   "words": 1040,
    "titleWords": 5,
-   "paragraphs": 35,
-   "readingMinutes": 2.8,
-   "autoState": "brouillon"
+   "paragraphs": 65,
+   "readingMinutes": 4.5,
+   "autoState": "développé"
   },
   {
    "number": 33,
    "title": "Les souvenirs de SÉRAPHINE",
-   "words": 558,
+   "words": 960,
    "titleWords": 4,
-   "paragraphs": 25,
-   "readingMinutes": 2.4,
-   "autoState": "brouillon"
+   "paragraphs": 56,
+   "readingMinutes": 4.2,
+   "autoState": "développé"
   },
   {
    "number": 34,
    "title": "Les confidences de la reine",
-   "words": 600,
+   "words": 1003,
    "titleWords": 5,
-   "paragraphs": 50,
-   "readingMinutes": 2.6,
-   "autoState": "brouillon"
+   "paragraphs": 86,
+   "readingMinutes": 4.4,
+   "autoState": "développé"
   },
   {
    "number": 35,
    "title": "Le banquet des immortelles",
-   "words": 664,
+   "words": 1074,
    "titleWords": 4,
-   "paragraphs": 43,
-   "readingMinutes": 2.9,
-   "autoState": "brouillon"
+   "paragraphs": 78,
+   "readingMinutes": 4.7,
+   "autoState": "développé"
   },
   {
    "number": 36,
    "title": "L'homme aux mille énigmes",
-   "words": 418,
+   "words": 835,
    "titleWords": 4,
-   "paragraphs": 27,
-   "readingMinutes": 1.8,
-   "autoState": "brouillon"
+   "paragraphs": 59,
+   "readingMinutes": 3.6,
+   "autoState": "développé"
   },
   {
    "number": 37,
    "title": "La jalousie du lendemain",
-   "words": 398,
+   "words": 819,
    "titleWords": 4,
-   "paragraphs": 23,
-   "readingMinutes": 1.7,
-   "autoState": "brouillon"
+   "paragraphs": 58,
+   "readingMinutes": 3.6,
+   "autoState": "développé"
   },
   {
    "number": 38,
    "title": "La constellation retrouvée",
-   "words": 628,
+   "words": 990,
    "titleWords": 3,
-   "paragraphs": 41,
-   "readingMinutes": 2.7,
-   "autoState": "brouillon"
+   "paragraphs": 67,
+   "readingMinutes": 4.3,
+   "autoState": "développé"
   },
   {
    "number": 39,
    "title": "Le duel des présents",
-   "words": 886,
+   "words": 1302,
    "titleWords": 4,
-   "paragraphs": 58,
-   "readingMinutes": 3.9,
+   "paragraphs": 92,
+   "readingMinutes": 5.7,
    "autoState": "développé"
   },
   {
    "number": 40,
    "title": "La plus grande énigme",
-   "words": 1302,
+   "words": 1734,
    "titleWords": 4,
-   "paragraphs": 132,
-   "readingMinutes": 5.7,
+   "paragraphs": 158,
+   "readingMinutes": 7.5,
    "autoState": "développé"
   },
   {
