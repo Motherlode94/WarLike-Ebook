@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 88448,
+  "episodeWords": 90558,
   "prologueWords": 156,
-  "totalWords": 88604,
-  "episodesWritten": 72,
-  "progressVsEpisodeTarget": 14.74,
+  "totalWords": 90714,
+  "episodesWritten": 73,
+  "progressVsEpisodeTarget": 15.09,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 385.2,
+  "readingMinutes": 394.4,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 28,
-   "développé": 35
+   "développé": 36
   },
   "branchWords": 0
  },
@@ -100,10 +100,10 @@
    "arc": 8,
    "from": 71,
    "to": 80,
-   "episodes": 2,
-   "words": 4336,
+   "episodes": 3,
+   "words": 6446,
    "targetWords": 60000,
-   "readingMinutes": 18.9
+   "readingMinutes": 28
   }
  ],
  "episodes": [
@@ -753,6 +753,15 @@
    "titleWords": 4,
    "paragraphs": 182,
    "readingMinutes": 9.7,
+   "autoState": "développé"
+  },
+  {
+   "number": 73,
+   "title": "La douzième lune",
+   "words": 2110,
+   "titleWords": 3,
+   "paragraphs": 178,
+   "readingMinutes": 9.2,
    "autoState": "développé"
   }
  ],
