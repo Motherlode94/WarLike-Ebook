@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 69500,
+  "episodeWords": 70650,
   "prologueWords": 156,
-  "totalWords": 69656,
+  "totalWords": 70806,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 11.58,
+  "progressVsEpisodeTarget": 11.78,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 302.9,
+  "readingMinutes": 307.9,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 32,
@@ -74,27 +74,27 @@
    "from": 41,
    "to": 50,
    "episodes": 10,
-   "words": 11015,
+   "words": 11408,
    "targetWords": 60000,
-   "readingMinutes": 47.9
+   "readingMinutes": 49.6
   },
   {
    "arc": 6,
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 15967,
+   "words": 16361,
    "targetWords": 60000,
-   "readingMinutes": 69.4
+   "readingMinutes": 71.1
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 26824,
+   "words": 27187,
    "targetWords": 60000,
-   "readingMinutes": 116.6
+   "readingMinutes": 118.2
   }
  ],
  "episodes": [
@@ -470,10 +470,10 @@
   {
    "number": 42,
    "title": "Celui qui portait ton visage",
-   "words": 798,
+   "words": 1191,
    "titleWords": 5,
-   "paragraphs": 59,
-   "readingMinutes": 3.5,
+   "paragraphs": 77,
+   "readingMinutes": 5.2,
    "autoState": "développé"
   },
   {
@@ -614,10 +614,10 @@
   {
    "number": 58,
    "title": "Trois visages dans l'infini",
-   "words": 1551,
+   "words": 1945,
    "titleWords": 4,
-   "paragraphs": 79,
-   "readingMinutes": 6.7,
+   "paragraphs": 97,
+   "readingMinutes": 8.5,
    "autoState": "développé"
   },
   {
@@ -650,10 +650,10 @@
   {
    "number": 62,
    "title": "La chambre sans couronne",
-   "words": 1005,
+   "words": 1368,
    "titleWords": 4,
-   "paragraphs": 67,
-   "readingMinutes": 4.4,
+   "paragraphs": 89,
+   "readingMinutes": 5.9,
    "autoState": "développé"
   },
   {
