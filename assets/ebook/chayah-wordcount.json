@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 72949,
+  "episodeWords": 74245,
   "prologueWords": 156,
-  "totalWords": 73105,
+  "totalWords": 74401,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 12.16,
+  "progressVsEpisodeTarget": 12.37,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 317.8,
+  "readingMinutes": 323.5,
   "autoStates": {
    "synopsis": 9,
-   "brouillon": 30,
-   "développé": 29
+   "brouillon": 29,
+   "développé": 30
   },
   "branchWords": 0
  },
@@ -74,9 +74,9 @@
    "from": 41,
    "to": 50,
    "episodes": 10,
-   "words": 11794,
+   "words": 12603,
    "targetWords": 60000,
-   "readingMinutes": 51.3
+   "readingMinutes": 54.8
   },
   {
    "arc": 6,
@@ -92,9 +92,9 @@
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 28380,
+   "words": 28867,
    "targetWords": 60000,
-   "readingMinutes": 123.4
+   "readingMinutes": 125.5
   }
  ],
  "episodes": [
@@ -461,11 +461,11 @@
   {
    "number": 41,
    "title": "Le royaume des âmes silencieuses",
-   "words": 384,
+   "words": 811,
    "titleWords": 5,
-   "paragraphs": 36,
-   "readingMinutes": 1.7,
-   "autoState": "brouillon"
+   "paragraphs": 54,
+   "readingMinutes": 3.5,
+   "autoState": "développé"
   },
   {
    "number": 42,
@@ -542,10 +542,10 @@
   {
    "number": 50,
    "title": "Les blessures d'AÉLYSIA",
-   "words": 2108,
+   "words": 2490,
    "titleWords": 3,
-   "paragraphs": 113,
-   "readingMinutes": 9.2,
+   "paragraphs": 132,
+   "readingMinutes": 10.8,
    "autoState": "développé"
   },
   {
@@ -704,10 +704,10 @@
   {
    "number": 68,
    "title": "Les mondes du renoncement",
-   "words": 3407,
+   "words": 3894,
    "titleWords": 4,
-   "paragraphs": 190,
-   "readingMinutes": 14.8,
+   "paragraphs": 214,
+   "readingMinutes": 16.9,
    "autoState": "développé"
   }
  ],
