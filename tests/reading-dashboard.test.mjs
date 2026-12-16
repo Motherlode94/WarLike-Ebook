@@ -1,9 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {CATALOG,SEASONS,NOVELS,PDFS,getProgress,normalizeChapter,resumeUrl} from '../reading-dashboard.js';
+import {CATALOG,SEASONS,NOVELS,EPISODIC,PDFS,getProgress,normalizeChapter,resumeUrl} from '../reading-dashboard.js';
+import {BACKUP_SCHEMA,validateBackup} from '../reading-backup.js';
 test('dashboard represents all existing collections without fictional publication counts',()=>{
- assert.equal(SEASONS.length,8);assert.equal(NOVELS.length,6);assert.equal(PDFS.length,3);assert.equal(CATALOG.length,17);
+ assert.equal(SEASONS.length,8);assert.equal(NOVELS.length,6);assert.equal(EPISODIC.length,2);assert.equal(PDFS.length,3);
+ const works=CATALOG.filter(b=>b.kind!=='pdf');
+ assert.equal(works.length,16);assert.equal(new Set(works.map(b=>b.id)).size,16);
+ assert.equal(CATALOG.length,19);
+ const home=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+ const ids=[...home.match(/const items=\[([\s\S]*?)\];/)[1].matchAll(/(?:\bid:|'id':|"id":)\s*['"]([^'"]+)['"]/g)].map(m=>m[1]);
+ assert.deepEqual(works.map(b=>b.id).sort(),ids.sort());
+ for(const edition of CATALOG.filter(b=>b.kind==='pdf'))assert.ok(works.some(b=>b.id===edition.id),'PDF is an edition of an existing work');
+
  assert.equal(CATALOG.find(b=>b.id==='abime').total,50);
  assert.equal(CATALOG.find(b=>b.id==='valdorne').title,'Les Héritiers de Valdorne');
  assert.equal(CATALOG.find(b=>b.id==='arodan').title,'Arodan — Le Sang des Libres');
@@ -44,3 +53,22 @@ test('HTML has all interactive dashboard hooks',()=>{
  });
 
 test('jumping to final novel chapter does not imply all chapters opened',()=>{const book=CATALOG.find(b=>b.id==='abime');const data=new Map([['warlike-reading-abime','49'],['warlike:novel-chapters:abime','[1,50,50]']]);const p=getProgress(book,k=>data.get(k)??null);assert.equal(p.seen,2);assert.equal(p.position,50);assert.equal(p.finished,false);data.set('warlike:novel-chapters:abime',JSON.stringify(Array.from({length:50},(_,i)=>i+1)));assert.equal(getProgress(book,k=>data.get(k)??null).finished,true);});
+
+test('episodic readers preserve prologue and episode positions without inventing read history',()=>{
+ for(const [id,path,position] of [['abandon-immortels','./abandon-des-immortels.html',73],['favori-des-reines','./le-favori-des-reines.html',4]]){
+  const book=CATALOG.find(b=>b.kind==='episodic'&&b.id===id);
+  assert.ok(book);assert.equal(book.total,100);
+  assert.equal(getProgress(book,()=>null).started,false);
+  const prologue=getProgress(book,()=> '0');assert.equal(prologue.started,true);assert.equal(prologue.position,0);
+  const p=getProgress(book,()=>String(position));
+  assert.equal(p.position,position);assert.equal(p.seen,0);assert.equal(p.finished,false);assert.equal(resumeUrl(book,p),path);
+  for(const invalid of ['','-1','101','2.5','x'])assert.equal(getProgress(book,()=>invalid).started,false);
+ }
+});
+test('backups preserve episodic positions above chapter 49 and retain legacy bounds',()=>{
+ const data={'warlike-reading-abandon-immortels':'73','warlike-reading-favori-des-reines':'4','warlike-reading-seven':'49'};
+ assert.deepEqual(validateBackup({schema:BACKUP_SCHEMA,data}),data);
+ for(const [key,value] of [['warlike-reading-abandon-immortels','101'],['warlike-reading-favori-des-reines','-1'],['warlike-reading-seven','50']]){
+  assert.throws(()=>validateBackup({schema:BACKUP_SCHEMA,data:{[key]:value}}));
+ }
+});
