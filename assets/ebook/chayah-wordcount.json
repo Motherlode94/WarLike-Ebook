@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 49079,
+  "episodeWords": 53076,
   "prologueWords": 156,
-  "totalWords": 49235,
+  "totalWords": 53232,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 8.18,
+  "progressVsEpisodeTarget": 8.85,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 214.1,
+  "readingMinutes": 231.4,
   "autoStates": {
-   "synopsis": 30,
-   "brouillon": 15,
-   "développé": 23
+   "synopsis": 23,
+   "brouillon": 20,
+   "développé": 25
   },
   "branchWords": 0
  },
@@ -38,63 +38,63 @@
    "from": 1,
    "to": 10,
    "episodes": 10,
-   "words": 1613,
+   "words": 2143,
    "targetWords": 60000,
-   "readingMinutes": 7
+   "readingMinutes": 9.3
   },
   {
    "arc": 2,
    "from": 11,
    "to": 20,
    "episodes": 10,
-   "words": 1062,
+   "words": 1543,
    "targetWords": 60000,
-   "readingMinutes": 4.6
+   "readingMinutes": 6.7
   },
   {
    "arc": 3,
    "from": 21,
    "to": 30,
    "episodes": 10,
-   "words": 1865,
+   "words": 2378,
    "targetWords": 60000,
-   "readingMinutes": 8.1
+   "readingMinutes": 10.3
   },
   {
    "arc": 4,
    "from": 31,
    "to": 40,
    "episodes": 10,
-   "words": 3842,
+   "words": 4074,
    "targetWords": 60000,
-   "readingMinutes": 16.7
+   "readingMinutes": 17.7
   },
   {
    "arc": 5,
    "from": 41,
    "to": 50,
    "episodes": 10,
-   "words": 9048,
+   "words": 9294,
    "targetWords": 60000,
-   "readingMinutes": 39.3
+   "readingMinutes": 40.4
   },
   {
    "arc": 6,
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 10948,
+   "words": 12623,
    "targetWords": 60000,
-   "readingMinutes": 47.6
+   "readingMinutes": 54.9
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 20701,
+   "words": 21021,
    "targetWords": 60000,
-   "readingMinutes": 90
+   "readingMinutes": 91.4
   }
  ],
  "episodes": [
@@ -110,11 +110,11 @@
   {
    "number": 2,
    "title": "Les noms disparus",
-   "words": 133,
+   "words": 399,
    "titleWords": 3,
-   "paragraphs": 8,
-   "readingMinutes": 0.6,
-   "autoState": "synopsis"
+   "paragraphs": 19,
+   "readingMinutes": 1.7,
+   "autoState": "brouillon"
   },
   {
    "number": 3,
@@ -128,11 +128,11 @@
   {
    "number": 4,
    "title": "Le banquet des immortels",
-   "words": 136,
+   "words": 400,
    "titleWords": 4,
-   "paragraphs": 10,
-   "readingMinutes": 0.6,
-   "autoState": "synopsis"
+   "paragraphs": 25,
+   "readingMinutes": 1.7,
+   "autoState": "brouillon"
   },
   {
    "number": 5,
@@ -227,11 +227,11 @@
   {
    "number": 15,
    "title": "Le registre ouvert",
-   "words": 111,
+   "words": 331,
    "titleWords": 3,
-   "paragraphs": 8,
-   "readingMinutes": 0.5,
-   "autoState": "synopsis"
+   "paragraphs": 23,
+   "readingMinutes": 1.4,
+   "autoState": "brouillon"
   },
   {
    "number": 16,
@@ -254,11 +254,11 @@
   {
    "number": 18,
    "title": "Le seuil du sanctuaire",
-   "words": 89,
+   "words": 350,
    "titleWords": 4,
-   "paragraphs": 6,
-   "readingMinutes": 0.4,
-   "autoState": "synopsis"
+   "paragraphs": 19,
+   "readingMinutes": 1.5,
+   "autoState": "brouillon"
   },
   {
    "number": 19,
@@ -290,11 +290,11 @@
   {
    "number": 22,
    "title": "Le sceau de la reine",
-   "words": 178,
+   "words": 430,
    "titleWords": 5,
-   "paragraphs": 11,
-   "readingMinutes": 0.8,
-   "autoState": "synopsis"
+   "paragraphs": 24,
+   "readingMinutes": 1.9,
+   "autoState": "brouillon"
   },
   {
    "number": 23,
@@ -335,11 +335,11 @@
   {
    "number": 27,
    "title": "Le voyage de SÉRAPHINE",
-   "words": 161,
+   "words": 422,
    "titleWords": 4,
-   "paragraphs": 9,
-   "readingMinutes": 0.7,
-   "autoState": "synopsis"
+   "paragraphs": 22,
+   "readingMinutes": 1.8,
+   "autoState": "brouillon"
   },
   {
    "number": 28,
@@ -380,11 +380,11 @@
   {
    "number": 32,
    "title": "Les caprices de la reine",
-   "words": 173,
+   "words": 405,
    "titleWords": 5,
-   "paragraphs": 10,
-   "readingMinutes": 0.8,
-   "autoState": "synopsis"
+   "paragraphs": 23,
+   "readingMinutes": 1.8,
+   "autoState": "brouillon"
   },
   {
    "number": 33,
@@ -479,10 +479,10 @@
   {
    "number": 43,
    "title": "Une confiance à conquérir",
-   "words": 447,
+   "words": 693,
    "titleWords": 4,
-   "paragraphs": 43,
-   "readingMinutes": 1.9,
+   "paragraphs": 58,
+   "readingMinutes": 3,
    "autoState": "brouillon"
   },
   {
@@ -560,10 +560,10 @@
   {
    "number": 52,
    "title": "La couronne et le silence",
-   "words": 754,
+   "words": 1054,
    "titleWords": 5,
-   "paragraphs": 56,
-   "readingMinutes": 3.3,
+   "paragraphs": 75,
+   "readingMinutes": 4.6,
    "autoState": "développé"
   },
   {
@@ -587,46 +587,46 @@
   {
    "number": 55,
    "title": "L'ombre sous les marées",
-   "words": 530,
+   "words": 785,
    "titleWords": 4,
-   "paragraphs": 36,
-   "readingMinutes": 2.3,
-   "autoState": "brouillon"
+   "paragraphs": 49,
+   "readingMinutes": 3.4,
+   "autoState": "développé"
   },
   {
    "number": 56,
    "title": "Le gardien des profondeurs",
-   "words": 897,
+   "words": 1151,
    "titleWords": 4,
-   "paragraphs": 51,
-   "readingMinutes": 3.9,
+   "paragraphs": 68,
+   "readingMinutes": 5,
    "autoState": "développé"
   },
   {
    "number": 57,
    "title": "Les cartes des vies perdues",
-   "words": 820,
+   "words": 1098,
    "titleWords": 5,
-   "paragraphs": 36,
-   "readingMinutes": 3.6,
+   "paragraphs": 48,
+   "readingMinutes": 4.8,
    "autoState": "développé"
   },
   {
    "number": 58,
    "title": "Trois visages dans l'infini",
-   "words": 595,
+   "words": 929,
    "titleWords": 4,
-   "paragraphs": 26,
-   "readingMinutes": 2.6,
-   "autoState": "brouillon"
+   "paragraphs": 44,
+   "readingMinutes": 4,
+   "autoState": "développé"
   },
   {
    "number": 59,
    "title": "Les lieux où l'on revient",
-   "words": 820,
+   "words": 1074,
    "titleWords": 5,
-   "paragraphs": 46,
-   "readingMinutes": 3.6,
+   "paragraphs": 61,
+   "readingMinutes": 4.7,
    "autoState": "développé"
   },
   {
@@ -677,10 +677,10 @@
   {
    "number": 65,
    "title": "L'alliance des deux couronnes",
-   "words": 1361,
+   "words": 1681,
    "titleWords": 4,
-   "paragraphs": 80,
-   "readingMinutes": 5.9,
+   "paragraphs": 95,
+   "readingMinutes": 7.3,
    "autoState": "développé"
   },
   {
