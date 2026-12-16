@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 67199,
+  "episodeWords": 68359,
   "prologueWords": 156,
-  "totalWords": 67355,
+  "totalWords": 68515,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 11.2,
+  "progressVsEpisodeTarget": 11.39,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 292.8,
+  "readingMinutes": 297.9,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 32,
@@ -74,27 +74,27 @@
    "from": 41,
    "to": 50,
    "episodes": 10,
-   "words": 10609,
+   "words": 11015,
    "targetWords": 60000,
-   "readingMinutes": 46.1
+   "readingMinutes": 47.9
   },
   {
    "arc": 6,
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 15230,
+   "words": 15603,
    "targetWords": 60000,
-   "readingMinutes": 66.2
+   "readingMinutes": 67.8
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 25666,
+   "words": 26047,
    "targetWords": 60000,
-   "readingMinutes": 111.6
+   "readingMinutes": 113.2
   }
  ],
  "episodes": [
@@ -506,10 +506,10 @@
   {
    "number": 46,
    "title": "Une éternité à partager",
-   "words": 930,
+   "words": 1336,
    "titleWords": 4,
-   "paragraphs": 87,
-   "readingMinutes": 4,
+   "paragraphs": 112,
+   "readingMinutes": 5.8,
    "autoState": "développé"
   },
   {
@@ -596,10 +596,10 @@
   {
    "number": 56,
    "title": "Le gardien des profondeurs",
-   "words": 1398,
+   "words": 1771,
    "titleWords": 4,
-   "paragraphs": 78,
-   "readingMinutes": 6.1,
+   "paragraphs": 96,
+   "readingMinutes": 7.7,
    "autoState": "développé"
   },
   {
@@ -704,10 +704,10 @@
   {
    "number": 68,
    "title": "Les mondes du renoncement",
-   "words": 3026,
+   "words": 3407,
    "titleWords": 4,
-   "paragraphs": 163,
-   "readingMinutes": 13.2,
+   "paragraphs": 190,
+   "readingMinutes": 14.8,
    "autoState": "développé"
   }
  ],
