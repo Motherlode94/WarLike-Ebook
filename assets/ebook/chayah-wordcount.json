@@ -9,16 +9,16 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 59503,
+  "episodeWords": 61633,
   "prologueWords": 156,
-  "totalWords": 59659,
+  "totalWords": 61789,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 9.92,
+  "progressVsEpisodeTarget": 10.27,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 259.4,
+  "readingMinutes": 268.6,
   "autoStates": {
-   "synopsis": 16,
-   "brouillon": 26,
+   "synopsis": 10,
+   "brouillon": 32,
    "développé": 26
   },
   "branchWords": 0
@@ -38,36 +38,36 @@
    "from": 1,
    "to": 10,
    "episodes": 10,
-   "words": 3123,
+   "words": 3593,
    "targetWords": 60000,
-   "readingMinutes": 13.6
+   "readingMinutes": 15.6
   },
   {
    "arc": 2,
    "from": 11,
    "to": 20,
    "episodes": 10,
-   "words": 2247,
+   "words": 2717,
    "targetWords": 60000,
-   "readingMinutes": 9.8
+   "readingMinutes": 11.8
   },
   {
    "arc": 3,
    "from": 21,
    "to": 30,
    "episodes": 10,
-   "words": 2905,
+   "words": 3858,
    "targetWords": 60000,
-   "readingMinutes": 12.6
+   "readingMinutes": 16.8
   },
   {
    "arc": 4,
    "from": 31,
    "to": 40,
    "episodes": 10,
-   "words": 4818,
+   "words": 5055,
    "targetWords": 60000,
-   "readingMinutes": 20.9
+   "readingMinutes": 22
   },
   {
    "arc": 5,
@@ -119,11 +119,11 @@
   {
    "number": 3,
    "title": "Une promesse sans chaînes",
-   "words": 131,
+   "words": 361,
    "titleWords": 4,
-   "paragraphs": 12,
-   "readingMinutes": 0.6,
-   "autoState": "synopsis"
+   "paragraphs": 29,
+   "readingMinutes": 1.6,
+   "autoState": "brouillon"
   },
   {
    "number": 4,
@@ -137,10 +137,10 @@
   {
    "number": 5,
    "title": "La chambre aux étoiles",
-   "words": 312,
+   "words": 552,
    "titleWords": 4,
-   "paragraphs": 14,
-   "readingMinutes": 1.4,
+   "paragraphs": 28,
+   "readingMinutes": 2.4,
    "autoState": "brouillon"
   },
   {
@@ -236,11 +236,11 @@
   {
    "number": 16,
    "title": "L'harmonie et la mesure",
-   "words": 98,
+   "words": 321,
    "titleWords": 4,
-   "paragraphs": 7,
-   "readingMinutes": 0.4,
-   "autoState": "synopsis"
+   "paragraphs": 22,
+   "readingMinutes": 1.4,
+   "autoState": "brouillon"
   },
   {
    "number": 17,
@@ -263,11 +263,11 @@
   {
    "number": 19,
    "title": "Le Tikkoun",
-   "words": 108,
+   "words": 355,
    "titleWords": 2,
-   "paragraphs": 7,
-   "readingMinutes": 0.5,
-   "autoState": "synopsis"
+   "paragraphs": 22,
+   "readingMinutes": 1.5,
+   "autoState": "brouillon"
   },
   {
    "number": 20,
@@ -281,11 +281,11 @@
   {
    "number": 21,
    "title": "Les portes du sanctuaire",
-   "words": 180,
+   "words": 434,
    "titleWords": 4,
-   "paragraphs": 11,
-   "readingMinutes": 0.8,
-   "autoState": "synopsis"
+   "paragraphs": 26,
+   "readingMinutes": 1.9,
+   "autoState": "brouillon"
   },
   {
    "number": 22,
@@ -308,10 +308,10 @@
   {
    "number": 24,
    "title": "Une invitation de SÉRAPHINE",
-   "words": 219,
+   "words": 447,
    "titleWords": 4,
-   "paragraphs": 10,
-   "readingMinutes": 1,
+   "paragraphs": 25,
+   "readingMinutes": 1.9,
    "autoState": "brouillon"
   },
   {
@@ -344,11 +344,11 @@
   {
    "number": 28,
    "title": "Le miroir de la reine",
-   "words": 164,
+   "words": 399,
    "titleWords": 5,
-   "paragraphs": 11,
-   "readingMinutes": 0.7,
-   "autoState": "synopsis"
+   "paragraphs": 30,
+   "readingMinutes": 1.7,
+   "autoState": "brouillon"
   },
   {
    "number": 29,
@@ -362,10 +362,10 @@
   {
    "number": 30,
    "title": "Le premier pas",
-   "words": 217,
+   "words": 453,
    "titleWords": 3,
-   "paragraphs": 15,
-   "readingMinutes": 0.9,
+   "paragraphs": 32,
+   "readingMinutes": 2,
    "autoState": "brouillon"
   },
   {
@@ -425,11 +425,11 @@
   {
    "number": 37,
    "title": "La jalousie du lendemain",
-   "words": 161,
+   "words": 398,
    "titleWords": 4,
-   "paragraphs": 8,
-   "readingMinutes": 0.7,
-   "autoState": "synopsis"
+   "paragraphs": 23,
+   "readingMinutes": 1.7,
+   "autoState": "brouillon"
   },
   {
    "number": 38,
