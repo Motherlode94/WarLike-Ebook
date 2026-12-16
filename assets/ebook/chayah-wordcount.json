@@ -9,16 +9,16 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 61633,
+  "episodeWords": 64074,
   "prologueWords": 156,
-  "totalWords": 61789,
+  "totalWords": 64230,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 10.27,
+  "progressVsEpisodeTarget": 10.68,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 268.6,
+  "readingMinutes": 279.3,
   "autoStates": {
-   "synopsis": 10,
-   "brouillon": 32,
+   "synopsis": 9,
+   "brouillon": 33,
    "développé": 26
   },
   "branchWords": 0
@@ -38,9 +38,9 @@
    "from": 1,
    "to": 10,
    "episodes": 10,
-   "words": 3593,
+   "words": 3836,
    "targetWords": 60000,
-   "readingMinutes": 15.6
+   "readingMinutes": 16.7
   },
   {
    "arc": 2,
@@ -56,9 +56,9 @@
    "from": 21,
    "to": 30,
    "episodes": 10,
-   "words": 3858,
+   "words": 4086,
    "targetWords": 60000,
-   "readingMinutes": 16.8
+   "readingMinutes": 17.8
   },
   {
    "arc": 4,
@@ -74,27 +74,27 @@
    "from": 41,
    "to": 50,
    "episodes": 10,
-   "words": 10003,
+   "words": 10240,
    "targetWords": 60000,
-   "readingMinutes": 43.5
+   "readingMinutes": 44.5
   },
   {
    "arc": 6,
    "from": 51,
    "to": 60,
    "episodes": 10,
-   "words": 13800,
+   "words": 14800,
    "targetWords": 60000,
-   "readingMinutes": 60
+   "readingMinutes": 64.3
   },
   {
    "arc": 7,
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 22607,
+   "words": 23340,
    "targetWords": 60000,
-   "readingMinutes": 98.3
+   "readingMinutes": 101.5
   }
  ],
  "episodes": [
@@ -128,10 +128,10 @@
   {
    "number": 4,
    "title": "Le banquet des immortels",
-   "words": 400,
+   "words": 643,
    "titleWords": 4,
-   "paragraphs": 25,
-   "readingMinutes": 1.7,
+   "paragraphs": 39,
+   "readingMinutes": 2.8,
    "autoState": "brouillon"
   },
   {
@@ -299,11 +299,11 @@
   {
    "number": 23,
    "title": "Les deux lampes",
-   "words": 165,
+   "words": 393,
    "titleWords": 3,
-   "paragraphs": 11,
-   "readingMinutes": 0.7,
-   "autoState": "synopsis"
+   "paragraphs": 24,
+   "readingMinutes": 1.7,
+   "autoState": "brouillon"
   },
   {
    "number": 24,
@@ -542,19 +542,19 @@
   {
    "number": 50,
    "title": "Les blessures d'AÉLYSIA",
-   "words": 1485,
+   "words": 1722,
    "titleWords": 3,
-   "paragraphs": 81,
-   "readingMinutes": 6.5,
+   "paragraphs": 95,
+   "readingMinutes": 7.5,
    "autoState": "développé"
   },
   {
    "number": 51,
    "title": "La fête des marées célestes",
-   "words": 1066,
+   "words": 1306,
    "titleWords": 5,
-   "paragraphs": 66,
-   "readingMinutes": 4.6,
+   "paragraphs": 80,
+   "readingMinutes": 5.7,
    "autoState": "développé"
   },
   {
@@ -578,10 +578,10 @@
   {
    "number": 54,
    "title": "Une lune de miel à LUMÉRIA",
-   "words": 1034,
+   "words": 1298,
    "titleWords": 6,
-   "paragraphs": 67,
-   "readingMinutes": 4.5,
+   "paragraphs": 84,
+   "readingMinutes": 5.6,
    "autoState": "développé"
   },
   {
@@ -614,19 +614,19 @@
   {
    "number": 58,
    "title": "Trois visages dans l'infini",
-   "words": 929,
+   "words": 1187,
    "titleWords": 4,
-   "paragraphs": 44,
-   "readingMinutes": 4,
+   "paragraphs": 57,
+   "readingMinutes": 5.2,
    "autoState": "développé"
   },
   {
    "number": 59,
    "title": "Les lieux où l'on revient",
-   "words": 1074,
+   "words": 1312,
    "titleWords": 5,
-   "paragraphs": 61,
-   "readingMinutes": 4.7,
+   "paragraphs": 78,
+   "readingMinutes": 5.7,
    "autoState": "développé"
   },
   {
@@ -677,28 +677,28 @@
   {
    "number": 65,
    "title": "L'alliance des deux couronnes",
-   "words": 1975,
+   "words": 2197,
    "titleWords": 4,
-   "paragraphs": 111,
-   "readingMinutes": 8.6,
+   "paragraphs": 125,
+   "readingMinutes": 9.6,
    "autoState": "développé"
   },
   {
    "number": 66,
    "title": "Une journée sans couronne",
-   "words": 2099,
+   "words": 2341,
    "titleWords": 4,
-   "paragraphs": 128,
-   "readingMinutes": 9.1,
+   "paragraphs": 142,
+   "readingMinutes": 10.2,
    "autoState": "développé"
   },
   {
    "number": 67,
    "title": "La fleur venue du ciel",
-   "words": 7900,
+   "words": 8169,
    "titleWords": 5,
-   "paragraphs": 481,
-   "readingMinutes": 34.3,
+   "paragraphs": 499,
+   "readingMinutes": 35.5,
    "autoState": "développé"
   },
   {
