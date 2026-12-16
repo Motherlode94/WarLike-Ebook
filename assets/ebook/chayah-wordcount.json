@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 94708,
+  "episodeWords": 98993,
   "prologueWords": 156,
-  "totalWords": 94864,
+  "totalWords": 99149,
   "episodesWritten": 73,
-  "progressVsEpisodeTarget": 15.78,
+  "progressVsEpisodeTarget": 16.5,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 412.5,
+  "readingMinutes": 431.1,
   "autoStates": {
    "synopsis": 0,
-   "brouillon": 37,
-   "développé": 36
+   "brouillon": 28,
+   "développé": 45
   },
   "branchWords": 0
  },
@@ -38,9 +38,9 @@
    "from": 1,
    "to": 10,
    "episodes": 10,
-   "words": 4739,
+   "words": 9024,
    "targetWords": 60000,
-   "readingMinutes": 20.6
+   "readingMinutes": 39.2
   },
   {
    "arc": 2,
@@ -110,92 +110,92 @@
   {
    "number": 1,
    "title": "À tes risques et périls",
-   "words": 216,
+   "words": 674,
    "titleWords": 5,
-   "paragraphs": 17,
-   "readingMinutes": 0.9,
+   "paragraphs": 46,
+   "readingMinutes": 2.9,
    "autoState": "brouillon"
   },
   {
    "number": 2,
    "title": "Les noms disparus",
-   "words": 614,
+   "words": 1037,
    "titleWords": 3,
-   "paragraphs": 30,
-   "readingMinutes": 2.7,
-   "autoState": "brouillon"
+   "paragraphs": 63,
+   "readingMinutes": 4.5,
+   "autoState": "développé"
   },
   {
    "number": 3,
    "title": "Une promesse sans chaînes",
-   "words": 361,
+   "words": 758,
    "titleWords": 4,
-   "paragraphs": 29,
-   "readingMinutes": 1.6,
-   "autoState": "brouillon"
+   "paragraphs": 58,
+   "readingMinutes": 3.3,
+   "autoState": "développé"
   },
   {
    "number": 4,
    "title": "Le banquet des immortels",
-   "words": 643,
+   "words": 1046,
    "titleWords": 4,
-   "paragraphs": 39,
-   "readingMinutes": 2.8,
-   "autoState": "brouillon"
+   "paragraphs": 76,
+   "readingMinutes": 4.5,
+   "autoState": "développé"
   },
   {
    "number": 5,
    "title": "La chambre aux étoiles",
-   "words": 552,
+   "words": 1005,
    "titleWords": 4,
-   "paragraphs": 28,
-   "readingMinutes": 2.4,
-   "autoState": "brouillon"
+   "paragraphs": 57,
+   "readingMinutes": 4.4,
+   "autoState": "développé"
   },
   {
    "number": 6,
    "title": "Le droit de dire non",
-   "words": 408,
+   "words": 863,
    "titleWords": 5,
-   "paragraphs": 28,
-   "readingMinutes": 1.8,
-   "autoState": "brouillon"
+   "paragraphs": 61,
+   "readingMinutes": 3.8,
+   "autoState": "développé"
   },
   {
    "number": 7,
    "title": "Rien que nous deux",
-   "words": 645,
+   "words": 1075,
    "titleWords": 4,
-   "paragraphs": 56,
-   "readingMinutes": 2.8,
-   "autoState": "brouillon"
+   "paragraphs": 91,
+   "readingMinutes": 4.7,
+   "autoState": "développé"
   },
   {
    "number": 8,
    "title": "SÉRAPHINE",
-   "words": 395,
+   "words": 796,
    "titleWords": 1,
-   "paragraphs": 19,
-   "readingMinutes": 1.7,
-   "autoState": "brouillon"
+   "paragraphs": 50,
+   "readingMinutes": 3.5,
+   "autoState": "développé"
   },
   {
    "number": 9,
    "title": "La couronne invisible",
-   "words": 332,
+   "words": 757,
    "titleWords": 3,
-   "paragraphs": 19,
-   "readingMinutes": 1.4,
-   "autoState": "brouillon"
+   "paragraphs": 51,
+   "readingMinutes": 3.3,
+   "autoState": "développé"
   },
   {
    "number": 10,
    "title": "Le choix de CHAYAH",
-   "words": 573,
+   "words": 1013,
    "titleWords": 4,
-   "paragraphs": 33,
-   "readingMinutes": 2.5,
-   "autoState": "brouillon"
+   "paragraphs": 63,
+   "readingMinutes": 4.4,
+   "autoState": "développé"
   },
   {
    "number": 11,
