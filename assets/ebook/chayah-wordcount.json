@@ -9,13 +9,13 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 64764,
+  "episodeWords": 66007,
   "prologueWords": 156,
-  "totalWords": 64920,
+  "totalWords": 66163,
   "episodesWritten": 68,
-  "progressVsEpisodeTarget": 10.79,
+  "progressVsEpisodeTarget": 11,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 282.3,
+  "readingMinutes": 287.7,
   "autoStates": {
    "synopsis": 9,
    "brouillon": 33,
@@ -92,9 +92,9 @@
    "from": 61,
    "to": 70,
    "episodes": 8,
-   "words": 24030,
+   "words": 25273,
    "targetWords": 60000,
-   "readingMinutes": 104.5
+   "readingMinutes": 109.9
   }
  ],
  "episodes": [
@@ -668,19 +668,19 @@
   {
    "number": 64,
    "title": "Le premier serment",
-   "words": 4150,
+   "words": 4549,
    "titleWords": 3,
-   "paragraphs": 231,
-   "readingMinutes": 18,
+   "paragraphs": 252,
+   "readingMinutes": 19.8,
    "autoState": "développé"
   },
   {
    "number": 65,
    "title": "L'alliance des deux couronnes",
-   "words": 2197,
+   "words": 2570,
    "titleWords": 4,
-   "paragraphs": 125,
-   "readingMinutes": 9.6,
+   "paragraphs": 143,
+   "readingMinutes": 11.2,
    "autoState": "développé"
   },
   {
@@ -704,10 +704,10 @@
   {
    "number": 68,
    "title": "Les mondes du renoncement",
-   "words": 2555,
+   "words": 3026,
    "titleWords": 4,
-   "paragraphs": 137,
-   "readingMinutes": 11.1,
+   "paragraphs": 163,
+   "readingMinutes": 13.2,
    "autoState": "développé"
   }
  ],
