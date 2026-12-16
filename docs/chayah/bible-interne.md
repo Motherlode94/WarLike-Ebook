@@ -1,6 +1,6 @@
 # Bible interne CHAYAH — contient des spoilers
 
-**Ne pas publier, ne pas servir au lecteur.** Document de travail pour les auteurs et les agents. Version 1 du 14 décembre 2026, établie sur le manuscrit du prologue et des épisodes 001 à 065 (branche `feat/ebook-recover-729fb837`, 33 402 mots).
+**Ne pas publier, ne pas servir au lecteur.** Document de travail pour les auteurs et les agents. Version 2 — LORE.20, 16 décembre 2026. Corpus de référence : `main` au commit `437603928c98714ec94b6e0d22b7f61442e56f44`, prologue et épisodes 001 à 068, 80 363 mots (80 207 hors prologue ; rapport `assets/ebook/chayah-wordcount.json`).
 
 ## Méthode et fiabilité
 
@@ -10,7 +10,7 @@ Chaque fait porte sa source : `Pr` (prologue), `EP012` (épisode 012). Trois sta
 - **Indiqué** : suggéré mais non développé ; ne pas le traiter comme acquis.
 - **Non établi** : figure dans la liste de travail éditoriale mais le manuscrit actuel ne le dit pas. Rien n’est inventé ici : ces points attendent une décision d’auteur.
 
-Lecture : les épisodes 001 à 040 et 063 à 065 ont été relus de près ; pour 041 à 062 j’ai relu l’ouverture, la fin et les passages liés aux personnages ci-dessous. Les détails du milieu de ces épisodes peuvent manquer (voir « Limites »).
+Lecture : la version 1 reposait sur une relecture intégrale de 001–040 et 063–065, et ciblée de 041–062. La version 2 actualise les faits à partir des passages concernés et des enrichissements LORE.06–19 ; elle ne prétend pas constituer une nouvelle relecture exhaustive de chaque phrase.
 
 ## 1. Les incarnations de CHAYAH
 
@@ -28,7 +28,7 @@ Règle absolue : un identifiant par incarnation ; un même visage ne signifie pa
 
 ## 2. ZI LANG
 
-Reine, déesse, époux spirituel de CHAYAH (EP029 « épouse spirituelle ») ; le manuscrit emploie aussi « époux » et « mariage » entre eux (EP005, EP040) tout en précisant qu’elle ne l’a pas imposé par serment terrestre (EP010, EP029). Palais des Sept Lunes (EP057, EP060), Chambre aux Étoiles (EP005). Le prologue la montre combattant puis tuant d’autres CHAYAH, sans comprendre pourquoi elle en sortait vide (Pr). A servi VÉRATH, dieu du Tribunal du Premier Serment, qui lui a enseigné la patience, la lecture des batailles et les flammes pourpres ; elle a rompu avec lui pour sauver des soldats condamnés, perdu son rang et fondé son armée d’errance avec NAHÉRA et LYSANDRE (EP064). Caractère : organisatrice, jalouse mais lucide, apprend à lâcher prise (EP006, EP014, EP037). Poids de l’éternité : « des siècles » (EP033, EP062) et « des millénaires » (EP046) coexistent (voir contradictions).
+Reine, déesse, épouse spirituelle de CHAYAH (EP029 « épouse spirituelle ») ; le manuscrit emploie aussi « époux » et « mariage » entre eux (EP005, EP040) tout en précisant qu’elle ne l’a pas imposé par serment terrestre (EP010, EP029). Palais des Sept Lunes (EP057, EP060), Chambre aux Étoiles (EP005). Le prologue la montre combattant puis tuant d’autres CHAYAH, sans comprendre pourquoi elle en sortait vide (Pr). A servi VÉRATH, dieu du Tribunal du Premier Serment, qui lui a enseigné la patience, la lecture des batailles et les flammes pourpres ; elle a rompu avec lui pour sauver des soldats condamnés, perdu son rang et fondé son armée d’errance avec NAHÉRA et LYSANDRE (EP064). Caractère : organisatrice, jalouse mais lucide, apprend à lâcher prise (EP006, EP014, EP037). Poids de l’éternité : « des siècles » (EP033, EP062) et « des millénaires » (EP046) coexistent (voir contradictions).
 
 ## 3. SÉRAPHINE
 
@@ -61,7 +61,7 @@ La liste de travail parle de « dieux primordiaux ». Le manuscrit en nomme troi
 
 ## 7. Personnages secondaires
 
-NAHÉRA, capitaine de ZI, ancienne recrue de sa compagnie, rompt avec VÉRATH à ses côtés (EP052, EP064). LYSANDRE, ancienne commandante d’ORÉVAN que ZI croyait disparue, dirige une école de navigation dimensionnelle (EP052, EP053). IRAM, capitaine mortel de VARDEN, ami de CHAYAH, donne une boussole de cuivre (EP045). MARA (vieille femme d’AÉLYSIA ; SÉRAPHINE a connu sa grand-mère et sa mère ; EP051) et ÉLINA (ingénieure ; EP053, EP057, EP065). ILYNE, guérisseuse (EP057). OLYNE, femme qui donne du pain à ELYAN (EP057, mal identifiée). TESSA, navigatrice (EP058, EP065). MAËRA, intendante de FERROX (EP065). NAYA, médecin, sœur adoptive de KAVEN (EP058). L’intendant de ZI (EP032, EP037, non nommé). Les gardiens et l’archiviste du sanctuaire (EP038, EP041).
+NAHÉRA, capitaine de ZI, ancienne recrue de sa compagnie, rompt avec VÉRATH à ses côtés (EP052, EP064). LYSANDRE, ancienne commandante d’ORÉVAN que ZI croyait disparue, dirige une école de navigation dimensionnelle (EP052, EP053). IRAM, capitaine mortel de VARDEN, ami de CHAYAH, donne une boussole de cuivre (EP045). MARA (vieille femme d’AÉLYSIA ; SÉRAPHINE a connu sa grand-mère et sa mère ; EP051) et ÉLINA (ingénieure ; EP053, EP057, EP065). ILYNE, guérisseuse (EP057). OLYNE, femme qui donne du pain à AZRAEL à la Gare des Cendres et l’aide à reconstruire le refuge (EP057). Ne pas la confondre avec ILYNE. TESSA, navigatrice (EP058, EP065). MAËRA, intendante de FERROX (EP065). NAYA, médecin, sœur adoptive de KAVEN (EP058). L’intendant de ZI (EP032, EP037, non nommé). Les gardiens et l’archiviste du sanctuaire (EP038, EP041).
 
 ## 8. Armées, factions, peuples, civilisations
 
@@ -70,7 +70,7 @@ Armée de ZI : survivants d’ORÉVAN et d’anciennes compagnies, fidèles à N
 ## 9. Pouvoirs, limites, résonances
 
 - Couronne spirituelle de ZI (apparition à volonté, flammes pourpres ; EP040, EP064).
-- Résonance entre CHAYAH et ZI, ou SÉRAPHINE : accompagne les grandes émotions et l’intimité, jamais par contrainte ; ni preuve de supériorité ni mesure de l’amour (EP026, EP030, EP038). Appelée plus tard « Résonance transcendante » : ouvre des passages entre les univers (EP038).
+- Résonance entre CHAYAH et ZI, ou SÉRAPHINE : accompagne les grandes émotions et l’intimité, jamais par contrainte ; ni preuve de supériorité ni mesure de l’amour (EP026, EP030, EP038). Appelée plus tard « Résonance transcendante » : dans la cosmologie des gardiens, les liens entre immortels peuvent accompagner l’ouverture de passages entre univers (EP038). Le mécanisme causal exact reste inconnu.
 - Voyages entre les univers : portails, télékinésie de CHAYAH (EP054), valise dimensionnelle de SÉRAPHINE (EP048).
 - Libération d’énergie de CHAYAH à EP045 : coût réel (perte de connaissance, récupération par ZI et SÉRAPHINE ; EP045–EP046).
 - Limites : ZI ne connaît pas toutes les pensées de CHAYAH malgré le lien d’âme (EP040) ; une reine ne peut ordonner l’amour (EP022).
@@ -91,7 +91,7 @@ Triangle assumé et négocié, sans exclusivité : CHAYAH aime ZI et SÉRAPHINE 
 7. EP038–EP040 : Baie des Trois Lunes, sept lunes, porte de pierre, enveloppe noire.
 8. EP041–EP047 : arrivée d’AZRAEL, la Mère, effondrement de CHAYAH.
 9. EP048–EP059 : six jours de vacances de SÉRAPHINE et CHAYAH à AÉLYSIA ; pendant ce temps ZI à ORÉVAN et au palais.
-10. EP060–EP065 : retour, ORÉVAN attaqué, ASHKAR relu, douze jours de vacances de ZI et CHAYAH à LUNARÉTH ; FERROX, KAVEN, ELYAN, VÉRATH en mouvement.
+10. EP060 : interlude après AÉLYSIA ; attaque d’ORÉVAN et souvenir d’ASHKAR. EP061–EP068 : séjour de ZI et CHAYAH à LUNARÉTH, prévu pour douze jours, rendu au septième jour. J1 EP061, J2 EP062, J3 EP063, J4 EP064–065, J5 EP066, J6 EP067, J7 EP068. SÉRAPHINE poursuit ses activités à AÉLYSIA pendant ce séjour. FERROX, KAVEN, ELYAN et VÉRATH suivent des trajectoires parallèles ; pas de synchronisation universelle précise.
 
 ## 12. Événements historiques
 
@@ -122,4 +122,35 @@ Non écrits mais préparés par le manuscrit : la nature exacte de l’Être Uni
 
 ## Limites de cette version
 
-Relecture complète des épisodes 001–040 et 063–065 ; pour 041–062, ouvertures, fins et passages ciblés seulement. Dates, âges et chiffres non cités ci-dessus sont **non établis**. Les épisodes 066 à 100 n’existent pas : aucun contenu futur n’est présenté ici comme canon.
+Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécanismes non sourcés restent **non établis**. Les épisodes 069 à 100 n’existent pas dans le lecteur à ce stade. Le plan proposé dans `docs/chayah/roadmap-069-100.md` est non canonique et soumis à validation. Les contrôles lexicaux ne certifient pas à eux seuls la cohérence de toutes les scènes.
+
+## 16. Consolidation LORE.06–19
+
+| Sujet | Établi dans le manuscrit | Source / garde-fou |
+| --- | --- | --- |
+| Esmira | Humaine du peuple créé par CHAYAH ; épouse dans son existence humaine antérieure. Il dissimulait sa nature divine avant la seconde guerre des Titans. | EP067 ; ne pas assimiler à ZI ou SÉRAPHINE ni annoncer son retour. |
+| Guerres des Titans | Deux guerres sont évoquées ; CHAYAH n'a pas vu toutes les batailles de la première. Pendant la seconde, l'Anathème des Âmes atteint son peuple ; repousser un Titan ne met pas fin à la guerre ni à la malédiction. | EP067–068 ; aucune assimilation établie au Primordial d'ASHKAR. |
+| Retraite | Trois siècles dans une prison liée à une tentative inachevée de renoncement, après la perte d'Esmira ; voyages ensuite, rencontre avec ZI à ASHKAR. | EP067–068 ; durée des voyages inconnue. |
+| Renoncement | Devenir définitivement un monde habitable supprime la possibilité de reprendre forme physique ou divine ; manifestations spectrales réduites, noyau vulnérable, dépendance aux habitants. | EP068 ; distinct de créer un monde extérieur et de la retraite inachevée de CHAYAH. |
+| ZI | Reforge Pourpre : recompose une arme imprégnée de son essence, concentration et stabilité limitées. Couronne des Flammes Pourpres : protection temporaire coûteuse. | EP060 ; pas d'invulnérabilité ni de création d'une arme quelconque affirmée. |
+| SÉRAPHINE | Dissociation des Marées : sépare l'autorité de NÉRÉVAN des mécanismes de suspension sans détruire son essence ; Voile d'Argent : protection limitée par l'attention. | EP056 ; dépendance aux observations humaines. |
+| CHAYAH | Halo de Souveraineté, Firmament des Vivants, Lance de l'Origine, Manifestation de l'Essence divine décrits pendant la seconde guerre. | EP067 ; coût corporel distinct des réserves d'énergie (EP045–046). |
+| Gare des Cendres | Refuge où AZRAEL a travaillé avec OLYNE ; ancien signal de cloche et itinéraires contradictoires. ELYAN et AZRAEL préparent des messages aux relais. | EP057, EP065 ; survie actuelle, trajet et réponse inconnus. |
+| CORVUS | Nom apparu sur le cristal ; message préparé, aucune destination certaine. | EP043 ; identité de l'émetteur et nature du lien non établies. |
+| Factions | Compagnies de ZI, autorités autonomes d'ORÉVAN, coopération avec AÉLYSIA, empire de FERROX, Corbeaux du Quai. VÉRATH n'a pas de mandat sur les institutions locales de FERROX. | EP052, EP053, EP058, EP060, EP065 ; pas d'alliance universelle nouvelle. |
+| Présages | Chant ancien conservé, ombre de la quatrième lumière, perturbations d'AÉLYSIA et difficultés rapportées sur certaines routes. | EP038, EP047, EP059, EP065 ; leur cause commune n'est pas établie. |
+| Réincarnation | Croyances divergentes et souvenirs d'existences ; aucune loi universelle démontrée. | EP041, EP068 ; ne pas confondre âme, incarnation, essence et fragment. |
+
+### Ordre partiel des événements anciens
+
+- ZI : service du Tribunal → refus d'abandonner les condamnés → rupture et errance → rencontre à ASHKAR. Ne pas dater la fondation exacte du palais par rapport aux événements non synchronisés.
+- CHAYAH : vie auprès d'Esmira avant la seconde guerre → perte d'Esmira et retraite de trois siècles → voyages → ASHKAR. La première guerre précède la seconde ; la relation précise de VARDEN et du Saule Bleu avec l'ensemble de ces événements n'est pas datée.
+- AZRAEL : disparition selon ZI → existence au royaume des âmes silencieuses et refuge de la Gare des Cendres → réapparition (EP042) ; la Mère affirme avoir libéré les anciennes incarnations (EP044). Ne pas déduire une date absolue de libération ou une identité commune des fragments.
+
+### Points à vérifier lors de la révision éditoriale
+
+- Vérifier les insertions rétrospectives LORE.06–19 pour les répétitions thématiques et les transitions, au-delà des doublons textuels exacts.
+- Confirmer l'ordre relatif des souvenirs d'IRAM, d'Esmira, de VARDEN et du Saule Bleu ; aucun calendrier global imposé.
+- Vérifier la distinction entre faits de narration, affirmations des personnages et croyances ; aucune proclamation de la Mère ou de VÉRATH ne suffit à démontrer une loi cosmologique.
+- Maintenir les secrets ouverts listés à la section 14 et les soumettre à l'auteur avant toute révélation irréversible.
+
