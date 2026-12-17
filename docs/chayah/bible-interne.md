@@ -122,7 +122,7 @@ Non écrits mais préparés par le manuscrit : la nature exacte de l’Être Uni
 
 ## Limites de cette version
 
-Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécanismes non sourcés restent **non établis**. Les épisodes 075 à 100 n’existent pas dans le lecteur à ce stade. Le plan proposé dans `docs/chayah/roadmap-069-100.md` est non canonique et soumis à validation. Les contrôles lexicaux ne certifient pas à eux seuls la cohérence de toutes les scènes.
+Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécanismes non sourcés restent **non établis**. Les épisodes 076 à 100 n’existent pas dans le lecteur à ce stade. Le plan proposé dans `docs/chayah/roadmap-069-100.md` est non canonique et soumis à validation. Les contrôles lexicaux ne certifient pas à eux seuls la cohérence de toutes les scènes.
 
 ## 16. Consolidation LORE.06–19
 
@@ -168,3 +168,10 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 
 - Corpus : 74 épisodes, 120 064 mots dont 119 908 hors prologue ; les chiffres de la version ARC.10 ci-dessus sont historiques.
 - EP074 : retour effectif après la douzième nuit ; ZI, CHAYAH et SÉRAPHINE se retrouvent au palais et échangent les présents préparés. MIREL présente les deux versions du chant ancien, sans origine commune démontrée ; AZRAEL et ELYAN n'ont reçu aucune réponse concernant la Gare des Cendres. La lettre à OLYNE reste en attente.
+
+## Mise à jour EP075
+
+- Corpus : 75 épisodes, 121 857 mots dont 121 701 hors prologue.
+- DARIEL, transporteur rencontré à ORÉVAN (EP075), indique une ville où chercher un ancien atelier de signalisation. Il n'a vu ni la grande verrière ni la cloche de la Gare des Cendres ; son témoignage ne localise pas le refuge.
+- AZRAEL et ELYAN préparent leur départ vers cette ville ; LYSANDRE propose de les accompagner jusqu'au premier passage. OLYNE et la destination finale demeurent inconnues. Lettre personnelle conservée.
+- ZI demande une vérification des cartes avec les communautés concernées et réserve à AZRAEL la décision de diffuser ses souvenirs. Aucun lien cosmologique démontré entre les perturbations.

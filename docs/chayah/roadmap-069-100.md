@@ -1,4 +1,4 @@
-# CHAYAH — feuille de route 075–100 (proposition non canonique ; historique 069–074)
+# CHAYAH — feuille de route 076–100 (proposition non canonique ; historique 069–075)
 
 ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail interne, distinct du texte public. Les titres, actions futures et regroupements ci-dessous sont des propositions éditoriales, non des événements écrits ou validés. Aucun épisode futur n'est ajouté au lecteur par ce lot.
 
@@ -6,7 +6,7 @@ ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail
 
 EP073 : douzième jour à LUNARÉTH achevé. Le passage vers le Palais des Sept Lunes est annoncé pour le lendemain ; le retour lui-même n'est pas encore raconté. Les lignes 069–073 ci-dessous sont conservées comme historique de planification, non comme source canonique. SÉRAPHINE est à AÉLYSIA. AZRAEL et ELYAN préparent des messages ; KAVEN enquête sur les acquisitions proches du dispensaire ; FERROX et VÉRATH sont alliés sans intérêts identiques. Les mystères de CORVUS, de la quatrième lumière et des fragments restent ouverts.
 
-## Trajectoire proposée (074–100) et historique (069–073)
+## Trajectoire proposée (076–100) et historique (069–075)
 
 | Épisode | Titre de travail | Objectif éditorial proposé |
 | --- | --- | --- |
@@ -49,12 +49,12 @@ Objectif existant : 600 000 mots hors prologue, 100 épisodes, moyenne de 6 000 
 
 | Périmètre | Actuel | Cible indicative | Reste |
 | --- | ---: | ---: | ---: |
-| Épisodes 001–073 | 118 051 | 438 000 | 319 949 |
-| Épisodes 074–100 | 0 | 162 000 | 162 000 |
-| Total épisodes | 118 051 | 600 000 | 481 949 |
+| Épisodes 001–075 | 121 701 | 450 000 | 328 299 |
+| Épisodes 076–100 | 0 | 150 000 | 150 000 |
+| Total épisodes | 121 701 | 600 000 | 478 299 |
 | Prologue | 156 | 5 000 | 4 844 |
 
-D'après le rapport lexical de référence : 0 synopsis, 0 brouillon, 73 développés (seuils automatiques, pas certification littéraire). Priorité : profondeur des épisodes courts des arcs 1–4, puis équilibrage des autres arcs. Alterner écriture de la suite et consolidation ; éviter d'augmenter le volume au prix de répétitions.
+D'après le rapport lexical de référence : 0 synopsis, 0 brouillon, 75 développés (seuils automatiques, pas certification littéraire). Priorité : profondeur des épisodes courts des arcs 1–4, puis équilibrage des autres arcs. Alterner écriture de la suite et consolidation ; éviter d'augmenter le volume au prix de répétitions.
 
 ## Conditions avant publication
 
@@ -69,3 +69,9 @@ D'après le rapport lexical de référence : 0 synopsis, 0 brouillon, 73 dévelo
 EP074 est écrit : retour au palais, retrouvailles, dossiers du chant et des routes ; aucune nouvelle destination pour AZRAEL. Reprise proposée à EP075, sans décision sur les mystères. Le tableau précédent conserve l'historique de planification.
 
 Budget actualisé : 119 908 / 600 000 mots hors prologue, 74 épisodes écrits, 26 non écrits, 480 092 mots restant hors prologue.
+
+## Actualisation EP075
+
+EP075 est écrit : témoignage partiel de DARIEL, préparation du voyage d'AZRAEL et ELYAN, contrôle des cartes du royaume. Aucun retour à la Gare des Cendres n'a encore lieu. Reprise à EP076 ; les propositions antérieures sont conservées comme historique.
+
+Budget actuel : 121 701 / 600 000 mots hors prologue ; 75 épisodes écrits, 25 à écrire ; 478 299 mots restants.
