@@ -75,3 +75,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP085
 
 85 épisodes ; 139 068 mots hors prologue (139 224 au total). Nouveau registre à consulter ; OLYNE non retrouvée, lettre conservée. Échange volontaire d'avis, aucun commandement commun. Causes des interruptions non établies. Arc 9 : 8 672 mots. 15 épisodes non écrits.
+
+## EP086
+
+86 épisodes ; 140 655 mots hors prologue (140 811 au total). Nouvelle manifestation du cristal, émetteur non identifié ; aucune assimilation automatique à la Mère, aucun lien démontré avec CORVUS ou les textes de FERROX. AZRAEL et ELYAN en route par voie terrestre ; OLYNE non retrouvée. Arc 9 : 10 259 mots. 14 épisodes non écrits.

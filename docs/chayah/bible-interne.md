@@ -251,3 +251,11 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - Le porteur rapporte l'existence d'un registre mentionnant l'ancien atelier de signalisation, conservé dans un établissement accessible par voie terrestre. Le trajet reste à vérifier ; le propriétaire actuel de l'atelier et la destination de la Gare des Cendres demeurent inconnus. La lettre à OLYNE reste dans la sacoche d'AZRAEL.
 - ORÉVAN expérimente l'échange volontaire d'avis publics entre relais ; le palais archive les révisions et organise un secours sur son propre territoire. Aucun mandat de secours supranational ni traité nouveau. Les données privées restent soumises à l'accord des personnes concernées.
 - Aucun lien causal établi entre les interruptions, les phénomènes d'AÉLYSIA et les autres mystères.
+
+## Mise à jour EP086
+
+- Corpus : 86 épisodes, 140 811 mots dont 140 655 hors prologue.
+- Au relais des collines, le cristal d'AZRAEL transmet deux phrases sur les chemins perdus et les noms des absents. ELYAN est témoin ; ses notes ne concordent que partiellement avec celles d'AZRAEL. Aucun nouveau nom ni destination ; identité de la voix inconnue.
+- MIREL distingue les dossiers du cristal, de CORVUS et des déclarations de la Mère. Le dépôt commercial des anciens registres de l'auberge est indiqué, mais le registre original reste à identifier. ZI et SÉRAPHINE ne concluent pas que la nouvelle voix appartient à la Mère.
+- À FERROX, un texte ancien traduit de trois manières évoque des paroles, témoignages ou souvenirs conservés. Aucun lien établi avec le cristal ; VÉRATH et le conquérant ne connaissent pas la nouvelle manifestation.
+- AZRAEL et ELYAN quittent le relais des collines par voie terrestre vers l'établissement indiqué à EP085. La lettre à OLYNE reste en possession d'AZRAEL. Aucun lien causal établi avec les interruptions de passage.
