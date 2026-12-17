@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 137357,
+  "episodeWords": 139068,
   "prologueWords": 156,
-  "totalWords": 137513,
-  "episodesWritten": 84,
-  "progressVsEpisodeTarget": 22.89,
+  "totalWords": 139224,
+  "episodesWritten": 85,
+  "progressVsEpisodeTarget": 23.18,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 597.9,
+  "readingMinutes": 605.3,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 84
+   "développé": 85
   },
   "branchWords": 0
  },
@@ -109,10 +109,10 @@
    "arc": 9,
    "from": 81,
    "to": 90,
-   "episodes": 4,
-   "words": 6961,
+   "episodes": 5,
+   "words": 8672,
    "targetWords": 60000,
-   "readingMinutes": 30.3
+   "readingMinutes": 37.7
   }
  ],
  "episodes": [
@@ -870,6 +870,15 @@
    "titleWords": 4,
    "paragraphs": 134,
    "readingMinutes": 7.7,
+   "autoState": "développé"
+  },
+  {
+   "number": 85,
+   "title": "Les routes interrompues",
+   "words": 1711,
+   "titleWords": 3,
+   "paragraphs": 123,
+   "readingMinutes": 7.4,
    "autoState": "développé"
   }
  ],

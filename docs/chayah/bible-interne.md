@@ -243,3 +243,11 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - Le Souverain suspend le prélèvement exceptionnel, réaffecte une partie des ressources de l'expédition aux services urgents de KELD et reporte le départ. Contributions ordinaires et domination impériale maintenues. Le marché rouvre ; une délégation provinciale pourra être reçue, mais n'est pas encore constituée.
 - VÉRATH conteste le report et conserve ses renseignements supplémentaires. Alliance EP065 toujours en vigueur ; aucun passage inédit confirmé ni secret cosmologique résolu.
 - Nouveau souvenir du conquérant avant sa première couronne : une clef offerte par un habitant de la cité qu'il protégeait ; aucun nom ni responsabilité individuelle établis dans la trahison ultérieure.
+
+## Mise à jour EP085
+
+- Corpus : 85 épisodes, 139 224 mots dont 139 068 hors prologue.
+- Au relais des collines, une autre interruption retarde le ravitaillement ; AZRAEL et ELYAN aident à obtenir des provisions auprès d'une exploitation locale. Les voyageurs non confirmés à destination ne sont pas déclarés disparus.
+- Le porteur rapporte l'existence d'un registre mentionnant l'ancien atelier de signalisation, conservé dans un établissement accessible par voie terrestre. Le trajet reste à vérifier ; le propriétaire actuel de l'atelier et la destination de la Gare des Cendres demeurent inconnus. La lettre à OLYNE reste dans la sacoche d'AZRAEL.
+- ORÉVAN expérimente l'échange volontaire d'avis publics entre relais ; le palais archive les révisions et organise un secours sur son propre territoire. Aucun mandat de secours supranational ni traité nouveau. Les données privées restent soumises à l'accord des personnes concernées.
+- Aucun lien causal établi entre les interruptions, les phénomènes d'AÉLYSIA et les autres mystères.
