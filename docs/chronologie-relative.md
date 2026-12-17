@@ -37,7 +37,12 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 | LUNARÉTH 5 | 66 | Activités indépendantes de SÉRAPHINE |
 | LUNARÉTH 6 | 67 | Souvenirs d'Esmira ; sixième nuit |
 | LUNARÉTH 7 | 68 | Matin seulement ; séjour non terminé |
-| LUNARÉTH 8–12 | Non écrits | Aucun événement futur fixé ici |
+| LUNARÉTH 8 | 69 | Jardin ; quatre journées complètes restent |
+| LUNARÉTH 9 | 70 | Trois journées complètes restent ; relais en parallèle |
+| LUNARÉTH 10 | 71 | Deux journées complètes restent |
+| LUNARÉTH 11 | 72 | Dernière journée annoncée |
+| LUNARÉTH 12 | 73 | Douzième journée et dernière nuit ; retour annoncé au matin suivant |
+| Retour après douze jours | 074 (non écrit) | Le passage est annoncé, pas encore franchi dans le texte |
 
 ## Règles de continuité
 

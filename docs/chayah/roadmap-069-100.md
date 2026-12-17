@@ -1,12 +1,12 @@
-# CHAYAH — feuille de route 069–100 (proposition non canonique)
+# CHAYAH — feuille de route 074–100 (proposition non canonique ; historique 069–073)
 
-LORE.20 — 16 décembre 2026. Document de travail interne, distinct du texte public. Les titres, actions futures et regroupements ci-dessous sont des propositions éditoriales, non des événements écrits ou validés. Aucun épisode futur n'est ajouté au lecteur par ce lot.
+ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail interne, distinct du texte public. Les titres, actions futures et regroupements ci-dessous sont des propositions éditoriales, non des événements écrits ou validés. Aucun épisode futur n'est ajouté au lecteur par ce lot.
 
 ## Point de reprise
 
-EP068 : septième jour à LUNARÉTH. Le séjour de douze jours n'est pas terminé ; le retour a lieu après le douzième jour complet. SÉRAPHINE est à AÉLYSIA. AZRAEL et ELYAN préparent des messages ; KAVEN enquête sur les acquisitions proches du dispensaire ; FERROX et VÉRATH sont alliés sans intérêts identiques. Les mystères de CORVUS, de la quatrième lumière et des fragments restent ouverts.
+EP073 : douzième jour à LUNARÉTH achevé. Le passage vers le Palais des Sept Lunes est annoncé pour le lendemain ; le retour lui-même n'est pas encore raconté. Les lignes 069–073 ci-dessous sont conservées comme historique de planification, non comme source canonique. SÉRAPHINE est à AÉLYSIA. AZRAEL et ELYAN préparent des messages ; KAVEN enquête sur les acquisitions proches du dispensaire ; FERROX et VÉRATH sont alliés sans intérêts identiques. Les mystères de CORVUS, de la quatrième lumière et des fragments restent ouverts.
 
-## Trajectoire proposée
+## Trajectoire proposée (074–100) et historique (069–073)
 
 | Épisode | Titre de travail | Objectif éditorial proposé |
 | --- | --- | --- |
@@ -49,12 +49,12 @@ Objectif existant : 600 000 mots hors prologue, 100 épisodes, moyenne de 6 000 
 
 | Périmètre | Actuel | Cible indicative | Reste |
 | --- | ---: | ---: | ---: |
-| Épisodes 001–068 | 80 207 | 408 000 | 327 793 |
-| Épisodes 069–100 | 0 | 192 000 | 192 000 |
-| Total épisodes | 80 207 | 600 000 | 519 793 |
+| Épisodes 001–073 | 118 051 | 438 000 | 319 949 |
+| Épisodes 074–100 | 0 | 162 000 | 162 000 |
+| Total épisodes | 118 051 | 600 000 | 481 949 |
 | Prologue | 156 | 5 000 | 4 844 |
 
-D'après le rapport lexical de référence : 9 synopsis, 28 brouillons, 31 développés (seuils automatiques, pas certification littéraire). Priorité de révision : synopsis, épisodes courts des arcs 1–4, puis équilibrage des autres arcs. Alterner écriture de la suite et consolidation ; éviter d'augmenter le volume au prix de répétitions.
+D'après le rapport lexical de référence : 0 synopsis, 0 brouillon, 73 développés (seuils automatiques, pas certification littéraire). Priorité : profondeur des épisodes courts des arcs 1–4, puis équilibrage des autres arcs. Alterner écriture de la suite et consolidation ; éviter d'augmenter le volume au prix de répétitions.
 
 ## Conditions avant publication
 

@@ -21,3 +21,9 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 - EP061–068 : jours 1 à 7 de LUNARÉTH ; terminer les jours 8 à 12 avant le retour, sans confondre avec les six jours d'AÉLYSIA.
 - Les 32 épisodes à venir ne sont pas présents dans le lecteur ; ne pas les comptabiliser comme écrits. Aucun moteur de choix ajouté.
 - Préserver les événements établis et réserver les identités des fragments, la nature de la Mère et les règles de réunion à une décision d'auteur.
+
+## Mise à jour ARC.10 — 17 décembre 2026
+
+- Corpus actuel : 73 épisodes, 118 051 mots hors prologue (118 207 avec prologue). Les chiffres LORE.20 ci-dessus sont historiques.
+- LUNARÉTH J8–J12 : EP069–073 écrits ; retour annoncé après la dernière nuit, non encore raconté. 27 épisodes restent non écrits.
+- Voir `docs/chayah/arc10-audit.md` pour la portée de l'audit et les réserves ; pas de certification littéraire globale.
