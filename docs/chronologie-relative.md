@@ -90,3 +90,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## La mémoire des Titans (EP083)
 
 - Après la consultation EP081 et les événements EP082, LYSANDRE reçoit la copie de lettres d'un refuge indéterminé. CHAYAH évoque un sauvetage durant la première guerre, sans préciser sa position relative au souvenir EP068. Cette guerre précède la vie auprès d'Esmira et la seconde guerre (EP067). Le cahier ne permet pas de dater les lettres ni d'identifier le refuge.
+
+## Le prix d'une couronne (EP084)
+
+- Après les rectifications de registres EP078 et les événements EP082, le rassemblement de KELD entraîne la fermeture du marché. MAËRA enquête ; le souverain suspend le prélèvement exceptionnel et reporte l'expédition, puis le marché rouvre. Certaines détentions et les demandes de représentation restent en suspens. Souvenir de la clef : avant la première couronne, puis trahison déjà évoquée EP058. Aucune synchronisation absolue avec le palais.
