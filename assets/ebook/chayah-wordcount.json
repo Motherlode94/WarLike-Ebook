@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 116634,
+  "episodeWords": 118041,
   "prologueWords": 156,
-  "totalWords": 116790,
+  "totalWords": 118197,
   "episodesWritten": 73,
-  "progressVsEpisodeTarget": 19.44,
+  "progressVsEpisodeTarget": 19.67,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 507.8,
+  "readingMinutes": 513.9,
   "autoStates": {
    "synopsis": 0,
-   "brouillon": 3,
-   "développé": 70
+   "brouillon": 0,
+   "développé": 73
   },
   "branchWords": 0
  },
@@ -38,36 +38,36 @@
    "from": 1,
    "to": 10,
    "episodes": 10,
-   "words": 10442,
+   "words": 10801,
    "targetWords": 60000,
-   "readingMinutes": 45.4
+   "readingMinutes": 47
   },
   {
    "arc": 2,
    "from": 11,
    "to": 20,
    "episodes": 10,
-   "words": 10215,
+   "words": 10564,
    "targetWords": 60000,
-   "readingMinutes": 44.4
+   "readingMinutes": 45.9
   },
   {
    "arc": 3,
    "from": 21,
    "to": 30,
    "episodes": 10,
-   "words": 9985,
+   "words": 10347,
    "targetWords": 60000,
-   "readingMinutes": 43.4
+   "readingMinutes": 45
   },
   {
    "arc": 4,
    "from": 31,
    "to": 40,
    "episodes": 10,
-   "words": 11848,
+   "words": 12185,
    "targetWords": 60000,
-   "readingMinutes": 51.5
+   "readingMinutes": 53
   },
   {
    "arc": 5,
@@ -110,11 +110,11 @@
   {
    "number": 1,
    "title": "À tes risques et périls",
-   "words": 674,
+   "words": 1033,
    "titleWords": 5,
-   "paragraphs": 46,
-   "readingMinutes": 2.9,
-   "autoState": "brouillon"
+   "paragraphs": 55,
+   "readingMinutes": 4.5,
+   "autoState": "développé"
   },
   {
    "number": 2,
@@ -200,10 +200,10 @@
   {
    "number": 11,
    "title": "Les lettres sans réponse",
-   "words": 757,
+   "words": 1106,
    "titleWords": 4,
-   "paragraphs": 37,
-   "readingMinutes": 3.3,
+   "paragraphs": 49,
+   "readingMinutes": 4.8,
    "autoState": "développé"
   },
   {
@@ -335,11 +335,11 @@
   {
    "number": 26,
    "title": "Le Yihoud",
-   "words": 643,
+   "words": 1005,
    "titleWords": 2,
-   "paragraphs": 41,
-   "readingMinutes": 2.8,
-   "autoState": "brouillon"
+   "paragraphs": 57,
+   "readingMinutes": 4.4,
+   "autoState": "développé"
   },
   {
    "number": 27,
@@ -380,11 +380,11 @@
   {
    "number": 31,
    "title": "L’invitation de la reine",
-   "words": 653,
+   "words": 990,
    "titleWords": 4,
-   "paragraphs": 37,
-   "readingMinutes": 2.8,
-   "autoState": "brouillon"
+   "paragraphs": 56,
+   "readingMinutes": 4.3,
+   "autoState": "développé"
   },
   {
    "number": 32,
