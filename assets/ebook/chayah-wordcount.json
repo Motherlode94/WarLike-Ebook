@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 133862,
+  "episodeWords": 135590,
   "prologueWords": 156,
-  "totalWords": 134018,
-  "episodesWritten": 82,
-  "progressVsEpisodeTarget": 22.31,
+  "totalWords": 135746,
+  "episodesWritten": 83,
+  "progressVsEpisodeTarget": 22.6,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 582.7,
+  "readingMinutes": 590.2,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 82
+   "développé": 83
   },
   "branchWords": 0
  },
@@ -109,10 +109,10 @@
    "arc": 9,
    "from": 81,
    "to": 90,
-   "episodes": 2,
-   "words": 3466,
+   "episodes": 3,
+   "words": 5194,
    "targetWords": 60000,
-   "readingMinutes": 15.1
+   "readingMinutes": 22.6
   }
  ],
  "episodes": [
@@ -852,6 +852,15 @@
    "titleWords": 3,
    "paragraphs": 120,
    "readingMinutes": 7.2,
+   "autoState": "développé"
+  },
+  {
+   "number": 83,
+   "title": "La mémoire des Titans",
+   "words": 1728,
+   "titleWords": 4,
+   "paragraphs": 135,
+   "readingMinutes": 7.5,
    "autoState": "développé"
   }
  ],

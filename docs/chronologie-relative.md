@@ -86,3 +86,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## Les serments brisés (EP082)
 
 - Après la première séance EP081, LYSANDRE rapporte les documents à ORÉVAN et fait corriger un formulaire de recrutement ; NAHÉRA et MIREL examinent les anciens engagements. Le souvenir de NAHÉRA concerne les années d'errance après la rupture avec le Tribunal. En parallèle, VÉRATH présente un jugement ancien à FERROX et MAËRA obtient un réexamen à KELD. Aucune synchronisation globale nouvelle.
+
+## La mémoire des Titans (EP083)
+
+- Après la consultation EP081 et les événements EP082, LYSANDRE reçoit la copie de lettres d'un refuge indéterminé. CHAYAH évoque un sauvetage durant la première guerre, sans préciser sa position relative au souvenir EP068. Cette guerre précède la vie auprès d'Esmira et la seconde guerre (EP067). Le cahier ne permet pas de dater les lettres ni d'identifier le refuge.
