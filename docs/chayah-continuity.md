@@ -55,3 +55,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP080
 
 80 épisodes ; 130 396 mots hors prologue (130 552 au total). Arc 8 : dix épisodes, 18 791 mots sur 60 000 ; clôture narrative seulement. AZRAEL et ELYAN au relais opposé ; OLYNE non retrouvée. Projet de consultation des mondes, pas encore de conseil constitué. 20 épisodes non écrits.
+
+## EP081
+
+81 épisodes ; 132 197 mots hors prologue (132 353 au total). Première séance du Conseil des mondes : consultation et propositions, aucun traité ni commandement commun. Arc 9 : 1 801 / 60 000 mots. 19 épisodes non écrits.

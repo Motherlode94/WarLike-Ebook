@@ -78,3 +78,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## Le seuil des voyageurs (EP080)
 
 - Après les préparatifs EP075 et la réponse EP079, AZRAEL et ELYAN partent avec LYSANDRE, attendent la réouverture limitée du premier passage, traversent et déposent une demande au relais opposé. LYSANDRE rentre à ORÉVAN. En parallèle, le palais prépare des invitations à une consultation ; aucune synchronisation absolue des fils.
+
+## Conseil des mondes (EP081)
+
+- Après la préparation des invitations EP080, les communautés consultées d'ORÉVAN et d'AÉLYSIA choisissent leurs représentants ; première séance au palais, suivie d'un retour vers les mandants. Aucune ratification nouvelle. Les fils AZRAEL/ELYAN restent au relais opposé sans synchronisation absolue.

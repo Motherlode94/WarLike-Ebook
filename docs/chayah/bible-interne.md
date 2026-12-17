@@ -212,3 +212,10 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - Ils déposent une demande au sujet de l'ancien atelier de signalisation, sans obtenir de destination certaine. La lettre à OLYNE reste en possession d'AZRAEL. Le sort de la Gare des Cendres demeure inconnu.
 - Au palais, CHAYAH recueille les difficultés des voyageurs. ZI, SÉRAPHINE, NAHÉRA et MIREL proposent des invitations aux représentants de territoires déjà connus, dans le respect de leur autonomie. Aucun conseil constitué ni traité adopté à ce stade.
 - Aucun lien causal établi entre les difficultés de passage, les relevés d'AÉLYSIA, l'ombre de la Baie, CORVUS ou les fragments.
+
+## Mise à jour EP081
+
+- Corpus : 81 épisodes, 132 353 mots dont 132 197 hors prologue.
+- Première séance dite Conseil des mondes : Palais des Sept Lunes, délégation mandatée d'ORÉVAN (LYSANDRE et deux habitants), SÉRAPHINE, ÉLINA et une représentante des communautés consultées d'AÉLYSIA ; témoignages de voyageurs. Aucun mandat universel.
+- Propositions provisoires : échange volontaire des renseignements publics sur les passages, provenance et incertitudes consignées ; financement et modalités des secours non décidés. Les frontières restent sous l'autorité compétente ; aucun traité ni alliance militaire nouvelle.
+- Les représentants doivent consulter leurs mandants avant tout engagement supplémentaire. Les dossiers CORVUS et signatures spirituelles ne sont pas distribués. Aucun lien causal établi entre les perturbations.
