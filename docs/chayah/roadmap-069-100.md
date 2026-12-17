@@ -1,4 +1,4 @@
-# CHAYAH — feuille de route 080–100 (proposition non canonique ; historique 069–079)
+# CHAYAH — feuille de route 081–100 (proposition non canonique ; historique 069–080)
 
 ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail interne, distinct du texte public. Les titres, actions futures et regroupements ci-dessous sont des propositions éditoriales, non des événements écrits ou validés. Aucun épisode futur n'est ajouté au lecteur par ce lot.
 
@@ -6,7 +6,7 @@ ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail
 
 EP073 : douzième jour à LUNARÉTH achevé. Le passage vers le Palais des Sept Lunes est annoncé pour le lendemain ; le retour lui-même n'est pas encore raconté. Les lignes 069–073 ci-dessous sont conservées comme historique de planification, non comme source canonique. SÉRAPHINE est à AÉLYSIA. AZRAEL et ELYAN préparent des messages ; KAVEN enquête sur les acquisitions proches du dispensaire ; FERROX et VÉRATH sont alliés sans intérêts identiques. Les mystères de CORVUS, de la quatrième lumière et des fragments restent ouverts.
 
-## Trajectoire proposée (080–100) et historique (069–079)
+## Trajectoire proposée (081–100) et historique (069–080)
 
 | Épisode | Titre de travail | Objectif éditorial proposé |
 | --- | --- | --- |
@@ -49,9 +49,9 @@ Objectif existant : 600 000 mots hors prologue, 100 épisodes, moyenne de 6 000 
 
 | Périmètre | Actuel | Cible indicative | Reste |
 | --- | ---: | ---: | ---: |
-| Épisodes 001–079 | 128 644 | 474 000 | 345 356 |
-| Épisodes 080–100 | 0 | 126 000 | 126 000 |
-| Total épisodes | 128 644 | 600 000 | 471 356 |
+| Épisodes 001–080 | 130 396 | 480 000 | 349 604 |
+| Épisodes 081–100 | 0 | 120 000 | 120 000 |
+| Total épisodes | 130 396 | 600 000 | 469 604 |
 | Prologue | 156 | 5 000 | 4 844 |
 
 D'après le rapport lexical de référence : 0 synopsis, 0 brouillon, 75 développés (seuils automatiques, pas certification littéraire). Priorité : profondeur des épisodes courts des arcs 1–4, puis équilibrage des autres arcs. Alterner écriture de la suite et consolidation ; éviter d'augmenter le volume au prix de répétitions.
@@ -99,3 +99,11 @@ Budget actuel : 126 896 / 600 000 mots hors prologue ; 78 épisodes écrits, 22 
 EP079 est écrit : nouveau bordereau de relais portant CORVUS, enquête de NAHÉRA, MIREL et SELKA, réponse d'AZRAEL avant son départ. L'identité de CORVUS et la destination du message restent inconnues. Reprise à EP080, Le seuil des voyageurs.
 
 Budget actuel : 128 644 / 600 000 mots hors prologue ; 79 épisodes écrits, 21 à écrire ; 471 356 mots restants.
+
+## Actualisation EP080 — clôture narrative de l'arc 8
+
+EP080 est écrit : AZRAEL et ELYAN franchissent le premier passage après sa réouverture limitée, poursuivent leur recherche depuis le relais opposé ; le palais prépare une consultation des territoires. Aucun mystère majeur résolu. Reprise à EP081, Le conseil des mondes.
+
+Arc 8 : dix épisodes écrits, 18 791 / 60 000 mots, soit 31,32 %. La clôture narrative ne vaut pas certification de volume ni validation éditoriale.
+
+Budget actuel : 130 396 / 600 000 mots hors prologue ; 80 épisodes écrits, 20 à écrire ; 469 604 mots restants. La cible de volume suppose également un renforcement important des épisodes existants.
