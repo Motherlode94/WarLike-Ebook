@@ -228,3 +228,10 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - VÉRATH présente un ancien jugement à FERROX ; le conquérant ne reconnaît pas la juridiction du Tribunal et ne modifie pas l'alliance EP065. Aucun effet surnaturel des serments démontré.
 - MAËRA obtient le réexamen du dossier d'un transporteur de KELD ; son autorisation est rétablie aux conditions ordinaires. Aucun changement de statut provincial.
 - ZI réaffirme le caractère choisi de son union spirituelle avec CHAYAH, sans serment terrestre.
+
+## Mise à jour EP083
+
+- Corpus : 83 épisodes, 135 746 mots dont 135 590 hors prologue.
+- À ORÉVAN, une femme confie à LYSANDRE des reproductions de lettres assemblées par son père relieur. Les originaux et la provenance exacte restent inconnus. Le mot Titans apparaît dans une traduction partielle.
+- CHAYAH se souvient d'un effondrement dans le refuge des sources chaudes durant la première guerre : il protège une salle le temps de son évacuation, puis aide à remettre des lampes près des passages. L'auteur de la manifestation de force n'est pas identifié. L'ordre précis de cet épisode et du souvenir EP068 n'est pas établi.
+- Aucun lien démontré entre le cahier et ce refuge précis. CHAYAH autorise uniquement une observation générale à transmettre aux archivistes. Le monde-prison reste une confidence à ZI ; aucune intervention sur l'Anathème des Âmes, aucune résurrection ni assimilation des Titans au Primordial d'ASHKAR.
