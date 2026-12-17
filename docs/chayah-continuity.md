@@ -59,3 +59,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP081
 
 81 épisodes ; 132 197 mots hors prologue (132 353 au total). Première séance du Conseil des mondes : consultation et propositions, aucun traité ni commandement commun. Arc 9 : 1 801 / 60 000 mots. 19 épisodes non écrits.
+
+## EP082
+
+82 épisodes ; 133 862 mots hors prologue (134 018 au total). Les engagements historiques sont distingués des obligations actuelles. Alliance FERROX–VÉRATH inchangée, union spirituelle de ZI et CHAYAH réaffirmée, aucun mécanisme cosmologique révélé. Arc 9 : 3 466 mots. 18 épisodes non écrits.

@@ -219,3 +219,12 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - Première séance dite Conseil des mondes : Palais des Sept Lunes, délégation mandatée d'ORÉVAN (LYSANDRE et deux habitants), SÉRAPHINE, ÉLINA et une représentante des communautés consultées d'AÉLYSIA ; témoignages de voyageurs. Aucun mandat universel.
 - Propositions provisoires : échange volontaire des renseignements publics sur les passages, provenance et incertitudes consignées ; financement et modalités des secours non décidés. Les frontières restent sous l'autorité compétente ; aucun traité ni alliance militaire nouvelle.
 - Les représentants doivent consulter leurs mandants avant tout engagement supplémentaire. Les dossiers CORVUS et signatures spirituelles ne sont pas distribués. Aucun lien causal établi entre les perturbations.
+
+## Mise à jour EP082
+
+- Corpus : 82 épisodes, 134 018 mots dont 133 862 hors prologue.
+- À ORÉVAN, LYSANDRE fait retirer du formulaire de recrutement la mention du service familial ; la candidature du fils d'un ancien soldat reste indépendante de l'engagement de son père.
+- NAHÉRA retrouve le souvenir d'un compagnon ayant quitté la troupe après la rupture avec le Tribunal ; son destin demeure inconnu. ZI demande la distinction entre archives historiques et obligations effectivement applicables, sans effacement de documents.
+- VÉRATH présente un ancien jugement à FERROX ; le conquérant ne reconnaît pas la juridiction du Tribunal et ne modifie pas l'alliance EP065. Aucun effet surnaturel des serments démontré.
+- MAËRA obtient le réexamen du dossier d'un transporteur de KELD ; son autorisation est rétablie aux conditions ordinaires. Aucun changement de statut provincial.
+- ZI réaffirme le caractère choisi de son union spirituelle avec CHAYAH, sans serment terrestre.

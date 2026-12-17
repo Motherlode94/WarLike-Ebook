@@ -1,4 +1,4 @@
-# CHAYAH — feuille de route 082–100 (proposition non canonique ; historique 069–081)
+# CHAYAH — feuille de route 083–100 (proposition non canonique ; historique 069–082)
 
 ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail interne, distinct du texte public. Les titres, actions futures et regroupements ci-dessous sont des propositions éditoriales, non des événements écrits ou validés. Aucun épisode futur n'est ajouté au lecteur par ce lot.
 
@@ -6,7 +6,7 @@ ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail
 
 EP073 : douzième jour à LUNARÉTH achevé. Le passage vers le Palais des Sept Lunes est annoncé pour le lendemain ; le retour lui-même n'est pas encore raconté. Les lignes 069–073 ci-dessous sont conservées comme historique de planification, non comme source canonique. SÉRAPHINE est à AÉLYSIA. AZRAEL et ELYAN préparent des messages ; KAVEN enquête sur les acquisitions proches du dispensaire ; FERROX et VÉRATH sont alliés sans intérêts identiques. Les mystères de CORVUS, de la quatrième lumière et des fragments restent ouverts.
 
-## Trajectoire proposée (082–100) et historique (069–081)
+## Trajectoire proposée (083–100) et historique (069–082)
 
 | Épisode | Titre de travail | Objectif éditorial proposé |
 | --- | --- | --- |
@@ -49,9 +49,9 @@ Objectif existant : 600 000 mots hors prologue, 100 épisodes, moyenne de 6 000 
 
 | Périmètre | Actuel | Cible indicative | Reste |
 | --- | ---: | ---: | ---: |
-| Épisodes 001–081 | 132 197 | 486 000 | 353 803 |
-| Épisodes 082–100 | 0 | 114 000 | 114 000 |
-| Total épisodes | 132 197 | 600 000 | 467 803 |
+| Épisodes 001–082 | 133 862 | 492 000 | 358 138 |
+| Épisodes 083–100 | 0 | 108 000 | 108 000 |
+| Total épisodes | 133 862 | 600 000 | 466 138 |
 | Prologue | 156 | 5 000 | 4 844 |
 
 D'après le rapport lexical de référence : 0 synopsis, 0 brouillon, 75 développés (seuils automatiques, pas certification littéraire). Priorité : profondeur des épisodes courts des arcs 1–4, puis équilibrage des autres arcs. Alterner écriture de la suite et consolidation ; éviter d'augmenter le volume au prix de répétitions.
@@ -113,3 +113,9 @@ Budget actuel : 130 396 / 600 000 mots hors prologue ; 80 épisodes écrits, 20 
 EP081 est écrit : première séance du Conseil des mondes, mandats limités et propositions de coopération, sans engagement supranational. Reprise à EP082, Les serments brisés.
 
 Budget actuel : 132 197 / 600 000 mots hors prologue ; 81 épisodes écrits, 19 à écrire ; 467 803 mots restants. Renforcement des épisodes existants toujours nécessaire.
+
+## Actualisation EP082
+
+EP082 est écrit : conséquences des anciens engagements à ORÉVAN, au palais et à KELD ; désaccord de VÉRATH et FERROX sur l'autorité du Tribunal. Aucun serment cosmologique ni passé réécrit. Reprise à EP083, La mémoire des Titans.
+
+Budget actuel : 133 862 / 600 000 mots hors prologue ; 82 épisodes écrits, 18 à écrire ; 466 138 mots restants.

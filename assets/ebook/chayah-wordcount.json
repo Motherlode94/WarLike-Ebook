@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 132197,
+  "episodeWords": 133862,
   "prologueWords": 156,
-  "totalWords": 132353,
-  "episodesWritten": 81,
-  "progressVsEpisodeTarget": 22.03,
+  "totalWords": 134018,
+  "episodesWritten": 82,
+  "progressVsEpisodeTarget": 22.31,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 575.4,
+  "readingMinutes": 582.7,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 81
+   "développé": 82
   },
   "branchWords": 0
  },
@@ -109,10 +109,10 @@
    "arc": 9,
    "from": 81,
    "to": 90,
-   "episodes": 1,
-   "words": 1801,
+   "episodes": 2,
+   "words": 3466,
    "targetWords": 60000,
-   "readingMinutes": 7.8
+   "readingMinutes": 15.1
   }
  ],
  "episodes": [
@@ -843,6 +843,15 @@
    "titleWords": 4,
    "paragraphs": 124,
    "readingMinutes": 7.8,
+   "autoState": "développé"
+  },
+  {
+   "number": 82,
+   "title": "Les serments brisés",
+   "words": 1665,
+   "titleWords": 3,
+   "paragraphs": 120,
+   "readingMinutes": 7.2,
    "autoState": "développé"
   }
  ],
