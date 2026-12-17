@@ -82,3 +82,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## Conseil des mondes (EP081)
 
 - Après la préparation des invitations EP080, les communautés consultées d'ORÉVAN et d'AÉLYSIA choisissent leurs représentants ; première séance au palais, suivie d'un retour vers les mandants. Aucune ratification nouvelle. Les fils AZRAEL/ELYAN restent au relais opposé sans synchronisation absolue.
+
+## Les serments brisés (EP082)
+
+- Après la première séance EP081, LYSANDRE rapporte les documents à ORÉVAN et fait corriger un formulaire de recrutement ; NAHÉRA et MIREL examinent les anciens engagements. Le souvenir de NAHÉRA concerne les années d'errance après la rupture avec le Tribunal. En parallèle, VÉRATH présente un jugement ancien à FERROX et MAËRA obtient un réexamen à KELD. Aucune synchronisation globale nouvelle.
