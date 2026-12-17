@@ -62,3 +62,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## Nouvelle observation de la Baie (EP076)
 
 - Après les retrouvailles au palais, SÉRAPHINE consulte ÉLINA, revient dans la Baie avec CHAYAH, dépose les relevés chez MIREL, puis transmet des copies à ÉLINA. Aucun calendrier commun entre AÉLYSIA et la Baie n'est établi. Les observations EP038, EP059 et EP076 restent distinctes.
+
+## NÉON-VEL (EP077)
+
+- Après les premières informations sur les achats (EP062, EP065), NAYA organise une réunion puis dépose une demande écrite le lendemain local. Les commanditaires restent inconnus. Pas de synchronisation absolue avec le palais ni FERROX.

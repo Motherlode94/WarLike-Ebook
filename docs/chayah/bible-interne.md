@@ -91,7 +91,7 @@ Triangle assumé et négocié, sans exclusivité : CHAYAH aime ZI et SÉRAPHINE 
 7. EP038–EP040 : Baie des Trois Lunes, sept lunes, porte de pierre, enveloppe noire.
 8. EP041–EP047 : arrivée d’AZRAEL, la Mère, effondrement de CHAYAH.
 9. EP048–EP059 : six jours de vacances de SÉRAPHINE et CHAYAH à AÉLYSIA ; pendant ce temps ZI à ORÉVAN et au palais.
-10. EP060 : interlude après AÉLYSIA ; attaque d’ORÉVAN et souvenir d’ASHKAR. EP061–EP073 : séjour de ZI et CHAYAH à LUNARÉTH, douze jours vécus. J1 EP061, J2 EP062, J3 EP063, J4 EP064–065, J5 EP066, J6 EP067, J7 EP068, J8–J12 EP069–073. Le passage vers le palais est annoncé pour le matin suivant, mais le retour lui-même n'est pas encore raconté. SÉRAPHINE poursuit ses activités à AÉLYSIA pendant ce séjour. FERROX, KAVEN, ELYAN et VÉRATH suivent des trajectoires parallèles ; pas de synchronisation universelle précise.
+10. EP060 : interlude après AÉLYSIA ; attaque d’ORÉVAN et souvenir d’ASHKAR. EP061–EP073 : séjour de ZI et CHAYAH à LUNARÉTH, douze jours vécus. J1 EP061, J2 EP062, J3 EP063, J4 EP064–065, J5 EP066, J6 EP067, J7 EP068, J8–J12 EP069–073. Le passage vers le palais est annoncé pour le matin suivant (EP073) et raconté à EP074. SÉRAPHINE poursuit ses activités à AÉLYSIA pendant ce séjour. FERROX, KAVEN, ELYAN et VÉRATH suivent des trajectoires parallèles ; pas de synchronisation universelle précise.
 
 ## 12. Événements historiques
 
@@ -182,3 +182,10 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - SÉRAPHINE et CHAYAH observent à nouveau la quatrième lumière dans la Baie des Trois Lunes, depuis deux points de vue, avec des instruments prêtés par ÉLINA. Les dessins et durées diffèrent ; la nature de l'ombre et sa cause restent inconnues.
 - ÉLINA conserve séparément les relevés côtiers d'AÉLYSIA et les observations de la Baie. Aucun lien démontré avec la Résonance transcendante, les passages ou AZRAEL.
 - SÉRAPHINE choisit de ne pas modifier l'astre ; MIREL archive les observations et limite la diffusion des indications d'accès au refuge privé.
+
+## Mise à jour EP077
+
+- Corpus : 77 épisodes, 125 329 mots dont 125 173 hors prologue.
+- À NÉON-VEL, NAYA organise une consultation des habitants sur les acquisitions autour du dispensaire ; LÉORA, ancienne employée des bureaux fonciers, aide à examiner les documents. Une demande écrite est déposée, sans réponse à ce stade.
+- KAVEN soutient les frais de consultation sans obtenir de droit de décision ; les Corbeaux du Quai ne dirigent pas la réunion. NAYA demeure médecin indépendante et sœur adoptive de KAVEN.
+- Les commanditaires des achats demeurent inconnus. Aucun lien établi avec le portrait de ZI, l'avis de recherche ou les autres incarnations. Aucun contact avec ZI.

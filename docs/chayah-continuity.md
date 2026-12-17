@@ -39,3 +39,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP076
 
 76 épisodes ; 123 448 mots hors prologue (123 604 au total). Quatrième lumière créée par SÉRAPHINE (EP038), observations renouvelées après EP059 ; aucune cause établie, aucun lien causal avec les perturbations d'AÉLYSIA. Baie distincte d'AÉLYSIA et de LUNARÉTH. 24 épisodes non écrits.
+
+## EP077
+
+77 épisodes ; 125 173 mots hors prologue (125 329 au total). NAYA et LÉORA organisent la consultation ; demande déposée, réponse non reçue. KAVEN distingue l'affaire immobilière de l'avis de recherche. Aucun lien confirmé avec les autres incarnations. 23 épisodes non écrits.

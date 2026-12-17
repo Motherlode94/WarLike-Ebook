@@ -1,4 +1,4 @@
-# CHAYAH — feuille de route 077–100 (proposition non canonique ; historique 069–076)
+# CHAYAH — feuille de route 078–100 (proposition non canonique ; historique 069–077)
 
 ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail interne, distinct du texte public. Les titres, actions futures et regroupements ci-dessous sont des propositions éditoriales, non des événements écrits ou validés. Aucun épisode futur n'est ajouté au lecteur par ce lot.
 
@@ -6,7 +6,7 @@ ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail
 
 EP073 : douzième jour à LUNARÉTH achevé. Le passage vers le Palais des Sept Lunes est annoncé pour le lendemain ; le retour lui-même n'est pas encore raconté. Les lignes 069–073 ci-dessous sont conservées comme historique de planification, non comme source canonique. SÉRAPHINE est à AÉLYSIA. AZRAEL et ELYAN préparent des messages ; KAVEN enquête sur les acquisitions proches du dispensaire ; FERROX et VÉRATH sont alliés sans intérêts identiques. Les mystères de CORVUS, de la quatrième lumière et des fragments restent ouverts.
 
-## Trajectoire proposée (077–100) et historique (069–076)
+## Trajectoire proposée (078–100) et historique (069–077)
 
 | Épisode | Titre de travail | Objectif éditorial proposé |
 | --- | --- | --- |
@@ -49,9 +49,9 @@ Objectif existant : 600 000 mots hors prologue, 100 épisodes, moyenne de 6 000 
 
 | Périmètre | Actuel | Cible indicative | Reste |
 | --- | ---: | ---: | ---: |
-| Épisodes 001–076 | 123 448 | 456 000 | 332 552 |
-| Épisodes 077–100 | 0 | 144 000 | 144 000 |
-| Total épisodes | 123 448 | 600 000 | 476 552 |
+| Épisodes 001–077 | 125 173 | 462 000 | 336 827 |
+| Épisodes 078–100 | 0 | 138 000 | 138 000 |
+| Total épisodes | 125 173 | 600 000 | 474 827 |
 | Prologue | 156 | 5 000 | 4 844 |
 
 D'après le rapport lexical de référence : 0 synopsis, 0 brouillon, 75 développés (seuils automatiques, pas certification littéraire). Priorité : profondeur des épisodes courts des arcs 1–4, puis équilibrage des autres arcs. Alterner écriture de la suite et consolidation ; éviter d'augmenter le volume au prix de répétitions.
@@ -81,3 +81,9 @@ Budget actuel : 121 701 / 600 000 mots hors prologue ; 75 épisodes écrits, 25 
 EP076 est écrit : nouvelles observations de la quatrième lumière, comparaison avec ÉLINA et archivage par MIREL. L'origine de l'ombre demeure inconnue. Reprise à EP077, KAVEN et NAYA à NÉON-VEL.
 
 Budget actuel : 123 448 / 600 000 mots hors prologue ; 76 épisodes écrits, 24 à écrire ; 476 552 mots restants.
+
+## Actualisation EP077
+
+EP077 est écrit : NAYA réunit les habitants, examine les documents avec LÉORA et dépose une demande écrite. KAVEN n'engage pas de guerre et ne confond pas cette affaire avec l'avis de recherche. Les commanditaires demeurent inconnus. Reprise à EP078, FERROX, VÉRATH et MAËRA.
+
+Budget actuel : 125 173 / 600 000 mots hors prologue ; 77 épisodes écrits, 23 à écrire ; 474 827 mots restants.
