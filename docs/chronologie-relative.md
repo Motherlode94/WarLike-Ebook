@@ -54,3 +54,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 - Les récits rétrospectifs sont distingués du présent par un lieu, un repère relatif ou une transition explicite ; les connaissances d'un personnage sont limitées à ce qu'il a appris.
 - Ne pas déduire une simultanéité exacte de deux scènes montées en parallèle. Les calendriers et durées de transit doivent être conservés séparément.
 - Les événements et dialogues ajoutés sont des propositions d'auteur, pas des dates révélées par l'utilisateur. Conserver les incertitudes plutôt que fabriquer des chiffres.
+
+## Après le retour au palais
+
+- EP075 : au lendemain des retrouvailles (fil du palais), audience de ZI et plantation de SÉRAPHINE. À ORÉVAN, témoignage de DARIEL et décision de départ pour le lendemain local ; aucune synchronisation absolue des deux fils.

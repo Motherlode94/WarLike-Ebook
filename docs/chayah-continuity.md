@@ -31,3 +31,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP074
 
 74 épisodes, 119 908 mots hors prologue. Retour effectif après douze jours complets à LUNARÉTH ; 26 épisodes non écrits. Les enquêtes sur le chant, les routes et la Gare des Cendres restent ouvertes.
+
+## EP075
+
+75 épisodes ; 121 701 mots hors prologue (121 857 au total). Nouvelle piste d'atelier, non une adresse certaine de la Gare des Cendres. 25 épisodes non écrits.

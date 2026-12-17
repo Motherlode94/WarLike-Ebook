@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 119908,
+  "episodeWords": 121701,
   "prologueWords": 156,
-  "totalWords": 120064,
-  "episodesWritten": 74,
-  "progressVsEpisodeTarget": 19.98,
+  "totalWords": 121857,
+  "episodesWritten": 75,
+  "progressVsEpisodeTarget": 20.28,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 522,
+  "readingMinutes": 529.8,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 74
+   "développé": 75
   },
   "branchWords": 0
  },
@@ -100,10 +100,10 @@
    "arc": 8,
    "from": 71,
    "to": 80,
-   "episodes": 4,
-   "words": 8303,
+   "episodes": 5,
+   "words": 10096,
    "targetWords": 60000,
-   "readingMinutes": 36.1
+   "readingMinutes": 43.9
   }
  ],
  "episodes": [
@@ -771,6 +771,15 @@
    "titleWords": 5,
    "paragraphs": 159,
    "readingMinutes": 8.1,
+   "autoState": "développé"
+  },
+  {
+   "number": 75,
+   "title": "Les cartes sans frontière",
+   "words": 1793,
+   "titleWords": 4,
+   "paragraphs": 122,
+   "readingMinutes": 7.8,
    "autoState": "développé"
   }
  ],
