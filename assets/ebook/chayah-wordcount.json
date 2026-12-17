@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 123448,
+  "episodeWords": 125173,
   "prologueWords": 156,
-  "totalWords": 123604,
-  "episodesWritten": 76,
-  "progressVsEpisodeTarget": 20.57,
+  "totalWords": 125329,
+  "episodesWritten": 77,
+  "progressVsEpisodeTarget": 20.86,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 537.4,
+  "readingMinutes": 544.9,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 76
+   "développé": 77
   },
   "branchWords": 0
  },
@@ -100,10 +100,10 @@
    "arc": 8,
    "from": 71,
    "to": 80,
-   "episodes": 6,
-   "words": 11843,
+   "episodes": 7,
+   "words": 13568,
    "targetWords": 60000,
-   "readingMinutes": 51.5
+   "readingMinutes": 59
   }
  ],
  "episodes": [
@@ -789,6 +789,15 @@
    "titleWords": 4,
    "paragraphs": 126,
    "readingMinutes": 7.6,
+   "autoState": "développé"
+  },
+  {
+   "number": 77,
+   "title": "Les voix de NÉON-VEL",
+   "words": 1725,
+   "titleWords": 4,
+   "paragraphs": 122,
+   "readingMinutes": 7.5,
    "autoState": "développé"
   }
  ],
