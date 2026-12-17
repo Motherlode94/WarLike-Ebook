@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 118051,
+  "episodeWords": 119908,
   "prologueWords": 156,
-  "totalWords": 118207,
-  "episodesWritten": 73,
-  "progressVsEpisodeTarget": 19.68,
+  "totalWords": 120064,
+  "episodesWritten": 74,
+  "progressVsEpisodeTarget": 19.98,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 513.9,
+  "readingMinutes": 522,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 73
+   "développé": 74
   },
   "branchWords": 0
  },
@@ -100,10 +100,10 @@
    "arc": 8,
    "from": 71,
    "to": 80,
-   "episodes": 3,
-   "words": 6446,
+   "episodes": 4,
+   "words": 8303,
    "targetWords": 60000,
-   "readingMinutes": 28
+   "readingMinutes": 36.1
   }
  ],
  "episodes": [
@@ -762,6 +762,15 @@
    "titleWords": 3,
    "paragraphs": 178,
    "readingMinutes": 9.2,
+   "autoState": "développé"
+  },
+  {
+   "number": 74,
+   "title": "Le retour aux Sept Lunes",
+   "words": 1857,
+   "titleWords": 5,
+   "paragraphs": 159,
+   "readingMinutes": 8.1,
    "autoState": "développé"
   }
  ],

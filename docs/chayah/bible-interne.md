@@ -122,7 +122,7 @@ Non écrits mais préparés par le manuscrit : la nature exacte de l’Être Uni
 
 ## Limites de cette version
 
-Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécanismes non sourcés restent **non établis**. Les épisodes 074 à 100 n’existent pas dans le lecteur à ce stade. Le plan proposé dans `docs/chayah/roadmap-069-100.md` est non canonique et soumis à validation. Les contrôles lexicaux ne certifient pas à eux seuls la cohérence de toutes les scènes.
+Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécanismes non sourcés restent **non établis**. Les épisodes 075 à 100 n’existent pas dans le lecteur à ce stade. Le plan proposé dans `docs/chayah/roadmap-069-100.md` est non canonique et soumis à validation. Les contrôles lexicaux ne certifient pas à eux seuls la cohérence de toutes les scènes.
 
 ## 16. Consolidation LORE.06–19
 
@@ -163,3 +163,8 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - EP006 : assaillants de VARDEN non identifiés ; IRAM et CHAYAH secourent les habitants. EP022 : ancienne campagne de ZI, NAHÉRA et LYSANDRE ; reprise de la cité échouée, sort du colosse inconnu. EP036 : ancien protecteur ailé non identifié ; ne pas l'assimiler à une divinité connue.
 - EP004 : monnaies, mesures et autonomie des assemblées ; EP019 : fête des premières eaux et récits locaux divergents ; EP027 : école de navigation et transmission des savoirs ; EP033 : confrérie des bateliers et lampe d'ELDARA. Ces traditions ne prouvent aucun mécanisme cosmologique.
 - EP070 : demandes publiques d'AZRAEL et ELYAN expédiées par les relais ; lettre personnelle à OLYNE conservée, réponse non reçue. EP073 : douzième jour achevé ; départ vers le palais annoncé pour le lendemain, non représenté. Ne pas anticiper les résultats des recherches.
+
+## Mise à jour EP074
+
+- Corpus : 74 épisodes, 120 064 mots dont 119 908 hors prologue ; les chiffres de la version ARC.10 ci-dessus sont historiques.
+- EP074 : retour effectif après la douzième nuit ; ZI, CHAYAH et SÉRAPHINE se retrouvent au palais et échangent les présents préparés. MIREL présente les deux versions du chant ancien, sans origine commune démontrée ; AZRAEL et ELYAN n'ont reçu aucune réponse concernant la Gare des Cendres. La lettre à OLYNE reste en attente.

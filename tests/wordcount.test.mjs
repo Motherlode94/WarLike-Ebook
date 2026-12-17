@@ -54,9 +54,11 @@ test('extraction : tableau chapters avec guillemets et crochets dans le texte',(
 });
 
 
-test('ARC.10 : douze jours de LUNARÉTH avant le retour, sans extrapoler EP074',()=>{
+test('ARC.10 : douze jours de LUNARÉTH avant le retour dans EP074',()=>{
  const chapters=extractChapters(readFileSync(new URL('../abandon-des-immortels.html',import.meta.url),'utf8'));
  const days=['Huitième','Neuvième','Dixième','Onzième','Douzième'];
  for(const [i,day] of days.entries())assert.ok(chapters[69+i].text.startsWith(day+' jour des vacances de ZI — LUNARÉTH.'));
  assert.match(chapters[73].text,/Au matin suivant, lorsque les douze journées seraient entièrement écoulées, ils ouvriraient le passage vers le Palais des Sept Lunes\.$/);
+ assert.equal(chapters[74].title,'Le retour aux Sept Lunes');
+ assert.ok(chapters[74].text.startsWith('Au matin suivant la douzième nuit — LUNARÉTH.'));
 });

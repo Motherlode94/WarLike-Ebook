@@ -1,4 +1,4 @@
-# CHAYAH — feuille de route 074–100 (proposition non canonique ; historique 069–073)
+# CHAYAH — feuille de route 075–100 (proposition non canonique ; historique 069–074)
 
 ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail interne, distinct du texte public. Les titres, actions futures et regroupements ci-dessous sont des propositions éditoriales, non des événements écrits ou validés. Aucun épisode futur n'est ajouté au lecteur par ce lot.
 
@@ -63,3 +63,9 @@ D'après le rapport lexical de référence : 0 synopsis, 0 brouillon, 73 dévelo
 - Après chaque lot : contrôle de préservation du canon, vérification des transitions, recalcul du rapport lexical, absence de doublons textuels significatifs.
 - Les fins multiples sont un objectif existant ; définir leurs conditions et variantes avant toute implémentation du lecteur. Aucun moteur interactif ni fin alternative n'est livré ici.
 - Ne pas exposer ces documents de travail dans la navigation publique. Vérification du déploiement et des routes statiques à effectuer séparément : le simple placement sous docs/ ne garantit pas la confidentialité.
+
+## Actualisation EP074
+
+EP074 est écrit : retour au palais, retrouvailles, dossiers du chant et des routes ; aucune nouvelle destination pour AZRAEL. Reprise proposée à EP075, sans décision sur les mystères. Le tableau précédent conserve l'historique de planification.
+
+Budget actualisé : 119 908 / 600 000 mots hors prologue, 74 épisodes écrits, 26 non écrits, 480 092 mots restant hors prologue.
