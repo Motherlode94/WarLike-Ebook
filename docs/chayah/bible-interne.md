@@ -175,3 +175,10 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - DARIEL, transporteur rencontré à ORÉVAN (EP075), indique une ville où chercher un ancien atelier de signalisation. Il n'a vu ni la grande verrière ni la cloche de la Gare des Cendres ; son témoignage ne localise pas le refuge.
 - AZRAEL et ELYAN préparent leur départ vers cette ville ; LYSANDRE propose de les accompagner jusqu'au premier passage. OLYNE et la destination finale demeurent inconnues. Lettre personnelle conservée.
 - ZI demande une vérification des cartes avec les communautés concernées et réserve à AZRAEL la décision de diffuser ses souvenirs. Aucun lien cosmologique démontré entre les perturbations.
+
+## Mise à jour EP076
+
+- Corpus : 76 épisodes, 123 604 mots dont 123 448 hors prologue.
+- SÉRAPHINE et CHAYAH observent à nouveau la quatrième lumière dans la Baie des Trois Lunes, depuis deux points de vue, avec des instruments prêtés par ÉLINA. Les dessins et durées diffèrent ; la nature de l'ombre et sa cause restent inconnues.
+- ÉLINA conserve séparément les relevés côtiers d'AÉLYSIA et les observations de la Baie. Aucun lien démontré avec la Résonance transcendante, les passages ou AZRAEL.
+- SÉRAPHINE choisit de ne pas modifier l'astre ; MIREL archive les observations et limite la diffusion des indications d'accès au refuge privé.

@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 121701,
+  "episodeWords": 123448,
   "prologueWords": 156,
-  "totalWords": 121857,
-  "episodesWritten": 75,
-  "progressVsEpisodeTarget": 20.28,
+  "totalWords": 123604,
+  "episodesWritten": 76,
+  "progressVsEpisodeTarget": 20.57,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 529.8,
+  "readingMinutes": 537.4,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 75
+   "développé": 76
   },
   "branchWords": 0
  },
@@ -100,10 +100,10 @@
    "arc": 8,
    "from": 71,
    "to": 80,
-   "episodes": 5,
-   "words": 10096,
+   "episodes": 6,
+   "words": 11843,
    "targetWords": 60000,
-   "readingMinutes": 43.9
+   "readingMinutes": 51.5
   }
  ],
  "episodes": [
@@ -780,6 +780,15 @@
    "titleWords": 4,
    "paragraphs": 122,
    "readingMinutes": 7.8,
+   "autoState": "développé"
+  },
+  {
+   "number": 76,
+   "title": "L'ombre du quatrième astre",
+   "words": 1747,
+   "titleWords": 4,
+   "paragraphs": 126,
+   "readingMinutes": 7.6,
    "autoState": "développé"
   }
  ],

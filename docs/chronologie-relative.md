@@ -58,3 +58,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## Après le retour au palais
 
 - EP075 : au lendemain des retrouvailles (fil du palais), audience de ZI et plantation de SÉRAPHINE. À ORÉVAN, témoignage de DARIEL et décision de départ pour le lendemain local ; aucune synchronisation absolue des deux fils.
+
+## Nouvelle observation de la Baie (EP076)
+
+- Après les retrouvailles au palais, SÉRAPHINE consulte ÉLINA, revient dans la Baie avec CHAYAH, dépose les relevés chez MIREL, puis transmet des copies à ÉLINA. Aucun calendrier commun entre AÉLYSIA et la Baie n'est établi. Les observations EP038, EP059 et EP076 restent distinctes.

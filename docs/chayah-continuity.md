@@ -35,3 +35,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP075
 
 75 épisodes ; 121 701 mots hors prologue (121 857 au total). Nouvelle piste d'atelier, non une adresse certaine de la Gare des Cendres. 25 épisodes non écrits.
+
+## EP076
+
+76 épisodes ; 123 448 mots hors prologue (123 604 au total). Quatrième lumière créée par SÉRAPHINE (EP038), observations renouvelées après EP059 ; aucune cause établie, aucun lien causal avec les perturbations d'AÉLYSIA. Baie distincte d'AÉLYSIA et de LUNARÉTH. 24 épisodes non écrits.
