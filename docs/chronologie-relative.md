@@ -102,3 +102,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## La voix sans visage (EP086)
 
 - Après EP085, AZRAEL et ELYAN entendent la nouvelle voix, consignent leurs souvenirs et adressent un courrier à MIREL. Ils quittent le relais le lendemain local, sans attendre la réponse. Le palais reçoit le courrier ultérieurement ; aucune synchronisation absolue avec leur départ. La recherche du registre CORVUS progresse indépendamment. À FERROX, les textes sont étudiés après le report de l'expédition EP084 ; les deux alliés ignorent la manifestation du cristal.
+
+## L'accord des souveraines (EP087)
+
+- Après les consultations EP081 et les premiers échanges EP085, ZI visite les observatoires et LUMÉRIA avec SÉRAPHINE. Elles approuvent ensuite au palais un cadre bilatéral limité à leurs moyens, soumis aux accords locaux. ORÉVAN reçoit une copie et transmet ses questions. Invitation à LUNARÉTH sans date fixée ; aucune synchronisation absolue avec les voyageurs.
