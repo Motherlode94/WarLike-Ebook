@@ -189,3 +189,11 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - À NÉON-VEL, NAYA organise une consultation des habitants sur les acquisitions autour du dispensaire ; LÉORA, ancienne employée des bureaux fonciers, aide à examiner les documents. Une demande écrite est déposée, sans réponse à ce stade.
 - KAVEN soutient les frais de consultation sans obtenir de droit de décision ; les Corbeaux du Quai ne dirigent pas la réunion. NAYA demeure médecin indépendante et sœur adoptive de KAVEN.
 - Les commanditaires des achats demeurent inconnus. Aucun lien établi avec le portrait de ZI, l'avis de recherche ou les autres incarnations. Aucun contact avec ZI.
+
+## Mise à jour EP078
+
+- Corpus : 78 épisodes, 127 052 mots dont 126 896 hors prologue.
+- MAËRA se rend à KELD ; elle fait rectifier des omissions dans les listes de distribution et transmet les demandes des habitants. Certaines restent sans réponse.
+- Le souverain précise que VÉRATH ne commande pas les agents impériaux ; une instruction interne exige un rapport et une décision impériale explicite pour les mesures concernant les voies civiles. Les objections locales sont archivées mais ne constituent pas un droit de veto. L'alliance EP065 reste distincte et en vigueur.
+- Souvenir du Tribunal : réduction temporaire des contributions d'une cité dont la route est impraticable, sans droit de rompre l'engagement. Aucune identification de cette cité.
+- Les inscriptions étudiées ne démontrent ni la nature des fragments ni le sort des essences réunies. VÉRATH conserve certains documents ; pas de révélation de ses secrets.

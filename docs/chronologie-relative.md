@@ -66,3 +66,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## NÉON-VEL (EP077)
 
 - Après les premières informations sur les achats (EP062, EP065), NAYA organise une réunion puis dépose une demande écrite le lendemain local. Les commanditaires restent inconnus. Pas de synchronisation absolue avec le palais ni FERROX.
+
+## FERROX (EP078)
+
+- Après l'alliance EP065 et les premières autorisations de distribution, MAËRA visite KELD, présente les comptes rectifiés et obtient une instruction concernant les voies civiles. La distribution suivante réintègre certaines familles ; les demandes de représentation restent sans décision. Le souvenir du Tribunal précède sa disparition ; aucune date globale nouvelle.
