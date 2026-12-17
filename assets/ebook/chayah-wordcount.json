@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 140655,
+  "episodeWords": 142376,
   "prologueWords": 156,
-  "totalWords": 140811,
-  "episodesWritten": 86,
-  "progressVsEpisodeTarget": 23.44,
+  "totalWords": 142532,
+  "episodesWritten": 87,
+  "progressVsEpisodeTarget": 23.73,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 612.2,
+  "readingMinutes": 619.7,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 86
+   "développé": 87
   },
   "branchWords": 0
  },
@@ -109,10 +109,10 @@
    "arc": 9,
    "from": 81,
    "to": 90,
-   "episodes": 6,
-   "words": 10259,
+   "episodes": 7,
+   "words": 11980,
    "targetWords": 60000,
-   "readingMinutes": 44.6
+   "readingMinutes": 52.1
   }
  ],
  "episodes": [
@@ -888,6 +888,15 @@
    "titleWords": 4,
    "paragraphs": 137,
    "readingMinutes": 6.9,
+   "autoState": "développé"
+  },
+  {
+   "number": 87,
+   "title": "L'accord des souveraines",
+   "words": 1721,
+   "titleWords": 3,
+   "paragraphs": 135,
+   "readingMinutes": 7.5,
    "autoState": "développé"
   }
  ],

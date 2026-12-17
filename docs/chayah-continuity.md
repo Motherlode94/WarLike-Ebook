@@ -79,3 +79,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP086
 
 86 épisodes ; 140 655 mots hors prologue (140 811 au total). Nouvelle manifestation du cristal, émetteur non identifié ; aucune assimilation automatique à la Mère, aucun lien démontré avec CORVUS ou les textes de FERROX. AZRAEL et ELYAN en route par voie terrestre ; OLYNE non retrouvée. Arc 9 : 10 259 mots. 14 épisodes non écrits.
+
+## EP087
+
+87 épisodes ; 142 376 mots hors prologue (142 532 au total). Coopération bilatérale ZI–SÉRAPHINE définie ; indépendance des territoires, consentement local et mandats antérieurs conservés. Aucun lien cosmologique nouveau. Arc 9 : 11 980 mots. 13 épisodes non écrits.

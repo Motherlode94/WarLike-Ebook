@@ -259,3 +259,11 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - MIREL distingue les dossiers du cristal, de CORVUS et des déclarations de la Mère. Le dépôt commercial des anciens registres de l'auberge est indiqué, mais le registre original reste à identifier. ZI et SÉRAPHINE ne concluent pas que la nouvelle voix appartient à la Mère.
 - À FERROX, un texte ancien traduit de trois manières évoque des paroles, témoignages ou souvenirs conservés. Aucun lien établi avec le cristal ; VÉRATH et le conquérant ne connaissent pas la nouvelle manifestation.
 - AZRAEL et ELYAN quittent le relais des collines par voie terrestre vers l'établissement indiqué à EP085. La lettre à OLYNE reste en possession d'AZRAEL. Aucun lien causal établi avec les interruptions de passage.
+
+## Mise à jour EP087
+
+- Corpus : 87 épisodes, 142 532 mots dont 142 376 hors prologue.
+- ZI visite les observatoires d'AÉLYSIA avec SÉRAPHINE et consulte ÉLINA, MARA et des représentants des communautés déjà consultées. Les besoins matériels, l'entretien et la transmission des méthodes sont examinés ; aucun volume d'achat arrêté.
+- Les deux immortelles approuvent un cadre bilatéral pour leurs propres moyens : échanges scientifiques et matériels consentis, assistance sur demande et avec accord territorial, durée et objet précisés, protection des renseignements privés, consultation des communautés affectées et possibilité de mettre fin aux contributions futures après information et examen des engagements existants.
+- Aucun privilège commercial, aucune tutelle de ZI sur AÉLYSIA, aucun commandement commun ni extension automatique aux autres territoires. Les accords avec ORÉVAN et le mandat provisoire du Conseil des mondes demeurent inchangés.
+- ZI renouvelle l'invitation personnelle de SÉRAPHINE à LUNARÉTH ; aucun départ ni date arrêtés. Leur amitié et leurs relations avec CHAYAH restent distinctes de la coopération politique.
