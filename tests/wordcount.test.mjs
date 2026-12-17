@@ -41,7 +41,9 @@ test('le rapport publié correspond au manuscrit et ne contient aucun extrait de
  assert.equal(report.episodes.length,chapters.length-1);
  assert.equal(report.totals.episodeWords,report.episodes.reduce((s,r)=>s+r.words,0));
  assert.equal(report.target.words,TARGET.words);
- assert.deepEqual(report,buildReport(chapters.map((c,number)=>({...c,number,kind:number===0?'prologue':'episode'})),{generatedFrom:'abandon-des-immortels.html'}));
+ // extractChapters uses a VM realm; create the input array in this realm so strict equality checks data, not foreign Array prototypes.
+ const entries=Array.from(chapters,(c,number)=>({...c,number,kind:number===0?'prologue':'episode'}));
+ assert.deepEqual(report,buildReport(entries,{generatedFrom:'abandon-des-immortels.html'}));
  const sample=chapters[5].text.split(/\s+/).slice(0,6).join(' ');
  assert.equal(JSON.stringify(report).includes(sample),false);
 });
