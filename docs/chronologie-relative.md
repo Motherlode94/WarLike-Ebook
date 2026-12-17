@@ -70,3 +70,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## FERROX (EP078)
 
 - Après l'alliance EP065 et les premières autorisations de distribution, MAËRA visite KELD, présente les comptes rectifiés et obtient une instruction concernant les voies civiles. La distribution suivante réintègre certaines familles ; les demandes de représentation restent sans décision. Le souvenir du Tribunal précède sa disparition ; aucune date globale nouvelle.
+
+## CORVUS (EP079)
+
+- Après l'inscription et le témoignage d'EP043, un nouveau bordereau est communiqué aux gardiens. Sa date reste inconnue ; ne pas le placer avant ou après l'apparition de l'inscription sans preuve. AZRAEL répond à MIREL avant le départ préparé à EP075, sans synchronisation universelle.

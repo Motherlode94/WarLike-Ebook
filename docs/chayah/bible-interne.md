@@ -197,3 +197,10 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - Le souverain précise que VÉRATH ne commande pas les agents impériaux ; une instruction interne exige un rapport et une décision impériale explicite pour les mesures concernant les voies civiles. Les objections locales sont archivées mais ne constituent pas un droit de veto. L'alliance EP065 reste distincte et en vigueur.
 - Souvenir du Tribunal : réduction temporaire des contributions d'une cité dont la route est impraticable, sans droit de rompre l'engagement. Aucune identification de cette cité.
 - Les inscriptions étudiées ne démontrent ni la nature des fragments ni le sort des essences réunies. VÉRATH conserve certains documents ; pas de révélation de ses secrets.
+
+## Mise à jour EP079
+
+- Corpus : 79 épisodes, 128 800 mots dont 128 644 hors prologue.
+- NAHÉRA obtient la copie d'un ancien bordereau de relais portant CORVUS. La fonction du mot, son auteur et la date restent inconnus ; l'original est recherché. Aucun rapprochement causal avec le cristal, la porte de pierre, la Baie ou les acquisitions à NÉON-VEL n'est démontré.
+- MIREL et SELKA distinguent les trois sources : inscription du cristal, témoignage du visiteur oriental et bordereau. ZI maintient la recherche documentaire, sans mobilisation ni avis de recherche fondé sur la ressemblance.
+- À ORÉVAN, AZRAEL répond à MIREL avant son départ avec ELYAN. La lettre à OLYNE reste en sa possession ; la recherche de la Gare des Cendres demeure distincte. Aucune destination certaine pour CORVUS ni identité établie.
