@@ -42,7 +42,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 | LUNARÉTH 10 | 71 | Deux journées complètes restent |
 | LUNARÉTH 11 | 72 | Dernière journée annoncée |
 | LUNARÉTH 12 | 73 | Douzième journée et dernière nuit ; retour annoncé au matin suivant |
-| Retour après douze jours | 074 (non écrit) | Le passage est annoncé, pas encore franchi dans le texte |
+| Retour après douze jours | 074 | Après la dernière nuit, passage franchi ; retrouvailles au Palais des Sept Lunes |
 
 ## Règles de continuité
 

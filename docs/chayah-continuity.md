@@ -27,3 +27,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 - Corpus actuel : 73 épisodes, 118 051 mots hors prologue (118 207 avec prologue). Les chiffres LORE.20 ci-dessus sont historiques.
 - LUNARÉTH J8–J12 : EP069–073 écrits ; retour annoncé après la dernière nuit, non encore raconté. 27 épisodes restent non écrits.
 - Voir `docs/chayah/arc10-audit.md` pour la portée de l'audit et les réserves ; pas de certification littéraire globale.
+
+## EP074
+
+74 épisodes, 119 908 mots hors prologue. Retour effectif après douze jours complets à LUNARÉTH ; 26 épisodes non écrits. Les enquêtes sur le chant, les routes et la Gare des Cendres restent ouvertes.
