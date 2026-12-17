@@ -47,3 +47,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP078
 
 78 épisodes ; 126 896 mots hors prologue (127 052 au total). Alliance FERROX–VÉRATH maintenue ; aucun mandat de VÉRATH sur les agents impériaux, aucune vérité nouvelle sur les fragments. MAËRA défend les demandes de KELD sans obtenir de droit de veto provincial. 22 épisodes non écrits.
+
+## EP079
+
+79 épisodes ; 128 644 mots hors prologue (128 800 au total). CORVUS apparaît sur une copie de bordereau : identité, fonction et source non établies. Aucun lien avec les autres phénomènes démontré. 21 épisodes non écrits.

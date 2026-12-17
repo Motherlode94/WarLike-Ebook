@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 126896,
+  "episodeWords": 128644,
   "prologueWords": 156,
-  "totalWords": 127052,
-  "episodesWritten": 78,
-  "progressVsEpisodeTarget": 21.15,
+  "totalWords": 128800,
+  "episodesWritten": 79,
+  "progressVsEpisodeTarget": 21.44,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 552.4,
+  "readingMinutes": 560,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 78
+   "développé": 79
   },
   "branchWords": 0
  },
@@ -100,10 +100,10 @@
    "arc": 8,
    "from": 71,
    "to": 80,
-   "episodes": 8,
-   "words": 15291,
+   "episodes": 9,
+   "words": 17039,
    "targetWords": 60000,
-   "readingMinutes": 66.5
+   "readingMinutes": 74.1
   }
  ],
  "episodes": [
@@ -807,6 +807,15 @@
    "titleWords": 4,
    "paragraphs": 113,
    "readingMinutes": 7.5,
+   "autoState": "développé"
+  },
+  {
+   "number": 79,
+   "title": "Le nom de CORVUS",
+   "words": 1748,
+   "titleWords": 4,
+   "paragraphs": 122,
+   "readingMinutes": 7.6,
    "autoState": "développé"
   }
  ],
