@@ -67,3 +67,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP083
 
 83 épisodes ; 135 590 mots hors prologue (135 746 au total). Nouveau souvenir de la première guerre et nouveau cahier de lettres, sans identification commune démontrée. Monde-prison confidentiel, Anathème inchangé, Titans distincts du Primordial faute de lien établi. Arc 9 : 5 194 mots. 17 épisodes non écrits.
+
+## EP084
+
+84 épisodes ; 137 357 mots hors prologue (137 513 au total). KELD : suspension du prélèvement exceptionnel, réouverture du marché, délégation à constituer ; domination maintenue. Expédition reportée et alliance FERROX–VÉRATH inchangée. Aucun passage confirmé ni secret révélé. Arc 9 : 6 961 mots. 16 épisodes non écrits.

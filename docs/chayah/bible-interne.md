@@ -235,3 +235,11 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - À ORÉVAN, une femme confie à LYSANDRE des reproductions de lettres assemblées par son père relieur. Les originaux et la provenance exacte restent inconnus. Le mot Titans apparaît dans une traduction partielle.
 - CHAYAH se souvient d'un effondrement dans le refuge des sources chaudes durant la première guerre : il protège une salle le temps de son évacuation, puis aide à remettre des lampes près des passages. L'auteur de la manifestation de force n'est pas identifié. L'ordre précis de cet épisode et du souvenir EP068 n'est pas établi.
 - Aucun lien démontré entre le cahier et ce refuge précis. CHAYAH autorise uniquement une observation générale à transmettre aux archivistes. Le monde-prison reste une confidence à ZI ; aucune intervention sur l'Anathème des Âmes, aucune résurrection ni assimilation des Titans au Primordial d'ASHKAR.
+
+## Mise à jour EP084
+
+- Corpus : 84 épisodes, 137 513 mots dont 137 357 hors prologue.
+- À KELD, un prélèvement exceptionnel destiné aux recherches impériales provoque un rassemblement, des arrestations et la fermeture du marché. MAËRA documente les conséquences et les écarts entre anciens et nouveaux registres ; les arrestations font l'objet d'un examen distinct, sans libération générale annoncée.
+- Le Souverain suspend le prélèvement exceptionnel, réaffecte une partie des ressources de l'expédition aux services urgents de KELD et reporte le départ. Contributions ordinaires et domination impériale maintenues. Le marché rouvre ; une délégation provinciale pourra être reçue, mais n'est pas encore constituée.
+- VÉRATH conteste le report et conserve ses renseignements supplémentaires. Alliance EP065 toujours en vigueur ; aucun passage inédit confirmé ni secret cosmologique résolu.
+- Nouveau souvenir du conquérant avant sa première couronne : une clef offerte par un habitant de la cité qu'il protégeait ; aucun nom ni responsabilité individuelle établis dans la trahison ultérieure.

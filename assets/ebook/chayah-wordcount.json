@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 135590,
+  "episodeWords": 137357,
   "prologueWords": 156,
-  "totalWords": 135746,
-  "episodesWritten": 83,
-  "progressVsEpisodeTarget": 22.6,
+  "totalWords": 137513,
+  "episodesWritten": 84,
+  "progressVsEpisodeTarget": 22.89,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 590.2,
+  "readingMinutes": 597.9,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 83
+   "développé": 84
   },
   "branchWords": 0
  },
@@ -109,10 +109,10 @@
    "arc": 9,
    "from": 81,
    "to": 90,
-   "episodes": 3,
-   "words": 5194,
+   "episodes": 4,
+   "words": 6961,
    "targetWords": 60000,
-   "readingMinutes": 22.6
+   "readingMinutes": 30.3
   }
  ],
  "episodes": [
@@ -861,6 +861,15 @@
    "titleWords": 4,
    "paragraphs": 135,
    "readingMinutes": 7.5,
+   "autoState": "développé"
+  },
+  {
+   "number": 84,
+   "title": "Le prix d'une couronne",
+   "words": 1767,
+   "titleWords": 4,
+   "paragraphs": 134,
+   "readingMinutes": 7.7,
    "autoState": "développé"
   }
  ],
