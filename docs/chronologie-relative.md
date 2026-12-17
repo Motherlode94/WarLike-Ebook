@@ -74,3 +74,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## CORVUS (EP079)
 
 - Après l'inscription et le témoignage d'EP043, un nouveau bordereau est communiqué aux gardiens. Sa date reste inconnue ; ne pas le placer avant ou après l'apparition de l'inscription sans preuve. AZRAEL répond à MIREL avant le départ préparé à EP075, sans synchronisation universelle.
+
+## Le seuil des voyageurs (EP080)
+
+- Après les préparatifs EP075 et la réponse EP079, AZRAEL et ELYAN partent avec LYSANDRE, attendent la réouverture limitée du premier passage, traversent et déposent une demande au relais opposé. LYSANDRE rentre à ORÉVAN. En parallèle, le palais prépare des invitations à une consultation ; aucune synchronisation absolue des fils.

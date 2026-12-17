@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 128644,
+  "episodeWords": 130396,
   "prologueWords": 156,
-  "totalWords": 128800,
-  "episodesWritten": 79,
-  "progressVsEpisodeTarget": 21.44,
+  "totalWords": 130552,
+  "episodesWritten": 80,
+  "progressVsEpisodeTarget": 21.73,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 560,
+  "readingMinutes": 567.6,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 79
+   "développé": 80
   },
   "branchWords": 0
  },
@@ -100,10 +100,10 @@
    "arc": 8,
    "from": 71,
    "to": 80,
-   "episodes": 9,
-   "words": 17039,
+   "episodes": 10,
+   "words": 18791,
    "targetWords": 60000,
-   "readingMinutes": 74.1
+   "readingMinutes": 81.7
   }
  ],
  "episodes": [
@@ -815,6 +815,15 @@
    "words": 1748,
    "titleWords": 4,
    "paragraphs": 122,
+   "readingMinutes": 7.6,
+   "autoState": "développé"
+  },
+  {
+   "number": 80,
+   "title": "Le seuil des voyageurs",
+   "words": 1752,
+   "titleWords": 4,
+   "paragraphs": 117,
    "readingMinutes": 7.6,
    "autoState": "développé"
   }

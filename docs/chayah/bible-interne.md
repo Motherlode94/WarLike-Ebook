@@ -204,3 +204,11 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - NAHÉRA obtient la copie d'un ancien bordereau de relais portant CORVUS. La fonction du mot, son auteur et la date restent inconnus ; l'original est recherché. Aucun rapprochement causal avec le cristal, la porte de pierre, la Baie ou les acquisitions à NÉON-VEL n'est démontré.
 - MIREL et SELKA distinguent les trois sources : inscription du cristal, témoignage du visiteur oriental et bordereau. ZI maintient la recherche documentaire, sans mobilisation ni avis de recherche fondé sur la ressemblance.
 - À ORÉVAN, AZRAEL répond à MIREL avant son départ avec ELYAN. La lettre à OLYNE reste en sa possession ; la recherche de la Gare des Cendres demeure distincte. Aucune destination certaine pour CORVUS ni identité établie.
+
+## Mise à jour EP080
+
+- Corpus : 80 épisodes, 130 552 mots dont 130 396 hors prologue. L'arc 8 compte ses dix épisodes, 18 791 mots ; son objectif de 60 000 mots n'est pas atteint.
+- AZRAEL et ELYAN quittent ORÉVAN avec LYSANDRE jusqu'au premier passage. Celui-ci est temporairement suspendu à la suite de témoignages divergents, puis rouvert de façon limitée par les responsables des deux relais. LYSANDRE rentre à l'école ; les deux voyageurs franchissent le seuil et atteignent le relais opposé.
+- Ils déposent une demande au sujet de l'ancien atelier de signalisation, sans obtenir de destination certaine. La lettre à OLYNE reste en possession d'AZRAEL. Le sort de la Gare des Cendres demeure inconnu.
+- Au palais, CHAYAH recueille les difficultés des voyageurs. ZI, SÉRAPHINE, NAHÉRA et MIREL proposent des invitations aux représentants de territoires déjà connus, dans le respect de leur autonomie. Aucun conseil constitué ni traité adopté à ce stade.
+- Aucun lien causal établi entre les difficultés de passage, les relevés d'AÉLYSIA, l'ombre de la Baie, CORVUS ou les fragments.

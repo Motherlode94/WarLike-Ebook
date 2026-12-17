@@ -51,3 +51,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP079
 
 79 épisodes ; 128 644 mots hors prologue (128 800 au total). CORVUS apparaît sur une copie de bordereau : identité, fonction et source non établies. Aucun lien avec les autres phénomènes démontré. 21 épisodes non écrits.
+
+## EP080
+
+80 épisodes ; 130 396 mots hors prologue (130 552 au total). Arc 8 : dix épisodes, 18 791 mots sur 60 000 ; clôture narrative seulement. AZRAEL et ELYAN au relais opposé ; OLYNE non retrouvée. Projet de consultation des mondes, pas encore de conseil constitué. 20 épisodes non écrits.
