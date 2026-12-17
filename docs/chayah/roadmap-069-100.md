@@ -1,4 +1,4 @@
-# CHAYAH — feuille de route 088–100 (proposition non canonique ; historique 069–087)
+# CHAYAH — feuille de route 089–100 (proposition non canonique ; historique 069–088)
 
 ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail interne, distinct du texte public. Les titres, actions futures et regroupements ci-dessous sont des propositions éditoriales, non des événements écrits ou validés. Aucun épisode futur n'est ajouté au lecteur par ce lot.
 
@@ -6,7 +6,7 @@ ARC.10 — 17 décembre 2026 (historique LORE.20 conservé). Document de travail
 
 EP073 : douzième jour à LUNARÉTH achevé. Le passage vers le Palais des Sept Lunes est annoncé pour le lendemain ; le retour lui-même n'est pas encore raconté. Les lignes 069–073 ci-dessous sont conservées comme historique de planification, non comme source canonique. SÉRAPHINE est à AÉLYSIA. AZRAEL et ELYAN préparent des messages ; KAVEN enquête sur les acquisitions proches du dispensaire ; FERROX et VÉRATH sont alliés sans intérêts identiques. Les mystères de CORVUS, de la quatrième lumière et des fragments restent ouverts.
 
-## Trajectoire proposée (088–100) et historique (069–087)
+## Trajectoire proposée (089–100) et historique (069–088)
 
 | Épisode | Titre de travail | Objectif éditorial proposé |
 | --- | --- | --- |
@@ -49,9 +49,9 @@ Objectif existant : 600 000 mots hors prologue, 100 épisodes, moyenne de 6 000 
 
 | Périmètre | Actuel | Cible indicative | Reste |
 | --- | ---: | ---: | ---: |
-| Épisodes 001–087 | 142 376 | 522 000 | 379 624 |
-| Épisodes 088–100 | 0 | 78 000 | 78 000 |
-| Total épisodes | 142 376 | 600 000 | 457 624 |
+| Épisodes 001–088 | 144 026 | 528 000 | 383 974 |
+| Épisodes 089–100 | 0 | 72 000 | 72 000 |
+| Total épisodes | 144 026 | 600 000 | 455 974 |
 | Prologue | 156 | 5 000 | 4 844 |
 
 D'après le rapport lexical de référence : 0 synopsis, 0 brouillon, 75 développés (seuils automatiques, pas certification littéraire). Priorité : profondeur des épisodes courts des arcs 1–4, puis équilibrage des autres arcs. Alterner écriture de la suite et consolidation ; éviter d'augmenter le volume au prix de répétitions.
@@ -149,3 +149,9 @@ Budget actuel : 140 655 / 600 000 mots hors prologue ; 86 épisodes écrits, 14 
 EP087 est écrit : consultation à AÉLYSIA, cadre bilatéral de coopération entre ZI et SÉRAPHINE, indépendance des communautés et des deux immortelles préservée. Aucun mandat supranational. Reprise à EP088, Ceux qui refusent de régner.
 
 Budget actuel : 142 376 / 600 000 mots hors prologue ; 87 épisodes écrits, 13 à écrire ; 457 624 mots restants.
+
+## Actualisation EP088
+
+EP088 est écrit : refus de souveraineté de CHAYAH, refus de l'offre de l'intermédiaire par KAVEN, choix autonomes d'AZRAEL et ELYAN, nouvelle référence documentaire vers la ville des transporteurs. Les identités et la destination de la Gare des Cendres restent ouvertes. Reprise à EP089, Le poids des retrouvailles.
+
+Budget actuel : 144 026 / 600 000 mots hors prologue ; 88 épisodes écrits, 12 à écrire ; 455 974 mots restants.

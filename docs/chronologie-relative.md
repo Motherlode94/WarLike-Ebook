@@ -106,3 +106,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## L'accord des souveraines (EP087)
 
 - Après les consultations EP081 et les premiers échanges EP085, ZI visite les observatoires et LUMÉRIA avec SÉRAPHINE. Elles approuvent ensuite au palais un cadre bilatéral limité à leurs moyens, soumis aux accords locaux. ORÉVAN reçoit une copie et transmet ses questions. Invitation à LUNARÉTH sans date fixée ; aucune synchronisation absolue avec les voyageurs.
+
+## Ceux qui refusent de régner (EP088)
+
+- Après leur départ EP086, AZRAEL et ELYAN atteignent l'établissement par voie terrestre, consultent le registre et obtiennent une référence vers un second registre dans la ville des transporteurs. Ils préparent la suite, sans arrivée confirmée dans cette ville. À NÉON-VEL, après la demande EP077, le plan provisoire est communiqué et KAVEN refuse l'offre de l'intermédiaire. Au palais, CHAYAH reçoit une demande de protection qu'il refuse de transformer en souveraineté. Pas de synchronisation absolue.

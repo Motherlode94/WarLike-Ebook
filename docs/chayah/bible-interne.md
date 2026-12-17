@@ -267,3 +267,11 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - Les deux immortelles approuvent un cadre bilatéral pour leurs propres moyens : échanges scientifiques et matériels consentis, assistance sur demande et avec accord territorial, durée et objet précisés, protection des renseignements privés, consultation des communautés affectées et possibilité de mettre fin aux contributions futures après information et examen des engagements existants.
 - Aucun privilège commercial, aucune tutelle de ZI sur AÉLYSIA, aucun commandement commun ni extension automatique aux autres territoires. Les accords avec ORÉVAN et le mandat provisoire du Conseil des mondes demeurent inchangés.
 - ZI renouvelle l'invitation personnelle de SÉRAPHINE à LUNARÉTH ; aucun départ ni date arrêtés. Leur amitié et leurs relations avec CHAYAH restent distinctes de la coopération politique.
+
+## Mise à jour EP088
+
+- Corpus : 88 épisodes, 144 182 mots dont 144 026 hors prologue.
+- AZRAEL et ELYAN atteignent l'établissement des transporteurs après leur départ EP086. Ils consultent le registre, obtiennent des copies autorisées et une référence vers un second registre transféré dans la ville des transporteurs. Le dessin d'une cloche et la mention de verre ne suffisent pas à identifier la Gare des Cendres. OLYNE non retrouvée ; lettre conservée. ELYAN poursuit également ses propres recherches sur la Maison des Cartographes.
+- À NÉON-VEL, NAYA et LÉORA reçoivent un plan provisoire des travaux ; deux accès du dispensaire pourraient être modifiés. Les investisseurs restent partiellement inconnus. KAVEN refuse les avantages proposés par un intermédiaire en échange du soutien des Corbeaux, sans abandonner la direction du groupe. Les habitants restent libres de leurs démarches.
+- CHAYAH refuse une offre de souveraineté et de tribut de villages frontaliers ; il transmet leurs besoins à NAHÉRA sans promettre une protection générale.
+- Les trajectoires restent distinctes ; aucun lien nouveau entre les incarnations, aucune identification de CORVUS ou de la voix.

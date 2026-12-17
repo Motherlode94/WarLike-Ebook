@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 142376,
+  "episodeWords": 144026,
   "prologueWords": 156,
-  "totalWords": 142532,
-  "episodesWritten": 87,
-  "progressVsEpisodeTarget": 23.73,
+  "totalWords": 144182,
+  "episodesWritten": 88,
+  "progressVsEpisodeTarget": 24,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 619.7,
+  "readingMinutes": 626.9,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 87
+   "développé": 88
   },
   "branchWords": 0
  },
@@ -109,10 +109,10 @@
    "arc": 9,
    "from": 81,
    "to": 90,
-   "episodes": 7,
-   "words": 11980,
+   "episodes": 8,
+   "words": 13630,
    "targetWords": 60000,
-   "readingMinutes": 52.1
+   "readingMinutes": 59.3
   }
  ],
  "episodes": [
@@ -897,6 +897,15 @@
    "titleWords": 3,
    "paragraphs": 135,
    "readingMinutes": 7.5,
+   "autoState": "développé"
+  },
+  {
+   "number": 88,
+   "title": "Ceux qui refusent de régner",
+   "words": 1650,
+   "titleWords": 5,
+   "paragraphs": 131,
+   "readingMinutes": 7.2,
    "autoState": "développé"
   }
  ],

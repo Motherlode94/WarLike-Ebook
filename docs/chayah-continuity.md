@@ -83,3 +83,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP087
 
 87 épisodes ; 142 376 mots hors prologue (142 532 au total). Coopération bilatérale ZI–SÉRAPHINE définie ; indépendance des territoires, consentement local et mandats antérieurs conservés. Aucun lien cosmologique nouveau. Arc 9 : 11 980 mots. 13 épisodes non écrits.
+
+## EP088
+
+88 épisodes ; 144 026 mots hors prologue (144 182 au total). Registre consulté, référence nouvelle, OLYNE non retrouvée. KAVEN refuse l'offre mais reste chef des Corbeaux ; NAYA poursuit les démarches indépendantes. CHAYAH ne prend aucun trône. Arc 9 : 13 630 mots. 12 épisodes non écrits.
