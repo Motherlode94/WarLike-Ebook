@@ -41,6 +41,7 @@ test('le rapport publié correspond au manuscrit et ne contient aucun extrait de
  assert.equal(report.episodes.length,chapters.length-1);
  assert.equal(report.totals.episodeWords,report.episodes.reduce((s,r)=>s+r.words,0));
  assert.equal(report.target.words,TARGET.words);
+ assert.deepEqual(report,buildReport(chapters.map((c,number)=>({...c,number,kind:number===0?'prologue':'episode'})),{generatedFrom:'abandon-des-immortels.html'}));
  const sample=chapters[5].text.split(/\s+/).slice(0,6).join(' ');
  assert.equal(JSON.stringify(report).includes(sample),false);
 });
@@ -48,4 +49,12 @@ test('extraction : tableau chapters avec guillemets et crochets dans le texte',(
  const html='<script>const chapters=[["T1","un [crochet] \\"cité\\""],["T2","deux"]];const x=1</script>';
  const c=extractChapters(html);assert.equal(c.length,2);assert.equal(c[0].text,'un [crochet] "cité"');
  assert.throws(()=>extractChapters('<script></script>'));
+});
+
+
+test('ARC.10 : douze jours de LUNARÉTH avant le retour, sans extrapoler EP074',()=>{
+ const chapters=extractChapters(readFileSync(new URL('../abandon-des-immortels.html',import.meta.url),'utf8'));
+ const days=['Huitième','Neuvième','Dixième','Onzième','Douzième'];
+ for(const [i,day] of days.entries())assert.ok(chapters[69+i].text.startsWith(day+' jour des vacances de ZI — LUNARÉTH.'));
+ assert.match(chapters[73].text,/Au matin suivant, lorsque les douze journées seraient entièrement écoulées, ils ouvriraient le passage vers le Palais des Sept Lunes\.$/);
 });

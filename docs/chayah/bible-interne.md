@@ -1,6 +1,6 @@
 # Bible interne CHAYAH — contient des spoilers
 
-**Ne pas publier, ne pas servir au lecteur.** Document de travail pour les auteurs et les agents. Version 2 — LORE.20, 16 décembre 2026. Corpus de référence : `main` au commit `437603928c98714ec94b6e0d22b7f61442e56f44`, prologue et épisodes 001 à 068, 80 363 mots (80 207 hors prologue ; rapport `assets/ebook/chayah-wordcount.json`).
+**Ne pas publier, ne pas servir au lecteur.** Document de travail pour les auteurs et les agents. Version 3 — ARC.10, 17 décembre 2026. Référence : main au commit `79776eda0f145efd9428d86d36a23ca6cb4bfa69` puis corrections ARC.10, prologue et épisodes 001 à 073, 118 207 mots (118 051 hors prologue ; rapport `assets/ebook/chayah-wordcount.json`).
 
 ## Méthode et fiabilité
 
@@ -10,7 +10,7 @@ Chaque fait porte sa source : `Pr` (prologue), `EP012` (épisode 012). Trois sta
 - **Indiqué** : suggéré mais non développé ; ne pas le traiter comme acquis.
 - **Non établi** : figure dans la liste de travail éditoriale mais le manuscrit actuel ne le dit pas. Rien n’est inventé ici : ces points attendent une décision d’auteur.
 
-Lecture : la version 1 reposait sur une relecture intégrale de 001–040 et 063–065, et ciblée de 041–062. La version 2 actualise les faits à partir des passages concernés et des enrichissements LORE.06–19 ; elle ne prétend pas constituer une nouvelle relecture exhaustive de chaque phrase.
+Lecture : la version 1 reposait sur une relecture intégrale de 001–040 et 063–065, et ciblée de 041–062. La version 2 actualisait les enrichissements LORE.06–19 ; la version 3 ajoute une vérification ciblée des transitions 001–040 et de la fin de LUNARÉTH. Aucune de ces passes ne vaut relecture exhaustive de chaque phrase de la version actuelle.
 
 ## 1. Les incarnations de CHAYAH
 
@@ -48,7 +48,7 @@ Entité féminine en robe immaculée, apparue à EP044 ; ZI l’appelle « Mère
 
 ## 6. Les dieux et entités nommés
 
-La liste de travail parle de « dieux primordiaux ». Le manuscrit en nomme trois ; ne pas les assimiler entre eux.
+La liste de travail parle de « dieux primordiaux ». Le tableau distingue trois entités nommées et un adversaire non nommé ; ne pas les assimiler entre eux.
 
 | Nom | Ce qui est établi | Sources |
 | --- | --- | --- |
@@ -83,15 +83,15 @@ Triangle assumé et négocié, sans exclusivité : CHAYAH aime ZI et SÉRAPHINE 
 ## 11. Chronologie générale (ordre interne, sans dates)
 
 1. Époques anciennes : ZI parcourt plusieurs univers à la recherche de son âme complémentaire (EP041) ; elle sert VÉRATH, rompt avec lui, fonde son armée d’errance (EP064) ; combat les autres CHAYAH (Pr, EP042).
-2. SÉRAPHINE et CHAYAH se rencontrent bien avant l’histoire du sanctuaire (Saule Bleu, EP033).
-3. CHAYAH combat à VARDEN avec IRAM (EP045).
-4. ASHKAR : première rencontre ZI/CHAYAH, victoire commune sur la flamme d’un dieu primordial (Pr, EP060).
+2. CHAYAH combat à VARDEN avec IRAM (EP006, EP045), durant ses voyages antérieurs à ASHKAR.
+3. ASHKAR : première rencontre ZI/CHAYAH, victoire commune sur la flamme d’un dieu primordial (Pr, EP060).
+4. SÉRAPHINE et CHAYAH se rencontrent après la première rencontre avec ZI et avant l’histoire du sanctuaire (EP033, EP067 ; voir chronologie relative). L'ordre exact par rapport à l'union spirituelle reste indéterminé.
 5. CHAYAH, invité du palais des Sept Lunes « depuis quelques semaines », s’oppose à ZI sur son escorte (EP062, flash-back non daté par rapport à ASHKAR).
 6. Épisodes 001 à 037 : sanctuaire, jardin, apprentissage de la franchise.
 7. EP038–EP040 : Baie des Trois Lunes, sept lunes, porte de pierre, enveloppe noire.
 8. EP041–EP047 : arrivée d’AZRAEL, la Mère, effondrement de CHAYAH.
 9. EP048–EP059 : six jours de vacances de SÉRAPHINE et CHAYAH à AÉLYSIA ; pendant ce temps ZI à ORÉVAN et au palais.
-10. EP060 : interlude après AÉLYSIA ; attaque d’ORÉVAN et souvenir d’ASHKAR. EP061–EP068 : séjour de ZI et CHAYAH à LUNARÉTH, prévu pour douze jours, rendu au septième jour. J1 EP061, J2 EP062, J3 EP063, J4 EP064–065, J5 EP066, J6 EP067, J7 EP068. SÉRAPHINE poursuit ses activités à AÉLYSIA pendant ce séjour. FERROX, KAVEN, ELYAN et VÉRATH suivent des trajectoires parallèles ; pas de synchronisation universelle précise.
+10. EP060 : interlude après AÉLYSIA ; attaque d’ORÉVAN et souvenir d’ASHKAR. EP061–EP073 : séjour de ZI et CHAYAH à LUNARÉTH, douze jours vécus. J1 EP061, J2 EP062, J3 EP063, J4 EP064–065, J5 EP066, J6 EP067, J7 EP068, J8–J12 EP069–073. Le passage vers le palais est annoncé pour le matin suivant, mais le retour lui-même n'est pas encore raconté. SÉRAPHINE poursuit ses activités à AÉLYSIA pendant ce séjour. FERROX, KAVEN, ELYAN et VÉRATH suivent des trajectoires parallèles ; pas de synchronisation universelle précise.
 
 ## 12. Événements historiques
 
@@ -122,7 +122,7 @@ Non écrits mais préparés par le manuscrit : la nature exacte de l’Être Uni
 
 ## Limites de cette version
 
-Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécanismes non sourcés restent **non établis**. Les épisodes 069 à 100 n’existent pas dans le lecteur à ce stade. Le plan proposé dans `docs/chayah/roadmap-069-100.md` est non canonique et soumis à validation. Les contrôles lexicaux ne certifient pas à eux seuls la cohérence de toutes les scènes.
+Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécanismes non sourcés restent **non établis**. Les épisodes 074 à 100 n’existent pas dans le lecteur à ce stade. Le plan proposé dans `docs/chayah/roadmap-069-100.md` est non canonique et soumis à validation. Les contrôles lexicaux ne certifient pas à eux seuls la cohérence de toutes les scènes.
 
 ## 16. Consolidation LORE.06–19
 
@@ -154,3 +154,12 @@ Relecture ciblée pour cette consolidation ; les dates absolues, âges et mécan
 - Vérifier la distinction entre faits de narration, affirmations des personnages et croyances ; aucune proclamation de la Mère ou de VÉRATH ne suffit à démontrer une loi cosmologique.
 - Maintenir les secrets ouverts listés à la section 14 et les soumettre à l'auteur avant toute révélation irréversible.
 
+
+## 17. Consolidation ARC.06–10
+
+- MIREL : gardienne mortelle des archives, succède à son père (EP002) ; dossiers et relevés EP014–016, EP020, EP023, EP032, EP034, EP039–040. Son savoir dépend des documents disponibles.
+- SELKA : apprentie gardienne et étudiante en navigation (EP018, EP021) ; ne détermine pas la cause du seuil.
+- AMÉLIE : relieuse rencontrée au port (EP027) ; ne pas supposer sa survie au retour un siècle local plus tard.
+- EP006 : assaillants de VARDEN non identifiés ; IRAM et CHAYAH secourent les habitants. EP022 : ancienne campagne de ZI, NAHÉRA et LYSANDRE ; reprise de la cité échouée, sort du colosse inconnu. EP036 : ancien protecteur ailé non identifié ; ne pas l'assimiler à une divinité connue.
+- EP004 : monnaies, mesures et autonomie des assemblées ; EP019 : fête des premières eaux et récits locaux divergents ; EP027 : école de navigation et transmission des savoirs ; EP033 : confrérie des bateliers et lampe d'ELDARA. Ces traditions ne prouvent aucun mécanisme cosmologique.
+- EP070 : demandes publiques d'AZRAEL et ELYAN expédiées par les relais ; lettre personnelle à OLYNE conservée, réponse non reçue. EP073 : douzième jour achevé ; départ vers le palais annoncé pour le lendemain, non représenté. Ne pas anticiper les résultats des recherches.

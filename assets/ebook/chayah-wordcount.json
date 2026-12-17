@@ -9,11 +9,11 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 118041,
+  "episodeWords": 118051,
   "prologueWords": 156,
-  "totalWords": 118197,
+  "totalWords": 118207,
   "episodesWritten": 73,
-  "progressVsEpisodeTarget": 19.67,
+  "progressVsEpisodeTarget": 19.68,
   "progressVsPrologueTarget": 3.12,
   "readingMinutes": 513.9,
   "autoStates": {
@@ -65,7 +65,7 @@
    "from": 31,
    "to": 40,
    "episodes": 10,
-   "words": 12185,
+   "words": 12195,
    "targetWords": 60000,
    "readingMinutes": 53
   },
@@ -202,7 +202,7 @@
    "title": "Les lettres sans réponse",
    "words": 1106,
    "titleWords": 4,
-   "paragraphs": 49,
+   "paragraphs": 48,
    "readingMinutes": 4.8,
    "autoState": "développé"
   },
@@ -380,7 +380,7 @@
   {
    "number": 31,
    "title": "L’invitation de la reine",
-   "words": 990,
+   "words": 995,
    "titleWords": 4,
    "paragraphs": 56,
    "readingMinutes": 4.3,
@@ -425,9 +425,9 @@
   {
    "number": 36,
    "title": "L'homme aux mille énigmes",
-   "words": 1357,
+   "words": 1362,
    "titleWords": 4,
-   "paragraphs": 96,
+   "paragraphs": 97,
    "readingMinutes": 5.9,
    "autoState": "développé"
   },
