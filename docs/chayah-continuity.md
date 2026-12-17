@@ -43,3 +43,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP077
 
 77 épisodes ; 125 173 mots hors prologue (125 329 au total). NAYA et LÉORA organisent la consultation ; demande déposée, réponse non reçue. KAVEN distingue l'affaire immobilière de l'avis de recherche. Aucun lien confirmé avec les autres incarnations. 23 épisodes non écrits.
+
+## EP078
+
+78 épisodes ; 126 896 mots hors prologue (127 052 au total). Alliance FERROX–VÉRATH maintenue ; aucun mandat de VÉRATH sur les agents impériaux, aucune vérité nouvelle sur les fragments. MAËRA défend les demandes de KELD sans obtenir de droit de veto provincial. 22 épisodes non écrits.
