@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 139068,
+  "episodeWords": 140655,
   "prologueWords": 156,
-  "totalWords": 139224,
-  "episodesWritten": 85,
-  "progressVsEpisodeTarget": 23.18,
+  "totalWords": 140811,
+  "episodesWritten": 86,
+  "progressVsEpisodeTarget": 23.44,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 605.3,
+  "readingMinutes": 612.2,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 85
+   "développé": 86
   },
   "branchWords": 0
  },
@@ -109,10 +109,10 @@
    "arc": 9,
    "from": 81,
    "to": 90,
-   "episodes": 5,
-   "words": 8672,
+   "episodes": 6,
+   "words": 10259,
    "targetWords": 60000,
-   "readingMinutes": 37.7
+   "readingMinutes": 44.6
   }
  ],
  "episodes": [
@@ -879,6 +879,15 @@
    "titleWords": 3,
    "paragraphs": 123,
    "readingMinutes": 7.4,
+   "autoState": "développé"
+  },
+  {
+   "number": 86,
+   "title": "La voix sans visage",
+   "words": 1587,
+   "titleWords": 4,
+   "paragraphs": 137,
+   "readingMinutes": 6.9,
    "autoState": "développé"
   }
  ],
