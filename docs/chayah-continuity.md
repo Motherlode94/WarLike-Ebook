@@ -71,3 +71,7 @@ romans/abime.js, arodan.js, brume.js, extinction.js, valdorne.js ; livres/la-der
 ## EP084
 
 84 épisodes ; 137 357 mots hors prologue (137 513 au total). KELD : suspension du prélèvement exceptionnel, réouverture du marché, délégation à constituer ; domination maintenue. Expédition reportée et alliance FERROX–VÉRATH inchangée. Aucun passage confirmé ni secret révélé. Arc 9 : 6 961 mots. 16 épisodes non écrits.
+
+## EP085
+
+85 épisodes ; 139 068 mots hors prologue (139 224 au total). Nouveau registre à consulter ; OLYNE non retrouvée, lettre conservée. Échange volontaire d'avis, aucun commandement commun. Causes des interruptions non établies. Arc 9 : 8 672 mots. 15 épisodes non écrits.

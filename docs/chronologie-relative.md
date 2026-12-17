@@ -94,3 +94,7 @@ Référence de continuité pour l'auteur. Les dates absolues de l'origine des en
 ## Le prix d'une couronne (EP084)
 
 - Après les rectifications de registres EP078 et les événements EP082, le rassemblement de KELD entraîne la fermeture du marché. MAËRA enquête ; le souverain suspend le prélèvement exceptionnel et reporte l'expédition, puis le marché rouvre. Certaines détentions et les demandes de représentation restent en suspens. Souvenir de la clef : avant la première couronne, puis trahison déjà évoquée EP058. Aucune synchronisation absolue avec le palais.
+
+## Les routes interrompues (EP085)
+
+- Après la traversée EP080, les voyageurs attendent au relais opposé. Une autre interruption affecte les livraisons. Un porteur revient avec une piste de registre accessible par voie terrestre ; le départ suivant reste à préparer. LYSANDRE reçoit la confirmation de leur arrivée, pas encore les nouvelles difficultés. Après EP081, ORÉVAN expérimente l'échange d'avis publics et le palais répond à une demande de secours sur son territoire. Pas de synchronisation absolue.
