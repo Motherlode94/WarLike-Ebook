@@ -9,17 +9,17 @@
   "episodesPerArc": 10
  },
  "totals": {
-  "episodeWords": 130396,
+  "episodeWords": 132197,
   "prologueWords": 156,
-  "totalWords": 130552,
-  "episodesWritten": 80,
-  "progressVsEpisodeTarget": 21.73,
+  "totalWords": 132353,
+  "episodesWritten": 81,
+  "progressVsEpisodeTarget": 22.03,
   "progressVsPrologueTarget": 3.12,
-  "readingMinutes": 567.6,
+  "readingMinutes": 575.4,
   "autoStates": {
    "synopsis": 0,
    "brouillon": 0,
-   "développé": 80
+   "développé": 81
   },
   "branchWords": 0
  },
@@ -104,6 +104,15 @@
    "words": 18791,
    "targetWords": 60000,
    "readingMinutes": 81.7
+  },
+  {
+   "arc": 9,
+   "from": 81,
+   "to": 90,
+   "episodes": 1,
+   "words": 1801,
+   "targetWords": 60000,
+   "readingMinutes": 7.8
   }
  ],
  "episodes": [
@@ -825,6 +834,15 @@
    "titleWords": 4,
    "paragraphs": 117,
    "readingMinutes": 7.6,
+   "autoState": "développé"
+  },
+  {
+   "number": 81,
+   "title": "Le conseil des mondes",
+   "words": 1801,
+   "titleWords": 4,
+   "paragraphs": 124,
+   "readingMinutes": 7.8,
    "autoState": "développé"
   }
  ],
