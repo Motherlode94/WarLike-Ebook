@@ -16,6 +16,7 @@ jobs:
         run: |
           node --check reading-dashboard.js
           node --check reader-tools.js
+          node --check text-episode-reader.js
           node --check read-aloud.js
           node --check personal-books.js
           node --check personal-library.js

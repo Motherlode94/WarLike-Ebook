@@ -98,3 +98,9 @@ Validation de cette édition : 29 tests réussis, scripts des quatre lecteurs v�
 ## Bible CHAYAH
 
 `docs/chayah/bible-interne.md` : bible narrative **avec spoilers**, usage interne (sources par épisode, statuts établi / indiqué / non établi, contradictions à trancher). `assets/ebook/chayah-encyclopedie.json` : encyclopédie publique limitée au prologue et aux dix premiers épisodes. `docs/ebook-wordcount.md` : règle de comptage lexical et rapport de progression.
+
+## Version et politique de sécurité
+
+Version 0.1.0 (`package.json`). Le site est servi avec la politique de `_headers` : rien ne peut être chargé depuis un autre site ni lui être envoyé. JSZip et epub.js, auparavant chargés depuis un CDN, sont servis depuis `vendor/` (voir `THIRD_PARTY_NOTICES.md`) : la bibliothèque personnelle fonctionne sans connexion.
+
+Limite : les pages des romans portent leur texte et leur code dans la page, donc la politique admet les scripts écrits dans le HTML (`'unsafe-inline'`). Elle ne bloque pas un script qui serait injecté dans une page ; elle l'empêche de charger du code extérieur ou d'envoyer des données ailleurs.
