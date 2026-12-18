@@ -15,14 +15,14 @@ window.mountTextEpisodeReader=function(chapters,key){
  const buttons=[];const groups=[];const heading=document.createElement('h3');heading.textContent='Sommaire';toc.append(heading);
  const filter=document.createElement('input');filter.type='search';filter.placeholder='Rechercher un épisode';filter.setAttribute('aria-label','Rechercher un épisode');toc.append(filter);
  const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch{return false}}};
- let i=0, size=Number(store('wl-episode-font')||18), spacing=Number(store('wl-episode-leading')||1.85);
+ let i=0, size=Number(store.get('wl-episode-font')||18), spacing=Number(store.get('wl-episode-leading')||1.85);
  if(!Number.isFinite(size))size=18;size=Math.min(28,Math.max(14,size));if(!Number.isFinite(spacing))spacing=1.85;spacing=Math.min(2.2,Math.max(1.5,spacing));
  const addButton=(label,fn)=>{const x=document.createElement('button');x.type='button';x.textContent=label;x.onclick=fn;controls.append(x);return x};
  const apply=()=>{document.body.style.setProperty('--wl-size',size+'px');document.body.style.setProperty('--wl-leading',String(spacing));store.set('wl-episode-font',String(size));store.set('wl-episode-leading',String(spacing))};
  addButton('A−',()=>{size=Math.max(14,size-1);apply()});addButton('A+',()=>{size=Math.min(28,size+1);apply()});
  addButton('Interligne',()=>{spacing=spacing>=2.15?1.5:Math.min(2.2,spacing+.2);apply()});
  const focus=addButton('Lecture seule',()=>{const active=document.body.classList.toggle('wl-focus');focus.setAttribute('aria-pressed',String(active));focus.textContent=active?'Afficher le sommaire':'Lecture seule'});focus.setAttribute('aria-pressed','false');
- const theme=$('theme');let mode=store('wl-episode-theme')||'dark';
+ const theme=$('theme');let mode=store.get('wl-episode-theme')||'dark';
  function setTheme(){document.body.classList.toggle('light',mode==='light');document.body.classList.toggle('wl-sepia',mode==='sepia');theme.textContent='Thème : '+({dark:'sombre',light:'clair',sepia:'sépia'}[mode]||'sombre');store.set('wl-episode-theme',mode)}
  theme.onclick=()=>{mode=({dark:'light',light:'sepia',sepia:'dark'}[mode]||'dark');setTheme()};setTheme();apply();
  function stop(){if('speechSynthesis' in window)window.speechSynthesis.cancel()}
