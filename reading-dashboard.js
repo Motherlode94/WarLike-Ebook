@@ -10,6 +10,7 @@ export const SEASONS=[
  ['archives','Les Archives du Silence','Policier / Mystère'],['neon','Les Fantômes de Néon','Cyberpunk']
 ];
 export const NOVELS=[
+ ['chayah','Chayah Vehuih','Fantasy mythologique',1],
  ['seven','WarLike SEVEN — Les voix derrière la lumière','Science-fiction / Musique'],
  ['brume','Les Veilleurs de Brume','Mystère surnaturel'],
  ['valdorne','Les Héritiers de Valdorne','Thriller adolescent'],
@@ -28,7 +29,7 @@ export const PDFS=[
 ];
 export const CATALOG=[
  ...SEASONS.map(([id,title,genre])=>({kind:'season',id,title,genre,total:50,href:'./saisons.html?livre='+id})),
- ...NOVELS.map(([id,title,genre])=>({kind:'novel',id,title,genre,total:50,href:id==='seven'?'./seven-livre.html':'./nouveaux-romans.html?livre='+id})),
+ ...NOVELS.map(([id,title,genre,total=50])=>({kind:'novel',id,title,genre,total,href:id==='seven'?'./seven-livre.html':'./nouveaux-romans.html?livre='+id})),
  ...EPISODIC.map(([id,title,genre,href])=>({kind:'episodic',id,title,genre,total:100,href})),
  ...PDFS.map(([id,title])=>({kind:'pdf',id,title,genre:'Manuscrit / PDF',total:0,href:'./reader.html?livre='+id}))
 ];
@@ -73,7 +74,7 @@ export function resumeUrl(item,progress){
 }
 function element(tag,content,cls){const e=document.createElement(tag);if(content!==undefined)e.textContent=String(content);if(cls)e.className=cls;return e}
 function makeCard(item,progress){
- const article=element('article',undefined,'card');article.append(element('span',item.kind==='season'?'Saison de 50 chapitres':item.kind==='novel'?'Saga de 50 chapitres':item.kind==='episodic'?'Série en cours · 18+':'Pages de manuscrit','type'));
+ const article=element('article',undefined,'card');article.append(element('span',item.kind==='season'?'Saison de 50 chapitres':item.kind==='novel'?(item.total===1?'1 chapitre disponible':'Saga de '+item.total+' chapitres'):item.kind==='episodic'?'Série en cours · 18+':'Pages de manuscrit','type'));
  article.append(element('h3',item.title),element('p',item.genre));
  const desc=progress.started?(item.kind==='pdf'?'Dernière page : '+progress.position:item.kind==='episodic'?(progress.position===0?'Dernière position : prologue':'Dernière position : épisode '+progress.position):progress.seen+' / '+item.total+' chapitres ouverts'):'Pas encore commencé';
  article.append(element('p',desc));

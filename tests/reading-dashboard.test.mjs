@@ -4,10 +4,10 @@ import {readFileSync} from 'node:fs';
 import {CATALOG,SEASONS,NOVELS,EPISODIC,PDFS,getProgress,normalizeChapter,resumeUrl} from '../reading-dashboard.js';
 import {BACKUP_SCHEMA,validateBackup} from '../reading-backup.js';
 test('dashboard represents all existing collections without fictional publication counts',()=>{
- assert.equal(SEASONS.length,8);assert.equal(NOVELS.length,6);assert.equal(EPISODIC.length,2);assert.equal(PDFS.length,3);
+ assert.equal(SEASONS.length,8);assert.equal(NOVELS.length,7);assert.equal(EPISODIC.length,2);assert.equal(PDFS.length,3);
  const works=CATALOG.filter(b=>b.kind!=='pdf');
- assert.equal(works.length,16);assert.equal(new Set(works.map(b=>b.id)).size,16);
- assert.equal(CATALOG.length,19);
+ assert.equal(works.length,17);assert.equal(new Set(works.map(b=>b.id)).size,17);
+ assert.equal(CATALOG.length,20);
  const home=readFileSync(new URL('../index.html',import.meta.url),'utf8');
  const ids=[...home.match(/const items=\[([\s\S]*?)\];/)[1].matchAll(/(?:\bid:|'id':|"id":)\s*['"]([^'"]+)['"]/g)].map(m=>m[1]);
  assert.deepEqual(works.map(b=>b.id).sort(),ids.sort());
@@ -69,6 +69,17 @@ test('backups preserve episodic positions above chapter 49 and retain legacy bou
  const data={'warlike-reading-abandon-immortels':'73','warlike-reading-favori-des-reines':'4','warlike-reading-seven':'49'};
  assert.deepEqual(validateBackup({schema:BACKUP_SCHEMA,data}),data);
  for(const [key,value] of [['warlike-reading-abandon-immortels','101'],['warlike-reading-favori-des-reines','-1'],['warlike-reading-seven','50']]){
+  assert.throws(()=>validateBackup({schema:BACKUP_SCHEMA,data:{[key]:value}}));
+ }
+});
+
+test('Chayah garde un seul chapitre disponible dans la progression et la sauvegarde',()=>{
+ const book=CATALOG.find(b=>b.id==='chayah');
+ assert.equal(book.total,1);
+ const data={'warlike-reading-chayah':'0','warlike:novel-chapters:chayah':'[1]'};
+ assert.deepEqual(validateBackup({schema:BACKUP_SCHEMA,data}),data);
+ assert.equal(getProgress(book,k=>data[k]??null).seen,1);
+ for(const [key,value] of [['warlike-reading-chayah','1'],['warlike:novel-chapters:chayah','[2]']]){
   assert.throws(()=>validateBackup({schema:BACKUP_SCHEMA,data:{[key]:value}}));
  }
 });
