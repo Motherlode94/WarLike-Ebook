@@ -123,7 +123,7 @@ L’un souriait. L’autre avait la bouche entrouverte, prête à finir le mot q
 — Tu lui as encore fait quatre oreilles, dit la jeune fille. Deux nous suffisent bien, à nous.
 — C’est pour qu’il nous entende, cette fois.
 Ils posèrent la figurine entre les racines de l’arbre qui les avait vus grandir et appelèrent ensemble.
-— On aimerait te parler. On a pris une décision.
+— Tu te souviens de nous ? On a quelque chose à te faire écouter.
 Ce fut la voix grave qui répondit la première, si près que le jeune homme sentit le besoin de se retourner.
 — Salut, Adam.
 Ils reconnurent la voix du fleuve. Depuis dix ans, ils se la rappelaient l’un à l’autre pour ne pas en perdre le souvenir.
@@ -167,7 +167,7 @@ L’enfant se dégagea pour courir vers un menuisier au tablier couvert de pouss
 À Ziyah aussi, une mère cherchait les mots pour reprendre une conversation interrompue. Au pied de l’arbre, Adam serrait toujours la figurine.
 — …fant, souffla Zi. Mon enfant. Je suis là.
 — Tu vois, murmura la jeune fille à son autre moitié, tu as bien fait de lui sculpter quatre oreilles.
-— Nous avons choisi, reprirent-ils ensemble. Nous voudrions nous regarder en face.
+Alors Adam leur chanta la chanson du fleuve. Depuis dix ans, à tour de rôle, ils y ajoutaient un couplet chaque fois que la saison des pluies revenait.
 `.trim().split('\n').join('\n\n')
   },
  ]
