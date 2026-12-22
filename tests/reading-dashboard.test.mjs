@@ -73,13 +73,13 @@ test('backups preserve episodic positions above chapter 49 and retain legacy bou
  }
 });
 
-test('Chayah garde un seul chapitre disponible dans la progression et la sauvegarde',()=>{
+test('Chayah garde trois chapitres disponibles dans la progression et la sauvegarde',()=>{
  const book=CATALOG.find(b=>b.id==='chayah');
- assert.equal(book.total,1);
- const data={'warlike-reading-chayah':'0','warlike:novel-chapters:chayah':'[1]'};
+ assert.equal(book.total,3);
+ const data={'warlike-reading-chayah':'2','warlike:novel-chapters:chayah':'[1,2,3]'};
  assert.deepEqual(validateBackup({schema:BACKUP_SCHEMA,data}),data);
- assert.equal(getProgress(book,k=>data[k]??null).seen,1);
- for(const [key,value] of [['warlike-reading-chayah','1'],['warlike:novel-chapters:chayah','[2]']]){
+ assert.equal(getProgress(book,k=>data[k]??null).seen,3);
+ for(const [key,value] of [['warlike-reading-chayah','3'],['warlike:novel-chapters:chayah','[4]']]){
   assert.throws(()=>validateBackup({schema:BACKUP_SCHEMA,data:{[key]:value}}));
  }
 });
