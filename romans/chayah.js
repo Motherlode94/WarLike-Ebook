@@ -170,5 +170,76 @@ L’enfant se dégagea pour courir vers un menuisier au tablier couvert de pouss
 Alors Adam leur chanta la chanson du fleuve. Depuis dix ans, à tour de rôle, ils y ajoutaient un couplet chaque fois que la saison des pluies revenait.
 `.trim().split('\n').join('\n\n')
   },
+  {
+   title: 'Le guerrier et la reine',
+   text: `
+La nuit était tombée sur Ziyah lorsque Chayah regagna ses appartements. Dans les galeries, les dernières lampes éclairaient les registres que les servantes emportaient.
+Zi avait laissé son livre ouvert près de la fenêtre. Elle reconnut ses pas avant même que la porte s’ouvre.
+— Pardonne-moi, Zi. J’ai été absent ces derniers temps.
+— Tu m’as manqué, répondit-elle. Mais je préfère que tu reviennes par envie plutôt que par culpabilité.
+Elle lui fit une place auprès d’elle. Il prit sa main et la contempla longuement.
+— Merci d’être là.
+— Tu écoutes les inquiétudes de tout le royaume, mais lorsque ce sont les tiennes, tu ne dis plus rien.
+— Tu l’as aussi remarqué ?
+— Il faudrait être aveugle pour ne pas le remarquer.
+Il sourit à peine.
+— Zi… c’est toi, ma faiblesse. Non que tu me gênes, mais auprès de toi je ne parviens plus à dissimuler ce que je ressens.
+Il embrassa sa main.
+— Je t’ai créée pour passer de la guerre à l’amour. Je n’imaginais pas combien il serait difficile de passer de la tendresse que j’ai pour toi aux exigences d’un dirigeant et d’un chef de guerre.
+— Je suis reine, moi aussi. Je peux contredire un général le matin et retrouver mon époux le soir. Pourquoi faudrait-il que l’un efface l’autre ?
+— Je ne pourrais pas tuer quelqu’un si tu étais à côté de moi.
+Zi réfléchit avant de répondre.
+— Est-ce mon regard que tu redoutes ?
+Chayah ne répondit pas. Elle allait changer de sujet lorsqu’il la rapprocha de lui.
+— Et si je te disais que j’ai dû tuer certains récalcitrants, à mains nues ?
+Zi se raidit. Elle regarda les mains qui l’enlaçaient, puis le visage de son époux.
+— Des ennemis qui menaçaient notre royaume, ou des êtres qui refusaient simplement ton autorité ? Pouvaient-ils encore se rendre ?
+— Parfois… mais ils ne survivaient pas.
+Elle se dégagea légèrement. Le silence qui suivit n’avait plus rien de paisible.
+— Je ne peux pas approuver la mort de quelqu’un qui ne représente plus une menace. Était-ce par nécessité ou par colère ?
+— Par nécessité. Mais souvent aussi par colère, à cause de ce qu’ils faisaient. Depuis que je connais l’amour que tu m’offres, j’ai des doutes. J’aurais pu tuer Astar si tu n’étais pas intervenue.
+Zi tendit la main vers lui. Il hésita, se souvenant de son premier mouvement de recul.
+— Je ne te méprise pas, Chayah. Mais je ne veux pas te mentir pour te rassurer. Aurais-tu regretté la mort d’Astar ?
+— Non.
+Elle baissa les yeux.
+— Alors je ne veux pas devenir le seul rempart entre ta colère et la vie de tes créations. M’en as-tu voulu de t’avoir arrêté ?
+— Pourquoi t’en vouloir ? Justement, ta présence m’a stoppé.
+Zi reprit sa main.
+— Un jour, j’aimerais que tu puisses choisir de ne pas frapper même lorsque je ne suis pas là.
+Chayah contempla leurs doigts entrelacés.
+— Je suis désolé.
+— Ne t’excuse pas de m’avoir dit la vérité. Ce soir, je voulais surtout retrouver mon époux.
+— Embrasse ? Alors madame me réclame ?
+Elle rit lorsqu’il se rapprocha.
+— Dois-je demander à Orion de rédiger un décret pour obtenir un baiser ?
+Il répondit en l’embrassant. Zi posa son front contre le sien.
+— Demain, j’aimerais revoir notre premier océan.
+— Une visite sur Terre ? Notre première sortie en couple, comme les humains. Orion m’a parlé de cette habitude des jeunes mariés.
+— Alors ton grand prêtre te donne des conseils conjugaux ?
+— Tu prétends que je suis nul ?
+— Je prétends que créer un univers et organiser un rendez-vous sont deux compétences différentes.
+Chayah se redressa, piqué au vif.
+— Visite de la ville, marché, achats, une nuit à la taverne et une dégustation préparée par mes soins.
+— Voilà qui me plaît. Mais nous voyagerons sans couronne, sans escorte visible et sans manifester nos pouvoirs.
+— Alors, c’est qui le chef ? Moi ou Orion ? Je te préparerai un bœuf bourguignon aux carottes, panais et champignons, ou du poulet et des légumes rôtis au feu de bois.
+— Le bœuf pour demain soir, le poulet pour le lendemain. Nous achèterons les ingrédients ensemble. Et je t’aiderai à éplucher les légumes.
+— Victoire !
+On frappa à la porte. La voix de Wang traversa le bois.
+— Majestés, tout va bien ?
+— Parfaitement, répondit Zi. Votre souverain vient de remporter une victoire contre Orion grâce à un bœuf bourguignon.
+Un silence suivit.
+— Toutes mes félicitations, Sire.
+Lorsque les pas du général s’éloignèrent, Zi éclata de rire.
+— Reste maintenant à ne pas brûler les carottes.
+— Et la conquête de ton cœur est ma meilleure victoire.
+— Je ne me souviens pas avoir capitulé. Je t’ai choisi de mon plein gré, monsieur le conquérant.
+Elle lui demanda de préparer deux tenues ordinaires et de prévenir Wang de leur absence. Il n’était pas question que le palais confonde une promenade avec une disparition.
+Sur une feuille, ils inscrivirent les achats du lendemain. Zi ajouta du pain frais et des fruits ; Chayah dessina une marmite dans la marge.
+Pour une fois, la liste ne contenait ni sentence, ni ordre de bataille, ni nom de domaine à défendre.
+Avant de fermer les yeux, Zi lui murmura qu’elle voulait découvrir ce que les humains avaient fait du monde sans que personne ne les reconnaisse.
+Le guerrier avait déposé son épée. La reine avait laissé sa couronne sur la table.
+À l’aube, ils partiraient non pour gouverner leur création, mais pour y vivre une journée ensemble.
+`.trim().split('\n').join('\n\n')
+  },
  ]
 };
