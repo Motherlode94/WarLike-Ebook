@@ -10,7 +10,7 @@ export const SEASONS=[
  ['archives','Les Archives du Silence','Policier / Mystère'],['neon','Les Fantômes de Néon','Cyberpunk']
 ];
 export const NOVELS=[
- ['chayah','Chayah Vehuih','Fantasy mythologique',3],
+ ['chayah','Chayah Vehuih','Fantasy mythologique',4],
  ['seven','WarLike SEVEN — Les voix derrière la lumière','Science-fiction / Musique'],
  ['brume','Les Veilleurs de Brume','Mystère surnaturel'],
  ['valdorne','Les Héritiers de Valdorne','Thriller adolescent'],
