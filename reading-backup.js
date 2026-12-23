@@ -22,11 +22,11 @@ export function validateBackup(document){
    result[key]=JSON.stringify(safe);
   }else if((key.startsWith('warlike:chapters:')||key.startsWith('warlike:novel-chapters:'))){
    let chapters;try{chapters=JSON.parse(value)}catch{throw Error('Progression de saison invalide')};
-   const limit=key==='warlike:novel-chapters:chayah'?3:50;
+   const limit=key==='warlike:novel-chapters:chayah'?4:50;
    if(!Array.isArray(chapters)||chapters.length>limit||chapters.some(v=>!Number.isInteger(v)||v<1||v>limit))throw Error('Chapitres de saison invalides');
    result[key]=JSON.stringify([...new Set(chapters)]);
   }else if(key.startsWith('warlike-reading-')&&key!=='warlike-reading-font'&&key!=='warlike-reading-theme'){
-   const n=Number(value),max=key==='warlike-reading-chayah'?2:['warlike-reading-abandon-immortels','warlike-reading-favori-des-reines'].includes(key)?100:49;if(value.trim()===''||!Number.isInteger(n)||n<0||n>max)throw Error('Index de chapitre ou épisode invalide');result[key]=String(n);
+   const n=Number(value),max=key==='warlike-reading-chayah'?3:['warlike-reading-abandon-immortels','warlike-reading-favori-des-reines'].includes(key)?100:49;if(value.trim()===''||!Number.isInteger(n)||n<0||n>max)throw Error('Index de chapitre ou épisode invalide');result[key]=String(n);
   }else if(key.startsWith('warlike-ebook:page:')){
    const n=Number(value);if(!Number.isInteger(n)||n<1||n>100000)throw Error('Numéro de page invalide');result[key]=String(n);
   }else if(key==='warlike-reading-font'){const n=Number(value);if(!Number.isFinite(n)||n<.95||n>2)throw Error('Taille de texte invalide');result[key]=String(n)}
