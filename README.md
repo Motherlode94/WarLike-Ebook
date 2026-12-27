@@ -95,6 +95,10 @@ Validation de cette édition : 29 tests réussis, scripts des quatre lecteurs v�
 
 [50 chapitres courts](nouveaux-romans.html?livre=extinction). Quatorze œuvres et 700 chapitres numérotés au catalogue après cet ajout. Récit original, six catégories fictives d’infectés. Chapitres développés en scènes chronologiques (édition du 28 novembre 2026, environ 17 000 mots). Pas encore de PDF/EPUB.
 
+## Hors-série CHAYAH
+
+[Une éternité à tes côtés](chayah-une-eternite-a-tes-cotes.html) — crossover dans un univers alternatif, chapitre indépendant de la saison principale de *L’Abandon des Immortels* (88 épisodes inchangés). Accessible depuis [l’univers CHAYAH](chayah-saga.html).
+
 ## Bible CHAYAH
 
 `docs/chayah/bible-interne.md` : bible narrative **avec spoilers**, usage interne (sources par épisode, statuts établi / indiqué / non établi, contradictions à trancher). `assets/ebook/chayah-encyclopedie.json` : encyclopédie publique limitée au prologue et aux dix premiers épisodes. `docs/ebook-wordcount.md` : règle de comptage lexical et rapport de progression.
